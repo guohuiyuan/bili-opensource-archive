@@ -1,5 +1,22 @@
 [
   {
+    "repo": "BilibiliSponsorBlock/plugin",
+    "url": "https://github.com/BilibiliSponsorBlock/plugin",
+    "stars": 1154,
+    "language": "TypeScript",
+    "description": "小电视空降助手（Re 复活版？）",
+    "archived": false,
+    "pushed_at": "2026-12-09T16:38:39Z",
+    "license": "GPL-3.0",
+    "first_video_bvid": "",
+    "first_video_title": "看B站总被恰饭打断？953星开源神器BilibiliSponsorBlock自动跳广告",
+    "first_video_url": "https://www.douyin.com/video/7717537303664626979",
+    "first_video_created": null,
+    "platform": "抖音",
+    "video_count": 1,
+    "video_bvids": []
+  },
+  {
     "repo": "andrewngcanton-gif/MCP-SuperAssistant-G",
     "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
     "stars": 746,
@@ -10,7 +27,9 @@
     "license": "GPL-3.0",
     "first_video_bvid": "BV1XcCjzZERn",
     "first_video_title": "反重力额度又见底了？GitHub 这款开源神器直接救场！复用网页端订阅额度，让网页 AI 秒变本地编程助手",
+    "first_video_url": "https://www.bilibili.com/video/BV1XcCjzZERn",
     "first_video_created": 1796872279,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1XcCjzZERn"
@@ -27,7 +46,9 @@
     "license": "NOASSERTION",
     "first_video_bvid": "BV1UnCazcEYF",
     "first_video_title": "GitHub狂揽3.28万星！开源神器Hypit一键复刻任何爆款，大肥鱼版奥利给实测",
+    "first_video_url": "https://www.bilibili.com/video/BV1UnCazcEYF",
     "first_video_created": 1796780556,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1UnCazcEYF"
@@ -44,7 +65,9 @@
     "license": "NOASSERTION",
     "first_video_bvid": "BV1WPCbzLEWR",
     "first_video_title": "MiniMax-H3视频生成提速8.4倍！CodecOPSD删掉70%冗余词元，单卡L20实测",
+    "first_video_url": "https://www.bilibili.com/video/BV1WPCbzLEWR",
     "first_video_created": 1796747764,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1WPCbzLEWR"
@@ -61,7 +84,9 @@
     "license": "NOASSERTION",
     "first_video_bvid": "BV1fFkUzREPA",
     "first_video_title": "AI做宣传片天花板来了！4.9k星，onetake一镜到底不翻PPT",
+    "first_video_url": "https://www.bilibili.com/video/BV1fFkUzREPA",
     "first_video_created": 1796618825,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1fFkUzREPA"
@@ -78,7 +103,9 @@
     "license": "GPL-3.0",
     "first_video_bvid": "BV1e5CwzXEzc",
     "first_video_title": "Snipaste可以卸了！28款神器合体才占7.6MB，Tools3000太狠了",
+    "first_video_url": "https://www.bilibili.com/video/BV1e5CwzXEzc",
     "first_video_created": 1796482835,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1e5CwzXEzc"
@@ -95,7 +122,9 @@
     "license": "Unlicense",
     "first_video_bvid": "BV1ra1YzbEQo",
     "first_video_title": "劝你别再信网上「盐适量、油少许」的玄学菜谱了！这个狂揽 10.4 万星的开源神库把 374 道菜写成精确公式，连今晚吃什么都用 JS 算！",
+    "first_video_url": "https://www.bilibili.com/video/BV1ra1YzbEQo",
     "first_video_created": 1796439600,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1ra1YzbEQo"
@@ -112,7 +141,9 @@
     "license": "MIT",
     "first_video_bvid": "BV1VmkWz2Etf",
     "first_video_title": "GitHub图床天花板！2.75万星PicGo一键出外链",
+    "first_video_url": "https://www.bilibili.com/video/BV1VmkWz2Etf",
     "first_video_created": 1796388215,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1VmkWz2Etf"
@@ -129,7 +160,9 @@
     "license": "MIT",
     "first_video_bvid": "BV1XK1hzBEwB",
     "first_video_title": "劝你投简历前别再用 Word 硬调格式了！一改两行就崩成两页？这个 3.7k 星开源中文 LaTeX 简历模板自带字体，3 分钟导出出版级一页纸 PDF！",
+    "first_video_url": "https://www.bilibili.com/video/BV1XK1hzBEwB",
     "first_video_created": 1796353200,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1XK1hzBEwB"
@@ -146,7 +179,9 @@
     "license": "MIT",
     "first_video_bvid": "BV1XK1hzBEwB",
     "first_video_title": "劝你投简历前别再用 Word 硬调格式了！一改两行就崩成两页？这个 3.7k 星开源中文 LaTeX 简历模板自带字体，3 分钟导出出版级一页纸 PDF！",
+    "first_video_url": "https://www.bilibili.com/video/BV1XK1hzBEwB",
     "first_video_created": 1796353200,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1XK1hzBEwB"
@@ -163,7 +198,9 @@
     "license": "MIT",
     "first_video_bvid": "BV1Cs1hzxE2D",
     "first_video_title": "劝你别再当 AI 调包侠了！一训崩或死循环就抓瞎？这个 8.1 万星开源神库用 542 节课带你手写底层，还白送 414 个 Skills 和 6 卷书！",
+    "first_video_url": "https://www.bilibili.com/video/BV1Cs1hzxE2D",
     "first_video_created": 1796266800,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1Cs1hzxE2D"
@@ -180,7 +217,9 @@
     "license": "Apache-2.0",
     "first_video_bvid": "BV1KE1hzhEQ3",
     "first_video_title": "GitHub 又出狠活！4 个字母敲进去，一屏黑话全给翻译出来——能不能好好说话",
+    "first_video_url": "https://www.bilibili.com/video/BV1KE1hzhEQ3",
     "first_video_created": 1796180400,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1KE1hzhEQ3"
@@ -197,7 +236,9 @@
     "license": "MIT",
     "first_video_bvid": "BV12k1RzwEkY",
     "first_video_title": "劝你别再死背 AI Agent 八股文了！面试官一问排障和追问链当场哑火？这套开源 100 题全景知识库直接带交互网页和四周通关路线！",
+    "first_video_url": "https://www.bilibili.com/video/BV12k1RzwEkY",
     "first_video_created": 1796094000,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV12k1RzwEkY"
@@ -214,7 +255,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV1hf12zEEQ9",
     "first_video_title": "开源又出狠活！12 个 AI 工具加离线字幕素材库，斩获 1.1k Stars——Captae",
+    "first_video_url": "https://www.bilibili.com/video/BV1hf12zEEQ9",
     "first_video_created": 1796007600,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1hf12zEEQ9"
@@ -231,7 +274,9 @@
     "license": "MIT",
     "first_video_bvid": "BV1XY13zEEcx",
     "first_video_title": "开源又出狠活！一句话把视频填进 7 个平台，斩获 2.4k Stars——麦田",
+    "first_video_url": "https://www.bilibili.com/video/BV1XY13zEEcx",
     "first_video_created": 1795921200,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1XY13zEEcx"
@@ -248,7 +293,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV1AT1uzbE55",
     "first_video_title": "不用买相机也不用请摄影师！我把两个开源 AI 神器合体成 ShotCraft，用群友照片+公益站一口气直出 6 张咖啡馆法式大片和完整攻略帖！",
+    "first_video_url": "https://www.bilibili.com/video/BV1AT1uzbE55",
     "first_video_created": 1795878230,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1AT1uzbE55"
@@ -265,7 +312,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV1Ni1tzHEe2",
     "first_video_title": "GitHub 又出狠活！12 表情贴图配 2 套横竖版式，丢个链接自动出片——sprite2video",
+    "first_video_url": "https://www.bilibili.com/video/BV1Ni1tzHEe2",
     "first_video_created": 1795834800,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1Ni1tzHEe2"
@@ -282,7 +331,9 @@
     "license": "CC-BY-4.0",
     "first_video_bvid": "BV1W91szGEQs",
     "first_video_title": "GitHub 爆火 7.7 万 Stars！有人把整个人生拆成 774 条高性价比指南，只引顶刊论文和官方文件，连 AI 都能直接照书帮你拿主意！",
+    "first_video_url": "https://www.bilibili.com/video/BV1W91szGEQs",
     "first_video_created": 1795782694,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1W91szGEQs"
@@ -299,7 +350,9 @@
     "license": "MIT",
     "first_video_bvid": "BV1Nb1Wz6EcA",
     "first_video_title": "GitHub 又出狠活！20 种人像风格导演式扩写，斩获 1.8k Stars——女性人像提示词导演",
+    "first_video_url": "https://www.bilibili.com/video/BV1Nb1Wz6EcA",
     "first_video_created": 1795768085,
+    "platform": "B站",
     "video_count": 2,
     "video_bvids": [
       "BV1Nb1Wz6EcA",
@@ -317,7 +370,9 @@
     "license": "NOASSERTION",
     "first_video_bvid": "BV15w1JzkE3K",
     "first_video_title": "GitHub 又出狠活！Rust 重写、单文件仅 16.6 兆，专治 C 盘爆红的神器 WindowsCleaner，怒斩 5.2k Stars！",
+    "first_video_url": "https://www.bilibili.com/video/BV15w1JzkE3K",
     "first_video_created": 1795748400,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV15w1JzkE3K"
@@ -334,7 +389,9 @@
     "license": null,
     "first_video_bvid": "BV1X21JzrEaz",
     "first_video_title": "GitHub 又出狠活！98 个微信读书书单、2416 本好书划线全变 Markdown，斩获 1.0k Stars！",
+    "first_video_url": "https://www.bilibili.com/video/BV1X21JzrEaz",
     "first_video_created": 1795706880,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1X21JzrEaz"
@@ -351,7 +408,9 @@
     "license": null,
     "first_video_bvid": "BV1SyyrzbE3z",
     "first_video_title": "GitHub 狠活！3800 多个独立项目收进一张表，斩获 62.3k Stars——中国独立开发者项目列表",
+    "first_video_url": "https://www.bilibili.com/video/BV1SyyrzbE3z",
     "first_video_created": 1795613952,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1SyyrzbE3z"
@@ -368,7 +427,9 @@
     "license": "MIT",
     "first_video_bvid": "BV1ZAy6zBEfv",
     "first_video_title": "GitHub 又出狠活！26 个 AI 技能，一本 40 万字的书读完再动笔——ljg-skills",
+    "first_video_url": "https://www.bilibili.com/video/BV1ZAy6zBEfv",
     "first_video_created": 1795603182,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1ZAy6zBEfv"
@@ -385,7 +446,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV1yxyfzvEG3",
     "first_video_title": "GitHub 又出狠活！9 款手写字体，AI 的 Markdown 一键排成作业纸——Panache",
+    "first_video_url": "https://www.bilibili.com/video/BV1yxyfzvEG3",
     "first_video_created": 1795517409,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1yxyfzvEG3"
@@ -402,7 +465,9 @@
     "license": "MIT",
     "first_video_bvid": "BV1ExyXzGE9W",
     "first_video_title": "GitHub 又出狠活！12 个素材库，连中英提示词都配好了——衣姿 PoseWear",
+    "first_video_url": "https://www.bilibili.com/video/BV1ExyXzGE9W",
     "first_video_created": 1795442381,
+    "platform": "B站",
     "video_count": 2,
     "video_bvids": [
       "BV1ExyXzGE9W",
@@ -420,7 +485,9 @@
     "license": "NOASSERTION",
     "first_video_bvid": "BV1PgyDzyE9Q",
     "first_video_title": "GitHub 又出狠活！3.4k 星的 Git 练习场，交张女装照——Dress",
+    "first_video_url": "https://www.bilibili.com/video/BV1PgyDzyE9Q",
     "first_video_created": 1795436198,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1PgyDzyE9Q"
@@ -437,7 +504,9 @@
     "license": null,
     "first_video_bvid": "BV1rXy5zuE4E",
     "first_video_title": "GitHub 又出狠活！知乎评论连楼中楼抓全，签名自己算——ZhihuApis",
+    "first_video_url": "https://www.bilibili.com/video/BV1rXy5zuE4E",
     "first_video_created": 1795352719,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1rXy5zuE4E"
@@ -454,7 +523,9 @@
     "license": null,
     "first_video_bvid": "BV1z3yGzbEHo",
     "first_video_title": "GitHub 又出狠活！小红书爬虫 8.5k 星，笔记评论私信全拿下——Spider_XHS",
+    "first_video_url": "https://www.bilibili.com/video/BV1z3yGzbEHo",
     "first_video_created": 1795316400,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1z3yGzbEHo"
@@ -471,7 +542,9 @@
     "license": "MIT",
     "first_video_bvid": "BV1BaypzREST",
     "first_video_title": "GitHub 又出狠活！一个快捷键就冒出一张便签，Markdown 双栏实时预览，斩获 5.6k Stars——花笺",
+    "first_video_url": "https://www.bilibili.com/video/BV1BaypzREST",
     "first_video_created": 1795177500,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1BaypzREST"
@@ -488,7 +561,9 @@
     "license": "GPL-3.0",
     "first_video_bvid": "BV1uLsY6BELg",
     "first_video_title": "GitHub 又出狠活！一篇文章同步 29 个平台，斩获 6.6k Stars，公众号、知乎、掘金全给草稿——Wechatsync",
+    "first_video_url": "https://www.bilibili.com/video/BV1uLsY6BELg",
     "first_video_created": 1795098180,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1uLsY6BELg"
@@ -505,7 +580,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV17Rs865EaV",
     "first_video_title": "GitHub 又出狠活！一本 .txt 换 26 个文件：书评、人物卡、人物图全自动——novel-scan",
+    "first_video_url": "https://www.bilibili.com/video/BV17Rs865EaV",
     "first_video_created": 1795088987,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV17Rs865EaV"
@@ -522,7 +599,9 @@
     "license": "Apache-2.0",
     "first_video_bvid": "BV1VYsm6pEfm",
     "first_video_title": "好家伙！Github又出狠活神器！抓包、MITM、指纹伪装塞进一个客户端，斩获 3.9k Stars，AI 还能自己写协议分析报告",
+    "first_video_url": "https://www.bilibili.com/video/BV1VYsm6pEfm",
     "first_video_created": 1794987867,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1VYsm6pEfm"
@@ -539,7 +618,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV1P7s66nE6T",
     "first_video_title": "狠活！Github又出狠活神器！斩获 6.5k Stars，音乐下载这块最高的山来了！一个搜索框搜遍网易云、QQ、酷狗、酷我、咪咕、汽水等 14 个音源",
+    "first_video_url": "https://www.bilibili.com/video/BV1P7s66nE6T",
     "first_video_created": 1794929591,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1P7s66nE6T"
@@ -556,7 +637,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV1ZVsu6QEC4",
     "first_video_title": "夯到爆！Github又出狠活神器！斩获36.9k Stars，录屏剪辑这块最高的山来了！支持自动缩放、光标美化、点击动效、一键套背景、60帧导出等功能",
+    "first_video_url": "https://www.bilibili.com/video/BV1ZVsu6QEC4",
     "first_video_created": 1794874355,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1ZVsu6QEC4"
@@ -573,7 +656,9 @@
     "license": "MIT",
     "first_video_bvid": "BV14WorBTEBU",
     "first_video_title": "无限白嫖 Copilot？MCP-Chat 开源神技实测！把 IDE AI 变成免费 OpenAI API，Token 随便刷不花钱！",
+    "first_video_url": "https://www.bilibili.com/video/BV14WorBTEBU",
     "first_video_created": 1777287163,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV14WorBTEBU"
@@ -590,7 +675,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV1tdDuBeE3b",
     "first_video_title": "【开源推荐】用Go语言打造的跨平台小说神器，支持Web与桌面端",
+    "first_video_url": "https://www.bilibili.com/video/BV1tdDuBeE3b",
     "first_video_created": 1775305125,
+    "platform": "B站",
     "video_count": 2,
     "video_bvids": [
       "BV1tdDuBeE3b",
@@ -608,7 +695,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV1rzwJzLEfr",
     "first_video_title": "🥵我的大刀早已饥渴难耐了🥵",
+    "first_video_url": "https://www.bilibili.com/video/BV1rzwJzLEfr",
     "first_video_created": 1773405473,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1rzwJzLEfr"
@@ -625,7 +714,9 @@
     "license": "Apache-2.0",
     "first_video_bvid": "BV1TwNAz7EBC",
     "first_video_title": "【开源推荐】拒绝水印烦恼！这款免费 AI 神器一键清除视频水印，画质无损还支持动态移除！",
+    "first_video_url": "https://www.bilibili.com/video/BV1TwNAz7EBC",
     "first_video_created": 1772882105,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1TwNAz7EBC"
@@ -642,7 +733,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV1TmPYzNEQe",
     "first_video_title": "【开源推荐】B站运营黑科技！自动帮粉丝视频三连+查看热度标签，粉丝粘性暴涨！",
+    "first_video_url": "https://www.bilibili.com/video/BV1TmPYzNEQe",
     "first_video_created": 1772870096,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1TmPYzNEQe"
@@ -659,7 +752,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV1WXAizeEZ9",
     "first_video_title": "【开源推荐】考研估分神器！Go语言打造实时排行榜系统，一键部署超简单",
+    "first_video_url": "https://www.bilibili.com/video/BV1WXAizeEZ9",
     "first_video_created": 1772338643,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1WXAizeEZ9"
@@ -676,7 +771,9 @@
     "license": null,
     "first_video_bvid": "BV16BcpzUErv",
     "first_video_title": "【开源项目推荐】QQ表白墙：自动化表白墙运营",
+    "first_video_url": "https://www.bilibili.com/video/BV16BcpzUErv",
     "first_video_created": 1771044269,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV16BcpzUErv"
@@ -693,7 +790,9 @@
     "license": "AGPL-3.0",
     "first_video_bvid": "BV1684y1A76v",
     "first_video_title": "【开源项目推荐】go语言编写、github 1k fork的QQ机器人项目",
+    "first_video_url": "https://www.bilibili.com/video/BV1684y1A76v",
     "first_video_created": 1678732507,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1684y1A76v"
@@ -710,7 +809,9 @@
     "license": "Apache-2.0",
     "first_video_bvid": "BV1Wd4y1E7Q2",
     "first_video_title": "【开源项目推荐】把服务器变成一个云盘------filebrowser",
+    "first_video_url": "https://www.bilibili.com/video/BV1Wd4y1E7Q2",
     "first_video_created": 1673171861,
+    "platform": "B站",
     "video_count": 1,
     "video_bvids": [
       "BV1Wd4y1E7Q2"

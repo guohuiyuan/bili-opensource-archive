@@ -6,10 +6,10 @@
 | 统计项 | 数值 |
 |---|---|
 | UP 主空间 | [3493078960703680](https://space.bilibili.com/3493078960703680) |
-| 开源推荐期数 | **42 期**（空间共 70 条投稿，其余为非开源内容，未收录） |
-| 去重仓库 | **42 个**（累计 ★ 572,195） |
+| 推荐内容 | **B 站 42 期**（空间共 70 条投稿，其余为非开源内容） + 抖音 1 条 |
+| 去重仓库 | **43 个**（累计 ★ 573,349） |
 | 时间跨度 | 2022-11-26 ~ 2026-12-10 |
-| 最近更新 | 2026-12-11 10:05 |
+| 最近更新 | 2026-12-11 10:41 |
 
 > 数据自动生成：`scripts/fetch_bili_space.py` → `scripts/extract_repos.py` → `scripts/build_archive.py`。
 > 简介里的链接有 `https://github.com/owner/repo` 和裸写 `owner/repo` 两种形式，脚本都已覆盖；
@@ -17,54 +17,55 @@
 > 一期塞进二三十个项目的《大肥鱼开源榜》噪音过大，未计入本档案。
 > 两张表均按**推荐时间倒序**，最新一期在最上面。
 
-## 一、项目总表（按首次推荐时间倒序，42 个）
+## 项目总表（按首次推荐时间倒序，43 个）
 
-| # | 项目 | ★ | 语言 | 一句话简介 | 首次推荐 | BV |
+| # | 项目 | ★ | 语言 | 一句话简介 | 首次推荐 | 出处 |
 |---:|---|---:|---|---|---|---|
-| 1 | [andrewngcanton-gif/MCP-SuperAssistant-G](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) | 746 | TypeScript | Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit… | 2026-12-10 | [`BV1XcCjzZERn`](https://www.bilibili.com/video/BV1XcCjzZERn) |
-| 2 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 33.1k | TypeScript | Clone any viral video with AI agents. Not just a script, the whole workflow: swa… | 2026-12-09 | [`BV1UnCazcEYF`](https://www.bilibili.com/video/BV1UnCazcEYF) |
-| 3 | [Kiteretsu77/CodecOPSD](https://github.com/Kiteretsu77/CodecOPSD) | 149 | Python | Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA… | 2026-12-09 | [`BV1WPCbzLEWR`](https://www.bilibili.com/video/BV1WPCbzLEWR) |
-| 4 | [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | 5.1k | Python | Motion films that never cut to the next slide: every beat grows out of the one b… | 2026-12-07 | [`BV1fFkUzREPA`](https://www.bilibili.com/video/BV1fFkUzREPA) |
-| 5 | [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) | 1.2k | C++ | Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS… | 2026-12-05 | [`BV1e5CwzXEzc`](https://www.bilibili.com/video/BV1e5CwzXEzc) |
-| 6 | [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook) | 104.7k | - | Programmer's guide about how to cook at home. | 2026-12-05 | [`BV1ra1YzbEQo`](https://www.bilibili.com/video/BV1ra1YzbEQo) |
-| 7 | [Molunerfinn/PicGo](https://github.com/Molunerfinn/PicGo) | 27.6k | TypeScript | :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian,… | 2026-12-04 | [`BV1VmkWz2Etf`](https://www.bilibili.com/video/BV1VmkWz2Etf) |
-| 8 | [billryan/resume](https://github.com/billryan/resume) | 11.6k | TeX | An elegant \LaTeX\ résumé template. 大陆镜像 https://gods.coding.net/p/resume/git | 2026-12-04 | [`BV1XK1hzBEwB`](https://www.bilibili.com/video/BV1XK1hzBEwB) |
-| 9 | [hijiangtao/resume](https://github.com/hijiangtao/resume) | 3.8k | TeX | 个人中文简历 Latex 源码 https://hijiangtao.github.io/ | 2026-12-04 | [`BV1XK1hzBEwB`](https://www.bilibili.com/video/BV1XK1hzBEwB) |
-| 10 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 83.0k | Python | Learn AI Engineering! Learn it. Build it. Ship it for others. | 2026-12-03 | [`BV1Cs1hzxE2D`](https://www.bilibili.com/video/BV1Cs1hzxE2D) |
-| 11 | [itorr/nbnhhsh](https://github.com/itorr/nbnhhsh) | 6.3k | JavaScript | 😩「能不能好好说话？」 拼音首字母缩写翻译工具 | 2026-12-02 | [`BV1KE1hzhEQ3`](https://www.bilibili.com/video/BV1KE1hzhEQ3) |
-| 12 | [BigKunLun/Agent-Interview-100](https://github.com/BigKunLun/Agent-Interview-100) | 542 | HTML | AI Agent 面试知识库 100 题 \| 涵盖 Agent 架构、RAG、工具使用、多 Agent、记忆、规划推理、提示工程、评估、安全对齐、生产部署、框… | 2026-12-01 | [`BV12k1RzwEkY`](https://www.bilibili.com/video/BV12k1RzwEkY) |
-| 13 | [sol1560/Captae](https://github.com/sol1560/Captae) | 2.4k | Rust | Local media downloader and library for macOS, Windows and Linux, with a browser… | 2026-11-30 | [`BV1hf12zEEQ9`](https://www.bilibili.com/video/BV1hf12zEEQ9) |
-| 14 | [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | 2.9k | JavaScript | 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏 | 2026-11-29 | [`BV1XY13zEEcx`](https://www.bilibili.com/video/BV1XY13zEEcx) |
-| 15 | [guohuiyuan/shotcraft](https://github.com/guohuiyuan/shotcraft) | 3 | Python | 自动化人像摄影技巧图文生成引擎 & Agent Skill｜联动 PoseWear 参考图库、Female Portrait Director 导演优化与 Na… | 2026-11-28 | [`BV1AT1uzbE55`](https://www.bilibili.com/video/BV1AT1uzbE55) |
-| 16 | [guohuiyuan/sprite2video](https://github.com/guohuiyuan/sprite2video) | 3 | TypeScript | 一篇文章 / GitHub 仓库 → 带角色贴图库、连续代码动效、动作绑定音效、AI 配音与 B 站投稿三件套的 Remotion 视频工作台 & Agent… | 2026-11-28 | [`BV1Ni1tzHEe2`](https://www.bilibili.com/video/BV1Ni1tzHEe2) |
-| 17 | [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 79.0k | HTML | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原… | 2026-11-27 | [`BV1W91szGEQs`](https://www.bilibili.com/video/BV1W91szGEQs) |
-| 18 | [liyue-aigc/female-portrait-director](https://github.com/liyue-aigc/female-portrait-director) | 1.8k | - | A modular Codex Skill for directing and expanding detailed AI female portrait pr… | 2026-11-27 | [`BV1Nb1Wz6EcA`](https://www.bilibili.com/video/BV1Nb1Wz6EcA) |
-| 19 | [darkmatter2048/WindowsCleaner](https://github.com/darkmatter2048/WindowsCleaner) | 5.4k | Rust | Windows Cleaner——专治C盘爆红及各种不服！ | 2026-11-27 | [`BV15w1JzkE3K`](https://www.bilibili.com/video/BV15w1JzkE3K) |
-| 20 | [able8/weread-hot-booklists](https://github.com/able8/weread-hot-booklists) | 1.1k | Go | 微信读书 热门书单榜 热门笔记 | 2026-11-26 | [`BV1X21JzrEaz`](https://www.bilibili.com/video/BV1X21JzrEaz) |
-| 21 | [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 62.7k | - | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 | 2026-11-25 | [`BV1SyyrzbE3z`](https://www.bilibili.com/video/BV1SyyrzbE3z) |
-| 22 | [lijigang/ljg-skills](https://github.com/lijigang/ljg-skills) | 7.9k | TypeScript | - | 2026-11-25 | [`BV1ZAy6zBEfv`](https://www.bilibili.com/video/BV1ZAy6zBEfv) |
-| 23 | [SXP-Simon/Panache](https://github.com/SXP-Simon/Panache) | 1.0k | Rust | 「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, a… | 2026-11-24 | [`BV1yxyfzvEG3`](https://www.bilibili.com/video/BV1yxyfzvEG3) |
-| 24 | [atuizz/posewear](https://github.com/atuizz/posewear) | 2.6k | JavaScript | 12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference… | 2026-11-23 | [`BV1ExyXzGE9W`](https://www.bilibili.com/video/BV1ExyXzGE9W) |
-| 25 | [Cute-Dress/Dress](https://github.com/Cute-Dress/Dress) | 3.5k | Python | 好耶 是女装 \| 备份·接受PR | 2026-11-23 | [`BV1PgyDzyE9Q`](https://www.bilibili.com/video/BV1PgyDzyE9Q) |
-| 26 | [cv-cat/ZhihuApis](https://github.com/cv-cat/ZhihuApis) | 66 | JavaScript | 知乎算法逆向 | 2026-11-22 | [`BV1rXy5zuE4E`](https://www.bilibili.com/video/BV1rXy5zuE4E) |
-| 27 | [cv-cat/Spider_XHS](https://github.com/cv-cat/Spider_XHS) | 8.7k | Python | 小红书爬虫数据采集，小红书逆向，私信，直播，小红书全域运营解决方案 | 2026-11-22 | [`BV1z3yGzbEHo`](https://www.bilibili.com/video/BV1z3yGzbEHo) |
-| 28 | [Achilng/floral-notepaper](https://github.com/Achilng/floral-notepaper) | 5.7k | Rust | 花笺，轻量优雅的跨平台桌面便签工具，支持 Markdown 编辑与预览 | 2026-11-20 | [`BV1BaypzREST`](https://www.bilibili.com/video/BV1BaypzREST) |
-| 29 | [wechatsync/Wechatsync](https://github.com/wechatsync/Wechatsync) | 6.7k | TypeScript | 一键同步文章到多个内容平台，支持今日头条、WordPress、知乎、简书、掘金、CSDN、typecho各大平台，一次发布，多平台同步发布。解放个人生产力 | 2026-11-19 | [`BV1uLsY6BELg`](https://www.bilibili.com/video/BV1uLsY6BELg) |
-| 30 | [guohuiyuan/novel-scan](https://github.com/guohuiyuan/novel-scan) | 13 | Python | 长篇网文扫书 Agent Skill：一本 .txt 进去，出来一套能直接发的扫书稿（标题党大标题 + 封面 + 8 维评分 + 简介 + 男主卡 + 女主逐条… | 2026-11-19 | [`BV17Rs865EaV`](https://www.bilibili.com/video/BV17Rs865EaV) |
-| 31 | [Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer) | 4.0k | TypeScript | 全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   \|  All… | 2026-11-18 | [`BV1VYsm6pEfm`](https://www.bilibili.com/video/BV1VYsm6pEfm) |
-| 32 | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl) | 7.3k | Go | 一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平… | 2026-11-17 | [`BV1P7s66nE6T`](https://www.bilibili.com/video/BV1P7s66nE6T) |
-| 33 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 38.3k | TypeScript | Create polished demo videos without editing skills. Mac/Windows/Linux | 2026-11-17 | [`BV1ZVsu6QEC4`](https://www.bilibili.com/video/BV1ZVsu6QEC4) |
-| 34 | [maile456/mcp-chat](https://github.com/maile456/mcp-chat) | 43 | Vue | 把 IDE 里的 AI（Copilot/Cursor/Windsurf）变成 ChatGPT + OpenAI API。一次对话，无限调用 | 2026-04-27 | [`BV14WorBTEBU`](https://www.bilibili.com/video/BV14WorBTEBU) |
-| 35 | [guohuiyuan/go-novel-dl](https://github.com/guohuiyuan/go-novel-dl) | 496 | Go | go-novel-dl 是 Go 语言开发的多源小说下载器，支持 CLI 与 Web 界面，可跨站点并发搜索、一键下载并导出，已适配 ESJZone、SFACG… | 2026-04-04 | [`BV1tdDuBeE3b`](https://www.bilibili.com/video/BV1tdDuBeE3b) |
-| 36 | [shskjw/astrbot_plugin_shoubanhua](https://github.com/shskjw/astrbot_plugin_shoubanhua) | 75 | Python | 支持第三方所有OpenAI绘图格式和原生Google Gemini 终极缝合怪，文生图/图生图插件 | 2026-03-13 | [`BV1rzwJzLEfr`](https://www.bilibili.com/video/BV1rzwJzLEfr) |
-| 37 | [YaoFANGUK/video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover) | 14.1k | Python | 基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for… | 2026-03-07 | [`BV1TwNAz7EBC`](https://www.bilibili.com/video/BV1TwNAz7EBC) |
-| 38 | [guohuiyuan/bilibili-up-admin](https://github.com/guohuiyuan/bilibili-up-admin) | 25 | Go | - | 2026-03-07 | [`BV1TmPYzNEQe`](https://www.bilibili.com/video/BV1TmPYzNEQe) |
-| 39 | [guohuiyuan/ky-score-system](https://github.com/guohuiyuan/ky-score-system) | 0 | Go Template | 基于 Go 语言和动态配置构建的高性能、极简、开箱即用的考研估分与志愿填报辅助系统。 | 2026-03-01 | [`BV1WXAizeEZ9`](https://www.bilibili.com/video/BV1WXAizeEZ9) |
-| 40 | [guohuiyuan/qzonewall-go](https://github.com/guohuiyuan/qzonewall-go) | 11 | Go | 一个给 QQ 群用的「表白墙/投稿墙」服务。 | 2026-02-14 | [`BV16BcpzUErv`](https://www.bilibili.com/video/BV16BcpzUErv) |
-| 41 | [FloatTech/ZeroBot-Plugin](https://github.com/FloatTech/ZeroBot-Plugin) | 2.6k | Go | 基于 ZeroBot 的 OneBot 插件 | 2023-03-14 | [`BV1684y1A76v`](https://www.bilibili.com/video/BV1684y1A76v) |
-| 42 | [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) 🗄️ | 35.8k | Go | File Browser provides a file managing interface within a specified directory and… | 2023-01-08 | [`BV1Wd4y1E7Q2`](https://www.bilibili.com/video/BV1Wd4y1E7Q2) |
+| 1 | [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | 1.2k | TypeScript | 小电视空降助手（Re 复活版？） | — | [抖音](https://www.douyin.com/video/7717537303664626979) |
+| 2 | [andrewngcanton-gif/MCP-SuperAssistant-G](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) | 746 | TypeScript | Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit… | 2026-12-10 | [`BV1XcCjzZERn`](https://www.bilibili.com/video/BV1XcCjzZERn) |
+| 3 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 33.1k | TypeScript | Clone any viral video with AI agents. Not just a script, the whole workflow: swa… | 2026-12-09 | [`BV1UnCazcEYF`](https://www.bilibili.com/video/BV1UnCazcEYF) |
+| 4 | [Kiteretsu77/CodecOPSD](https://github.com/Kiteretsu77/CodecOPSD) | 149 | Python | Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA… | 2026-12-09 | [`BV1WPCbzLEWR`](https://www.bilibili.com/video/BV1WPCbzLEWR) |
+| 5 | [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | 5.1k | Python | Motion films that never cut to the next slide: every beat grows out of the one b… | 2026-12-07 | [`BV1fFkUzREPA`](https://www.bilibili.com/video/BV1fFkUzREPA) |
+| 6 | [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) | 1.2k | C++ | Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS… | 2026-12-05 | [`BV1e5CwzXEzc`](https://www.bilibili.com/video/BV1e5CwzXEzc) |
+| 7 | [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook) | 104.7k | - | Programmer's guide about how to cook at home. | 2026-12-05 | [`BV1ra1YzbEQo`](https://www.bilibili.com/video/BV1ra1YzbEQo) |
+| 8 | [Molunerfinn/PicGo](https://github.com/Molunerfinn/PicGo) | 27.6k | TypeScript | :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian,… | 2026-12-04 | [`BV1VmkWz2Etf`](https://www.bilibili.com/video/BV1VmkWz2Etf) |
+| 9 | [billryan/resume](https://github.com/billryan/resume) | 11.6k | TeX | An elegant \LaTeX\ résumé template. 大陆镜像 https://gods.coding.net/p/resume/git | 2026-12-04 | [`BV1XK1hzBEwB`](https://www.bilibili.com/video/BV1XK1hzBEwB) |
+| 10 | [hijiangtao/resume](https://github.com/hijiangtao/resume) | 3.8k | TeX | 个人中文简历 Latex 源码 https://hijiangtao.github.io/ | 2026-12-04 | [`BV1XK1hzBEwB`](https://www.bilibili.com/video/BV1XK1hzBEwB) |
+| 11 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 83.0k | Python | Learn AI Engineering! Learn it. Build it. Ship it for others. | 2026-12-03 | [`BV1Cs1hzxE2D`](https://www.bilibili.com/video/BV1Cs1hzxE2D) |
+| 12 | [itorr/nbnhhsh](https://github.com/itorr/nbnhhsh) | 6.3k | JavaScript | 😩「能不能好好说话？」 拼音首字母缩写翻译工具 | 2026-12-02 | [`BV1KE1hzhEQ3`](https://www.bilibili.com/video/BV1KE1hzhEQ3) |
+| 13 | [BigKunLun/Agent-Interview-100](https://github.com/BigKunLun/Agent-Interview-100) | 542 | HTML | AI Agent 面试知识库 100 题 \| 涵盖 Agent 架构、RAG、工具使用、多 Agent、记忆、规划推理、提示工程、评估、安全对齐、生产部署、框… | 2026-12-01 | [`BV12k1RzwEkY`](https://www.bilibili.com/video/BV12k1RzwEkY) |
+| 14 | [sol1560/Captae](https://github.com/sol1560/Captae) | 2.4k | Rust | Local media downloader and library for macOS, Windows and Linux, with a browser… | 2026-11-30 | [`BV1hf12zEEQ9`](https://www.bilibili.com/video/BV1hf12zEEQ9) |
+| 15 | [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | 2.9k | JavaScript | 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏 | 2026-11-29 | [`BV1XY13zEEcx`](https://www.bilibili.com/video/BV1XY13zEEcx) |
+| 16 | [guohuiyuan/shotcraft](https://github.com/guohuiyuan/shotcraft) | 3 | Python | 自动化人像摄影技巧图文生成引擎 & Agent Skill｜联动 PoseWear 参考图库、Female Portrait Director 导演优化与 Na… | 2026-11-28 | [`BV1AT1uzbE55`](https://www.bilibili.com/video/BV1AT1uzbE55) |
+| 17 | [guohuiyuan/sprite2video](https://github.com/guohuiyuan/sprite2video) | 3 | TypeScript | 一篇文章 / GitHub 仓库 → 带角色贴图库、连续代码动效、动作绑定音效、AI 配音与 B 站投稿三件套的 Remotion 视频工作台 & Agent… | 2026-11-28 | [`BV1Ni1tzHEe2`](https://www.bilibili.com/video/BV1Ni1tzHEe2) |
+| 18 | [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 79.0k | HTML | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原… | 2026-11-27 | [`BV1W91szGEQs`](https://www.bilibili.com/video/BV1W91szGEQs) |
+| 19 | [liyue-aigc/female-portrait-director](https://github.com/liyue-aigc/female-portrait-director) | 1.8k | - | A modular Codex Skill for directing and expanding detailed AI female portrait pr… | 2026-11-27 | [`BV1Nb1Wz6EcA`](https://www.bilibili.com/video/BV1Nb1Wz6EcA) |
+| 20 | [darkmatter2048/WindowsCleaner](https://github.com/darkmatter2048/WindowsCleaner) | 5.4k | Rust | Windows Cleaner——专治C盘爆红及各种不服！ | 2026-11-27 | [`BV15w1JzkE3K`](https://www.bilibili.com/video/BV15w1JzkE3K) |
+| 21 | [able8/weread-hot-booklists](https://github.com/able8/weread-hot-booklists) | 1.1k | Go | 微信读书 热门书单榜 热门笔记 | 2026-11-26 | [`BV1X21JzrEaz`](https://www.bilibili.com/video/BV1X21JzrEaz) |
+| 22 | [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 62.7k | - | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 | 2026-11-25 | [`BV1SyyrzbE3z`](https://www.bilibili.com/video/BV1SyyrzbE3z) |
+| 23 | [lijigang/ljg-skills](https://github.com/lijigang/ljg-skills) | 7.9k | TypeScript | - | 2026-11-25 | [`BV1ZAy6zBEfv`](https://www.bilibili.com/video/BV1ZAy6zBEfv) |
+| 24 | [SXP-Simon/Panache](https://github.com/SXP-Simon/Panache) | 1.0k | Rust | 「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, a… | 2026-11-24 | [`BV1yxyfzvEG3`](https://www.bilibili.com/video/BV1yxyfzvEG3) |
+| 25 | [atuizz/posewear](https://github.com/atuizz/posewear) | 2.6k | JavaScript | 12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference… | 2026-11-23 | [`BV1ExyXzGE9W`](https://www.bilibili.com/video/BV1ExyXzGE9W) |
+| 26 | [Cute-Dress/Dress](https://github.com/Cute-Dress/Dress) | 3.5k | Python | 好耶 是女装 \| 备份·接受PR | 2026-11-23 | [`BV1PgyDzyE9Q`](https://www.bilibili.com/video/BV1PgyDzyE9Q) |
+| 27 | [cv-cat/ZhihuApis](https://github.com/cv-cat/ZhihuApis) | 66 | JavaScript | 知乎算法逆向 | 2026-11-22 | [`BV1rXy5zuE4E`](https://www.bilibili.com/video/BV1rXy5zuE4E) |
+| 28 | [cv-cat/Spider_XHS](https://github.com/cv-cat/Spider_XHS) | 8.7k | Python | 小红书爬虫数据采集，小红书逆向，私信，直播，小红书全域运营解决方案 | 2026-11-22 | [`BV1z3yGzbEHo`](https://www.bilibili.com/video/BV1z3yGzbEHo) |
+| 29 | [Achilng/floral-notepaper](https://github.com/Achilng/floral-notepaper) | 5.7k | Rust | 花笺，轻量优雅的跨平台桌面便签工具，支持 Markdown 编辑与预览 | 2026-11-20 | [`BV1BaypzREST`](https://www.bilibili.com/video/BV1BaypzREST) |
+| 30 | [wechatsync/Wechatsync](https://github.com/wechatsync/Wechatsync) | 6.7k | TypeScript | 一键同步文章到多个内容平台，支持今日头条、WordPress、知乎、简书、掘金、CSDN、typecho各大平台，一次发布，多平台同步发布。解放个人生产力 | 2026-11-19 | [`BV1uLsY6BELg`](https://www.bilibili.com/video/BV1uLsY6BELg) |
+| 31 | [guohuiyuan/novel-scan](https://github.com/guohuiyuan/novel-scan) | 13 | Python | 长篇网文扫书 Agent Skill：一本 .txt 进去，出来一套能直接发的扫书稿（标题党大标题 + 封面 + 8 维评分 + 简介 + 男主卡 + 女主逐条… | 2026-11-19 | [`BV17Rs865EaV`](https://www.bilibili.com/video/BV17Rs865EaV) |
+| 32 | [Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer) | 4.0k | TypeScript | 全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   \|  All… | 2026-11-18 | [`BV1VYsm6pEfm`](https://www.bilibili.com/video/BV1VYsm6pEfm) |
+| 33 | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl) | 7.3k | Go | 一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平… | 2026-11-17 | [`BV1P7s66nE6T`](https://www.bilibili.com/video/BV1P7s66nE6T) |
+| 34 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 38.3k | TypeScript | Create polished demo videos without editing skills. Mac/Windows/Linux | 2026-11-17 | [`BV1ZVsu6QEC4`](https://www.bilibili.com/video/BV1ZVsu6QEC4) |
+| 35 | [maile456/mcp-chat](https://github.com/maile456/mcp-chat) | 43 | Vue | 把 IDE 里的 AI（Copilot/Cursor/Windsurf）变成 ChatGPT + OpenAI API。一次对话，无限调用 | 2026-04-27 | [`BV14WorBTEBU`](https://www.bilibili.com/video/BV14WorBTEBU) |
+| 36 | [guohuiyuan/go-novel-dl](https://github.com/guohuiyuan/go-novel-dl) | 496 | Go | go-novel-dl 是 Go 语言开发的多源小说下载器，支持 CLI 与 Web 界面，可跨站点并发搜索、一键下载并导出，已适配 ESJZone、SFACG… | 2026-04-04 | [`BV1tdDuBeE3b`](https://www.bilibili.com/video/BV1tdDuBeE3b) |
+| 37 | [shskjw/astrbot_plugin_shoubanhua](https://github.com/shskjw/astrbot_plugin_shoubanhua) | 75 | Python | 支持第三方所有OpenAI绘图格式和原生Google Gemini 终极缝合怪，文生图/图生图插件 | 2026-03-13 | [`BV1rzwJzLEfr`](https://www.bilibili.com/video/BV1rzwJzLEfr) |
+| 38 | [YaoFANGUK/video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover) | 14.1k | Python | 基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for… | 2026-03-07 | [`BV1TwNAz7EBC`](https://www.bilibili.com/video/BV1TwNAz7EBC) |
+| 39 | [guohuiyuan/bilibili-up-admin](https://github.com/guohuiyuan/bilibili-up-admin) | 25 | Go | - | 2026-03-07 | [`BV1TmPYzNEQe`](https://www.bilibili.com/video/BV1TmPYzNEQe) |
+| 40 | [guohuiyuan/ky-score-system](https://github.com/guohuiyuan/ky-score-system) | 0 | Go Template | 基于 Go 语言和动态配置构建的高性能、极简、开箱即用的考研估分与志愿填报辅助系统。 | 2026-03-01 | [`BV1WXAizeEZ9`](https://www.bilibili.com/video/BV1WXAizeEZ9) |
+| 41 | [guohuiyuan/qzonewall-go](https://github.com/guohuiyuan/qzonewall-go) | 11 | Go | 一个给 QQ 群用的「表白墙/投稿墙」服务。 | 2026-02-14 | [`BV16BcpzUErv`](https://www.bilibili.com/video/BV16BcpzUErv) |
+| 42 | [FloatTech/ZeroBot-Plugin](https://github.com/FloatTech/ZeroBot-Plugin) | 2.6k | Go | 基于 ZeroBot 的 OneBot 插件 | 2023-03-14 | [`BV1684y1A76v`](https://www.bilibili.com/video/BV1684y1A76v) |
+| 43 | [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) 🗄️ | 35.8k | Go | File Browser provides a file managing interface within a specified directory and… | 2023-01-08 | [`BV1Wd4y1E7Q2`](https://www.bilibili.com/video/BV1Wd4y1E7Q2) |
 
-## 二、按视频归档（42 期，最近在前）
+## 按视频归档（42 期，最近在前）
 
 ### 2026-12-10 · [反重力额度又见底了？GitHub 这款开源神器直接救场！复用网页端订阅额度，让网页 AI 秒变本地编程助手](https://www.bilibili.com/video/BV1XcCjzZERn)
 
@@ -412,6 +413,14 @@
 | 项目 | ★ | 语言 | 简介 |
 |---|---:|---|---|
 | [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) | 35.8k | Go | File Browser provides a file managing interface within a specified dir… |
+
+## 其他平台推广（1 条）
+
+B 站之外同步发过的推广，人工登记（抖音视频页为 JS 渲染，脚本取不到发布日）。
+
+| 日期 | 平台 | 视频 | 项目 | ★ |
+|---|---|---|---|---:|
+| — | 抖音 | [看B站总被恰饭打断？953星开源神器BilibiliSponsorBlock自动跳广告](https://www.douyin.com/video/7717537303664626979) | [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | 1.2k |
 
 ## 数据文件
 

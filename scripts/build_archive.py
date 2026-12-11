@@ -49,6 +49,18 @@ MANUAL_REPOS = {
     "BV1684y1A76v": [("FloatTech/ZeroBot-Plugin", "Go 语言 QQ 机器人框架")],
 }
 
+# B 站之外的推广（抖音等），人工登记；created 为空表示发布日没取到
+EXTRA_ENTRIES = [
+    {
+        "repo": "BilibiliSponsorBlock/plugin",
+        "platform": "抖音",
+        "url": "https://www.douyin.com/video/7717537303664626979",
+        "title": "看B站总被恰饭打断？953星开源神器BilibiliSponsorBlock自动跳广告",
+        "created": None,
+        "note": "小电视空降助手（B 站恰饭/片头片尾自动空降）",
+    },
+]
+
 
 def gh_headers():
     h = {"Accept": "application/vnd.github+json", "User-Agent": "bili-gh-archive"}
@@ -178,6 +190,26 @@ def main():
     print(f"排除 {len(excluded)} 期（大肥鱼开源榜/指定不算），人工补录 "
           f"{sum(len(x) for b, x in MANUAL_REPOS.items() if b not in excluded)} 条")
 
+    # B 站之外的推广（抖音）直接登记，video_bvid 留空
+    for e in EXTRA_ENTRIES:
+        projects.append(
+            {
+                "repo": e["repo"],
+                "url": f"https://github.com/{e['repo']}",
+                "owner": e["repo"].split("/")[0],
+                "name": e["repo"].split("/")[1],
+                "video_bvid": "",
+                "video_url": e["url"],
+                "video_title": e["title"],
+                "video_created": e.get("created"),
+                "video_length": "",
+                "context": f"人工登记（{e['platform']} 端）：{e.get('note', '')}",
+                "manual": True,
+                "platform": e["platform"],
+            }
+        )
+    print(f"其他平台登记 {len(EXTRA_ENTRIES)} 条")
+
     uniq = OrderedDict()
     for p in projects:
         k = p["repo"].lower()
@@ -224,14 +256,16 @@ def main():
                 "license": m.get("license"),
                 "first_video_bvid": refs[0]["video_bvid"],
                 "first_video_title": refs[0]["video_title"],
+                "first_video_url": refs[0]["video_url"],
                 "first_video_created": refs[0]["video_created"],
+                "platform": refs[0].get("platform", "B站"),
                 "video_count": len(refs),
-                "video_bvids": [r["video_bvid"] for r in refs],
+                "video_bvids": [r["video_bvid"] for r in refs if r["video_bvid"]],
             }
         )
-    # 按「首次推荐时间」倒序，最近推荐的排在最前
-    master.sort(key=lambda x: (-(x["first_video_created"] or 0), -(x["stars"] or 0),
-                               x["repo"].lower()))
+    # 按「首次推荐时间」倒序，最近推荐的排在最前；日期未知（抖音）置顶
+    master.sort(key=lambda x: (-(x["first_video_created"] or 4102444800),
+                               -(x["stars"] or 0), x["repo"].lower()))
 
     with open(os.path.join(DATA, "repos.json"), "w", encoding="utf-8") as f:
         json.dump(master, f, ensure_ascii=False, indent=2)
@@ -276,6 +310,13 @@ def main():
             src_videos.append((v, rows))
     src_videos.sort(key=lambda t: -(t[0]["created"] or 0))
 
+    # B 站之外的推广条目（抖音等）
+    extra_rows = []
+    for e in EXTRA_ENTRIES:
+        m = meta.get(e["repo"].lower(), {})
+        if m.get("exists"):
+            extra_rows.append((e, m))
+
     # 标题明显是开源推荐、但简介里没留地址的期数 → 单独列在末尾待补
     has_repo = {p["video_bvid"] for p in projects}
     pending = [
@@ -294,7 +335,8 @@ def main():
     A("| 统计项 | 数值 |")
     A("|---|---|")
     A(f"| UP 主空间 | [{MID}]({SPACE}) |")
-    A(f"| 开源推荐期数 | **{len(src_videos)} 期**（空间共 {len(videos)} 条投稿，其余为非开源内容，未收录） |")
+    A(f"| 推荐内容 | **B 站 {len(src_videos)} 期**（空间共 {len(videos)} 条投稿，其余为非开源内容）"
+      f"{' + 抖音 ' + str(len(EXTRA_ENTRIES)) + ' 条' if EXTRA_ENTRIES else ''} |")
     A(f"| 去重仓库 | **{len(master)} 个**（累计 ★ {total_stars:,}） |")
     A(f"| 时间跨度 | {span} |")
     A(f"| 最近更新 | {datetime.now().strftime('%Y-%m-%d %H:%M')} |")
@@ -305,18 +347,21 @@ def main():
     A("> 一期塞进二三十个项目的《大肥鱼开源榜》噪音过大，未计入本档案。")
     A("> 两张表均按**推荐时间倒序**，最新一期在最上面。")
     A("")
-    A("## 一、项目总表（按首次推荐时间倒序，{n} 个）".format(n=len(master)))
+    A("## 项目总表（按首次推荐时间倒序，{n} 个）".format(n=len(master)))
     A("")
-    A("| # | 项目 | ★ | 语言 | 一句话简介 | 首次推荐 | BV |")
+    A("| # | 项目 | ★ | 语言 | 一句话简介 | 首次推荐 | 出处 |")
     A("|---:|---|---:|---|---|---|---|")
     for i, x in enumerate(master, 1):
         desc = cut(x["description"], 80)
         star_flag = " 🗄️" if x["archived"] else ""
+        if x["first_video_bvid"]:
+            src = f"[`{x['first_video_bvid']}`]({x['first_video_url']})"
+        else:
+            src = f"[{x['platform']}]({x['first_video_url']})"
         A(f"| {i} | [{x['repo']}]({x['url']}){star_flag} | {fmt_stars(x['stars'])} | "
-          f"{x['language'] or '-'} | {desc or '-'} | {fmt_ts(x['first_video_created'])} | "
-          f"[`{x['first_video_bvid']}`](https://www.bilibili.com/video/{x['first_video_bvid']}) |")
+          f"{x['language'] or '-'} | {desc or '-'} | {fmt_ts(x['first_video_created']) or '—'} | {src} |")
     A("")
-    A(f"## 二、按视频归档（{len(src_videos)} 期，最近在前）")
+    A(f"## 按视频归档（{len(src_videos)} 期，最近在前）")
     A("")
     for v, rows in src_videos:
         A(f"### {fmt_ts(v['created'])} · [{esc(v['title'])}]({v['url']})")
@@ -336,8 +381,20 @@ def main():
             A("> 该期简介未写仓库地址，表格中的仓库由作者确认后补入。")
             A("")
 
+    if extra_rows:
+        A(f"## 其他平台推广（{len(extra_rows)} 条）")
+        A("")
+        A("B 站之外同步发过的推广，人工登记（抖音视频页为 JS 渲染，脚本取不到发布日）。")
+        A("")
+        A("| 日期 | 平台 | 视频 | 项目 | ★ |")
+        A("|---|---|---|---|---:|")
+        for e, m in extra_rows:
+            A(f"| — | {e['platform']} | [{esc(e['title'])}]({e['url']}) | "
+              f"[{e['repo']}](https://github.com/{e['repo']}) | {fmt_stars(m.get('stars'))} |")
+        A("")
+
     if pending:
-        A(f"## 三、待补：标题提到开源项目但简介没留地址（{len(pending)} 期）")
+        A(f"## 待补：标题提到开源项目但简介没留地址（{len(pending)} 期）")
         A("")
         A("这几期看标题是在推荐开源项目，但简介正文为空或没有写地址，脚本无法自动收录。补完简介后重跑即可。")
         A("")
