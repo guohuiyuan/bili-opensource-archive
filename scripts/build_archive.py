@@ -1,0 +1,298 @@
+# -*- coding: utf-8 -*-
+"""为提取到的仓库补充 GitHub 元数据（stars / 语言 / 简介 / 是否存活），并生成 README。
+
+用法：
+  python scripts/build_archive.py            # 增量补元数据 + 重建 README
+  python scripts/build_archive.py --refresh  # 强制重新拉取全部元数据
+"""
+import argparse
+import csv
+import json
+import os
+import re
+import sys
+import time
+from collections import OrderedDict
+from datetime import datetime, timezone
+
+import requests
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data")
+RAW = os.path.join(DATA, "raw")
+CACHE = os.path.join(RAW, "gh_repos.json")
+TOKEN = os.environ.get("GITHUB_TOKEN") or ""
+
+MID = "3493078960703680"
+SPACE = f"https://space.bilibili.com/{MID}"
+
+# GitHub API 判定不存在 / 私有 → 从主表剔除（多半是简介里的笔误或非仓库写法）
+# 已知误判：简介里用斜杠并列两个工具名（如 markdownlint/textlint）
+MANUAL_DROP = {"markdownlint/textlint"}
+
+
+def gh_headers():
+    h = {"Accept": "application/vnd.github+json", "User-Agent": "bili-gh-archive"}
+    if TOKEN:
+        h["Authorization"] = f"Bearer {TOKEN}"
+    return h
+
+
+def load_cache():
+    if os.path.exists(CACHE):
+        with open(CACHE, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def save_cache(c):
+    with open(CACHE, "w", encoding="utf-8") as f:
+        json.dump(c, f, ensure_ascii=False, indent=2)
+
+
+def fetch_repo(full_name, cache, refresh=False):
+    key = full_name.lower()
+    if not refresh and key in cache:
+        return cache[key]
+    info = {"repo": full_name, "exists": False}
+    for attempt in range(3):
+        try:
+            r = requests.get(
+                f"https://api.github.com/repos/{full_name}",
+                headers=gh_headers(),
+                timeout=20,
+            )
+            if r.status_code == 200:
+                d = r.json()
+                info = {
+                    "repo": full_name,
+                    "exists": True,
+                    "url": d.get("html_url"),
+                    "stars": d.get("stargazers_count"),
+                    "forks": d.get("forks_count"),
+                    "language": d.get("language"),
+                    "description": (d.get("description") or "").strip(),
+                    "topics": d.get("topics") or [],
+                    "archived": d.get("archived", False),
+                    "pushed_at": d.get("pushed_at"),
+                    "created_at": d.get("created_at"),
+                    "license": (d.get("license") or {}).get("spdx_id"),
+                }
+                break
+            if r.status_code == 404:
+                info = {"repo": full_name, "exists": False, "error": "404"}
+                break
+            if r.status_code == 403:
+                print(f"  [warn] {full_name} 403 限流，稍后重试")
+                time.sleep(20)
+                continue
+            info = {"repo": full_name, "exists": False, "error": str(r.status_code)}
+            break
+        except Exception as e:  # noqa: BLE001
+            print(f"  [err] {full_name} {e}")
+            time.sleep(2 + attempt * 2)
+    cache[key] = info
+    return info
+
+
+def fmt_ts(ts):
+    if not ts:
+        return ""
+    return datetime.fromtimestamp(int(ts), tz=timezone.utc).astimezone().strftime("%Y-%m-%d")
+
+
+def fmt_stars(n):
+    if n is None:
+        return ""
+    if n >= 1000:
+        return f"{n/1000:.1f}k"
+    return str(n)
+
+
+def esc(s):
+    return (s or "").replace("|", "\\|").replace("\n", " ").strip()
+
+
+def cut(s, n):
+    s = esc(s)
+    if len(s) <= n:
+        return s
+    return s[:n].rstrip() + "…"
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--refresh", action="store_true")
+    args = ap.parse_args()
+
+    projects = json.load(open(os.path.join(DATA, "projects.json"), encoding="utf-8"))
+    videos = json.load(open(os.path.join(DATA, "videos.json"), encoding="utf-8"))
+    cache = load_cache()
+
+    uniq = OrderedDict()
+    for p in projects:
+        k = p["repo"].lower()
+        uniq.setdefault(k, p["repo"])
+
+    print(f"待校验仓库 {len(uniq)} 个（缓存 {len(cache)}）")
+    meta = {}
+    for i, (k, name) in enumerate(uniq.items(), 1):
+        cached = k in cache and not args.refresh
+        m = fetch_repo(name, cache, args.refresh)
+        meta[k] = m
+        flag = "ok" if m.get("exists") else "MISS"
+        print(f"  [{i}/{len(uniq)}] {flag:<4} {name} {fmt_stars(m.get('stars'))}" + (" (cached)" if cached else ""))
+        if not cached:
+            save_cache(cache)
+            time.sleep(0.4)
+    save_cache(cache)
+
+    # ---- 主表：去重仓库 + 首次推荐视频 ----
+    first_seen = {}
+    for p in sorted(projects, key=lambda x: x["video_created"] or 0):
+        k = p["repo"].lower()
+        if k not in first_seen:
+            first_seen[k] = p
+
+    master = []
+    dropped = []
+    for k, p in first_seen.items():
+        m = meta.get(k, {})
+        if p["repo"].lower() in MANUAL_DROP or not m.get("exists"):
+            dropped.append({"repo": p["repo"], "video": p["video_bvid"], "title": p["video_title"]})
+            continue
+        refs = [x for x in projects if x["repo"].lower() == k]
+        refs.sort(key=lambda x: x["video_created"] or 0)
+        master.append(
+            {
+                "repo": p["repo"],
+                "url": f"https://github.com/{p['repo']}",
+                "stars": m.get("stars"),
+                "language": m.get("language"),
+                "description": m.get("description") or "",
+                "archived": m.get("archived", False),
+                "pushed_at": m.get("pushed_at"),
+                "license": m.get("license"),
+                "first_video_bvid": refs[0]["video_bvid"],
+                "first_video_title": refs[0]["video_title"],
+                "first_video_created": refs[0]["video_created"],
+                "video_count": len(refs),
+                "video_bvids": [r["video_bvid"] for r in refs],
+            }
+        )
+    master.sort(key=lambda x: (-(x["stars"] or 0), x["repo"].lower()))
+
+    with open(os.path.join(DATA, "repos.json"), "w", encoding="utf-8") as f:
+        json.dump(master, f, ensure_ascii=False, indent=2)
+    with open(os.path.join(DATA, "repos.csv"), "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["repo", "url", "stars", "language", "description", "archived",
+                    "pushed_at", "first_video_bvid", "first_video_title", "video_count"])
+        for x in master:
+            w.writerow([x["repo"], x["url"], x["stars"], x["language"], x["description"],
+                        x["archived"], x["pushed_at"], x["first_video_bvid"],
+                        x["first_video_title"], x["video_count"]])
+
+    print(f"主表 {len(master)} 个仓库；剔除 {len(dropped)} 条 -> {[d['repo'] for d in dropped]}")
+
+    # ---- 生成 README ----
+    lines = []
+    A = lines.append
+    total_stars = sum(x["stars"] or 0 for x in master)
+    n_with_repo = sum(1 for v in videos if v["repo_count"] > 0)
+    dated = [v for v in videos if v["created"]]
+    span = f"{fmt_ts(min(v['created'] for v in dated))} ~ {fmt_ts(max(v['created'] for v in dated))}"
+
+    A("# 小锅饭 · B站开源推荐档案")
+    A("")
+    A("把 B 站 UP 主 [@小锅饭Official](%s) 每期视频简介里推荐过的 GitHub 开源项目，全部抓下来做成可检索的档案。" % SPACE)
+    A("每条记录都保留**出处视频**（BV 号 + 标题 + 发布时间）和**简介原文片段**，方便回到原片核对。")
+    A("")
+    A("| 统计项 | 数值 |")
+    A("|---|---|")
+    A(f"| UP 主空间 | [{MID}]({SPACE}) |")
+    A(f"| 收录视频 | {len(videos)} 个（其中 {n_with_repo} 个简介里带仓库地址） |")
+    A(f"| 去重仓库 | **{len(master)} 个**（累计 ★ {total_stars:,}） |")
+    A(f"| 时间跨度 | {span} |")
+    A(f"| 最近更新 | {datetime.now().strftime('%Y-%m-%d %H:%M')} |")
+    A("")
+    A("> 数据自动生成：`scripts/fetch_bili_space.py` → `scripts/extract_repos.py` → `scripts/build_archive.py`。")
+    A("> 简介里的链接有 `https://github.com/owner/repo` 和裸写 `owner/repo` 两种形式，脚本都已覆盖；")
+    A("> 所有仓库都通过了 GitHub API 校验（不存在的笔误写法会被剔除）。")
+    A("")
+    A("## 一、项目总表（按 Stars 排序，{n} 个）".format(n=len(master)))
+    A("")
+    A("| # | 项目 | ★ | 语言 | 一句话简介 | 首次推荐 |")
+    A("|---:|---|---:|---|---|---|")
+    for i, x in enumerate(master, 1):
+        desc = cut(x["description"], 80)
+        star_flag = " 🗄️" if x["archived"] else ""
+        A(f"| {i} | [{x['repo']}]({x['url']}){star_flag} | {fmt_stars(x['stars'])} | "
+          f"{x['language'] or '-'} | {desc or '-'} | [{fmt_ts(x['first_video_created'])}](https://www.bilibili.com/video/{x['first_video_bvid']}) |")
+    A("")
+    A("## 二、按视频归档")
+    A("")
+    by_video = OrderedDict()
+    for v in sorted(videos, key=lambda x: -(x["created"] or 0)):
+        by_video[v["bvid"]] = v
+    for bvid, v in by_video.items():
+        reps = [x for x in projects if x["video_bvid"] == bvid]
+        seen = set()
+        rows = []
+        for r in reps:
+            k = r["repo"].lower()
+            if k in seen:
+                continue
+            seen.add(k)
+            m = meta.get(k, {})
+            if k in MANUAL_DROP or not m.get("exists"):
+                continue
+            rows.append((r["repo"], m))
+        A(f"### {fmt_ts(v['created'])} · [{esc(v['title'])}]({v['url']})")
+        A("")
+        meta_bits = [f"`{bvid}`", f"时长 {v['length']}"]
+        if v.get("play") is not None:
+            meta_bits.append(f"播放 {v['play']:,}")
+        A("　".join(meta_bits))
+        A("")
+        if rows:
+            A("| 项目 | ★ | 语言 | 简介 |")
+            A("|---|---:|---|---|")
+            for name, m in rows:
+                A(f"| [{name}](https://github.com/{name}) | {fmt_stars(m.get('stars'))} | "
+                  f"{m.get('language') or '-'} | {cut(m.get('description'), 70) or '-'} |")
+        else:
+            A("_本期简介未留仓库地址（非开源推荐期，或简介正文为空）。_")
+        A("")
+
+    A("## 三、数据文件")
+    A("")
+    A("| 文件 | 说明 |")
+    A("|---|---|")
+    A("| `data/repos.json` / `data/repos.csv` | 去重后的仓库主表（含 stars、语言、首次推荐视频） |")
+    A("| `data/projects.json` / `data/projects.csv` | 「视频 → 仓库」明细，含简介原文片段 |")
+    A("| `data/videos.json` / `data/videos.csv` | 70 期视频清单（标题、时长、播放、命中仓库数） |")
+    A("| `data/raw/videos.json` | 原始抓取结果（含每期简介全文） |")
+    A("")
+    A("## 四、复现")
+    A("")
+    A("```bash")
+    A("# 1) 抓全量视频与简介（需要 B 站 cookie，见脚本内 BILI_COOKIE_FILE）")
+    A("python scripts/fetch_bili_space.py --mid %s" % MID)
+    A("# 2) 从简介中提取 GitHub 仓库")
+    A("python scripts/extract_repos.py")
+    A("# 3) 补 GitHub 元数据并重建 README（需 GITHUB_TOKEN，否则会限流）")
+    A("python scripts/build_archive.py")
+    A("```")
+    A("")
+    A("---")
+    A("")
+    A("本仓库仅做链接归档与索引，所有项目版权归各自作者所有。")
+
+    with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    print("README.md 已生成")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

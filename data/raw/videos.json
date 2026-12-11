@@ -1,0 +1,702 @@
+[
+  {
+    "bvid": "BV1XcCjzZERn",
+    "aid": 117759815982409,
+    "title": "反重力额度又见底了？GitHub 这款开源神器直接救场！复用网页端订阅额度，让网页 AI 秒变本地编程助手",
+    "created": 1796872279,
+    "length": "01:31",
+    "play": 3029,
+    "url": "https://www.bilibili.com/video/BV1XcCjzZERn",
+    "desc": "写代码正起劲，反重力提示额度耗尽，血压瞬间拉满？其实不用急着买昂贵的 API，现成的 Web 网页端订阅额度就能直接接进本地项目。\n这期拆解 GitHub 开源项目 MCP-SuperAssistant-G：一个社区增强版浏览器扩展，专门帮网页端 AI 打通本地 MCP 工具链——读代码、搜文件、改代码、跑测试再回传结果，整套多轮闭环全自动完成。它还精简了工具描述省上下文，遇到格式报错能一键自动重试，下载压缩包就能直接装。\n空降时间轴： 00:00 反重力额度见底？开源神器直接救场 00:14 写代码额度耗尽，先别急着买 API 00:20 把网页端订阅额度接进本地项目 00:27 社区增强版扩展，打通本地 MCP 工具链 00:33 读代码、搜文件、改代码、跑测试全自动 00:40 精简工具描述省上下文，报错一键重试 00:49 实测：做到一半的漫剧场景项目无缝接手 00:57 本地挂好 WebCodex 服务，网页 AI 看见工程目录 01:04 点一下始终允许，自动连工具跑脚本 01:13 几秒钟盘点视图尺寸、脚本逻辑和更新状态 01:20 反重力没额度别硬等，把网页端额度彻底盘活\n开源仓库（GPL-3.0 / MIT）：https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G\n你平时写代码遇到过额度见底的情况吗？是硬等、换号还是直接买 API？评论区聊聊。"
+  },
+  {
+    "bvid": "BV1UnCazcEYF",
+    "aid": 117753793026815,
+    "title": "GitHub狂揽3.28万星！开源神器Hypit一键复刻任何爆款，大肥鱼版奥利给实测",
+    "created": 1796780556,
+    "length": "01:06",
+    "play": 10958,
+    "url": "https://www.bilibili.com/video/BV1UnCazcEYF",
+    "desc": "GitHub 狂揽 3.28 万星、霸榜 Trendshift 日榜第一的开源 AI 视频复刻引擎 Hypit 到底有多狠？ 它不是简单扒一个脚本，而是用 SVML 视频标记语言把整条爆款视频的画面、镜头、字幕、配音、B-roll 和特效全部拆成可复用的工作流！一行命令装好 Agent Skill，扔进原视频就能换主角、换台词、换画风，批量产出上百个变体，而且免费开源不捆绑模型服务。\n本期直接拿经典名场面「朝阳冬泳怪鸽 · 奥利给」做实战测试：一句话让智能体把主角换成蓝发女仆「大肥鱼」、配大肥鱼音色全自动跑完 6 步工作流，片尾直接放上 14 秒左右同屏原声对比！\n开源项目地址：https://github.com/hypit-ai/hypit\n精准空降： 00:00 开场：3.28 万星开源神器 Hypit 霸榜实测 00:09 核心原理：SVML 全流程工作流复刻，一条命令出百个变体 00:26 实战演示：一句话让 AI Agent 把「奥利给」主角换成大肥鱼 00:34 全自动 6 步任务拆解、生成镜头并交货成片 00:51 高能片尾：原视频 vs 大肥鱼复刻版 14 秒同屏原声对比！\n你给这个大肥鱼版「奥利给」打几分？下一期想看我用它复刻哪条名场面？评论区点菜！"
+  },
+  {
+    "bvid": "BV1WPCbzLEWR",
+    "aid": 117751645542884,
+    "title": "MiniMax-H3视频生成提速8.4倍！CodecOPSD删掉70%冗余词元，单卡L20实测",
+    "created": 1796747764,
+    "length": "00:52",
+    "play": 2775,
+    "url": "https://www.bilibili.com/video/BV1WPCbzLEWR",
+    "desc": "用 MiniMax-H3 做多图加多视频参考生成一直又慢又吃显存？ 今天实测专为 MiniMax-H3 Ref2VA & MiniMax-H3-Image 打造的开源加速方案 CodecOPSD（On-Policy Codec Distillation）：利用视频编解码器对冗余参考条件词元做精准剪枝，平均删掉 70%（极端多参考最高 90%）冗余词元，再通过策略内自蒸馏 LoRA 保持画质几乎无损，平均去噪提速 1.9 倍、多参考场景最高提速 8.4 倍！支持 ComfyUI，12–32GB 消费级显卡也能运行。\n单卡 L20 实测数据（1344×768，768p 级别，非标准 1280×720）\n56 帧（2.33 秒）：生成耗时 73.1 秒 ｜ 峰值显存 27.7 GiB reserved ｜ 码率 2.25 Mbps\n124 帧（5.17 秒）：生成耗时 188.0 秒（去噪 169.8 秒，占总时间约 90%） ｜ 峰值显存 30.5 GiB reserved ｜ 码率 2.29 Mbps\n导出规格：H.264、24fps、1344×768、成片体积约 1.5 MB\n开源项目地址：https://github.com/Kiteretsu77/CodecOPSD\n章节空降\n00:00 开场：MiniMax-H3 视频生成最高提速 8.4 倍\n00:10 核心原理：专攻 MiniMax-H3 多参考加速，删七成词元 + ComfyUI 支持\n00:21 本地实测：三参考（白狗 + 海滩 + 荧光蓝海浪视频）融合演示\n00:34 单卡 L20 实测数据卡（可暂停查看 56 帧 / 124 帧耗时显存）\n00:39 最终出片效果：萨摩耶夜色荧光蓝海浪实录"
+  },
+  {
+    "bvid": "BV1ELkozmE2S",
+    "aid": 117748575311985,
+    "title": "《大肥鱼开源榜 #02》把B站当音乐播放器有多爽？23款支持B站音源的开源音乐神器双维算分！冠军174万分断层封王！",
+    "created": 1796700946,
+    "length": "10:39",
+    "play": 550,
+    "url": "https://www.bilibili.com/video/BV1ELkozmE2S",
+    "desc": "B站收藏夹攒满翻唱与 Live 却不好当歌单听？本期《大肥鱼开源榜 #02》把 23 款支持 B 站音源的开源音乐神器拉进公开双维公式（GitHub 开源分 + B 站专题视频互动分）实测算分，前十全员破十万！另有 6 款遗珠与 4 款闭源对照收在附页。\n章节空降： 00:00 注意事项 00:06 开场：把B站变免费音乐播放器 00:28 透明双维计分公式 00:36 23-17：轻量与新生代 03:00 16-11：插件与41分肉搏 05:09 10-04：前十全员破十万 07:43 TOP3：Alger/MusicFree/NeriPlayer 09:13 附页：6遗珠+4闭源对照 10:19 结语 & 下期征集\n主榜 23 款开源仓库（按排名）：\nNeriPlayer音理：cwuom/NeriPlayer（@云溪溪的科技小屋 BV11usS62ExJ）\nmaotoumao/MusicFree（@柚子花又开了 BV1QC4y1P7DL）\nalgerkong/AlgerMusicPlayer（@探索TV BV1McGzzuEgf）\n电梓：kenmingwang/azusa-player（@_Nek7mi BV1wg411a7fC）\nlisten1/listen1_desktop（@想名字想的脑子无了 BV1Qm4y1a749）\nguohuiyuan/go-music-dl（@阿Bon识少少 BV1XmYt6SEP2）\nAprDeci/bili-music（@宝藏研究社 BV1kqnW6oED2）\nwood3n/biu（@炽阳001 BV1y2Nc6tE5P）\nCharlesPikachu/musicdl（@南山软件库 BV15vkQzbEYy）\nlicpp/BiliMusic-Desktop（@冬眠の夏 BV1rfsf6PEXr）\nfoamzou/melody（@蔡叔的房车NAS露影记 BV1mQq2Y5ETD）\n哔哩极音：xxdz-Official/biliJiyin（@小小电子xxdz BV1PtTDzQE6c）\nchen310/BilibiliPotPlayer（@科技制高点 BV1RZcze8EsD）\nbbplayer-app/BBPlayer（@健谈的白云 BV1DWpK68EB3）\nsoda-rx/Bili_Play_Android（@soda_rx BV1EgWv6dEiE）\nYuiNijika/MusicStorm（@系语呀 BV1TZ3x6mE3s）\n电闹：lovegaoshi/azusa-player-mobile（@王胡桃w BV1bv4y1p7K4）\nMiaoyww/NonsPlayer（@Miaoyww BV1sHJe6RE5A）\nourhome-macro/Bilibili-radio（@进击的Macro BV1UEuS61E7S）\nDJChanahCJD/otter-music（@宝藏收藏夹 BV1Hvj66bEJ3）\nJmiao11/bili-music（@捡漏可以捡到宝吗 BV1jGTu6rEzV）\nLingyunStudio/RustMusic（@内核恐慌中 BV1FfytzkEZr）\nHanversionOvO/BiliMusic（@熬夜刷手机的咸鱼 BV1C6xs6GEyf）\n附页遗珠：flwfdd/MergeMusic、NaivG/bilimusic、Ocyss/wasm-music、u2x1/bmsc、voidning/bilibili_music、vst93/bili-fm 鸣谢：大肥鱼素材 hunmer/aboutme-pets；致敬《周刊哔哩哔哩排行榜》。你最常用哪款？下期想看哪个开源领域，评论区见！"
+  },
+  {
+    "bvid": "BV18Mk9zREqx",
+    "aid": 117745991553286,
+    "title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "created": 1796661683,
+    "length": "08:22",
+    "play": 1304,
+    "url": "https://www.bilibili.com/video/BV18Mk9zREqx",
+    "desc": "上期关于 Tools3000（BV1e5CwzXEzc）的视频评论区吵翻了：有人推 SnowShot、SnowAir，有人说还是 PixPin 香，还有大佬在楼里自荐纯 Go 写的 PureUtils！\n于是本期致敬经典《周刊哔哩哔哩排行榜》，把 Tools3000 + 评论区点名项目 + GitHub 同类高星开源项目全拉进同一套公开公式（GitHub 开源维 × B 站单项目最高播专题视频互动维）透明算分！\nB 站暂无专题视频的 8 款开源遗珠，以及 4 款闭源标杆，统一收录在片尾附页，不参与计分。\n\n章节空降：\n00:00 注意事项（非官方声明）\n00:06 开场缘起：Tools3000 评论区大乱斗\n00:23 透明双维度计分公式页\n00:40 14 — 09：硬核新秀组（汇编版 / Rust / SnowAir / jietuba）\n02:58 08 — 04：主角 Tools3000 & 评论区人气王 SnowShot 登场\n05:23 TOP 3：终极三巨头揭晓（Flameshot / Umi-OCR / ShareX）\n07:05 附页：8 款开源遗珠（B站暂无视频）+ 4 款闭源标杆对照\n08:09 结语 & 下期赛道征集\n\n本期主榜 14 款开源项目仓库名（按最终排名）：\n1. ShareX：ShareX/ShareX（素材致谢：@Topbook BV1Fe4y1Z7ye）\n2. Umi-OCR：hiroi-sora/Umi-OCR（素材致谢：@资源汇社区 BV1Nb421z7jy）\n3. Flameshot 火焰截图：flameshot-org/flameshot（素材致谢：@ice-kylin BV1hV411H7Sf）\n4. SnowShot：mg-chao/snow-shot（素材致谢：@资源汇社区 BV1M2eFzDEfS）\n5. eSearch：xushengfeng/eSearch（素材致谢：@AI技术投降派 BV1EiG36hEzK）\n6. Greenshot：greenshot/greenshot（素材致谢：@开源大世界 BV125411t7qc）\n7. Tools3000：yuan278501381/Tools3000（素材致谢：@小锅饭Official BV1e5CwzXEzc）\n8. Text-Grab：TheJoeFin/Text-Grab（素材致谢：@宝藏工具侦探 BV1T1ez6yEXb）\n9. Ksnip：ksnip/ksnip（素材致谢：@跨平台全软件 BV1DimjBUE5P）\n10. 截图吧 jietuba：1003129155/jietuba（素材致谢：@次元游戏馆 BV1UahZ6sEzW）\n11. SnowAir 轻雪：CM-idea/SnowAir（素材致谢：@阿羽爱分享 BV1vk1Mz1Eae）\n12. MarkShot：jswysnemc/mark-shot（素材致谢：@Snemc BV1XMV66KEF7）\n13. SnipLite：MrTangLuyao/sniplite（素材致谢：@GxDong_ BV1BnyEz2E6P）\n14. SunnyCapturer：XMuli/SunnyCapturer（素材致谢：@偕臧x BV1c4421c7Hy）\n\n附页 · B 站暂无专题视频的 8 款开源遗珠：\nMacShot（sw33tLie/macshot）、NormCap（dynobo/normcap）、ScreenCapture（xland/ScreenCapture）、OhMyShot（MMFoundation/OhMyShot）、Kiri（yuxino/Kiri）、PicRope（Renly1994/PicRope）、EvanOCR（duyuanfu/evan-ocr）、PureUtils（WangsYi/PureUtils）\n\n特别鸣谢：看板娘「大肥鱼」透明动作素材 hunmer/aboutme-pets；致敬经典《周刊哔哩哔哩排行榜》。\n你现在主力截图软件是哪款？下期想看哪个开源领域，评论区聊聊！"
+  },
+  {
+    "bvid": "BV1fFkUzREPA",
+    "aid": 117743189761292,
+    "title": "AI做宣传片天花板来了！4.9k星，onetake一镜到底不翻PPT",
+    "created": 1796618825,
+    "length": "02:14",
+    "play": 7197,
+    "url": "https://www.bilibili.com/video/BV1fFkUzREPA",
+    "desc": "告别翻 PPT 式硬切！今天实测 GitHub 4.9k 星的 AI 动效技能 onetake 2.0：让每一幕从上一幕自然生长，用网页代码复刻真实产品界面不用录屏，连贯度靠脚本自动打分验收（carry score），内置 40+ 动作与运动模糊，最高直出 4K 60fps。\n光说没用，直接拿同一个音乐工具做 20 秒宣传片，拉来三款热门工具同台实测：\nonetake：约 11 分钟交卷，carry score 1.00（8/8 PASS），界面最清爽丝滑\nbrag：同样约 11 分钟，但黑底霓虹营销感略重\nvideo-shotcraft：反复自检重渲耗时 24 分钟以上，日常迭代偏慢\n视频后半段一刀未剪、保留原声放出三家 20 秒完整产物，差距一眼见分晓！\n开源项目地址：https://github.com/feitangyuan/onetake\n精准空降： \n00:00 48 秒速览 onetake 2.0 原理与三工具同台实测数据 \n00:48 【01 · onetake】20 秒完整原声产物（约 11 分钟 · 效果最佳） \n01:12 【02 · brag】20 秒完整原声产物（约 11 分钟 · 风格有点油）\n01:37 【03 · video-shotcraft】20 秒完整原声产物（24 分钟+ · 生成很慢） \n02:02 终局横向评分表与选用建议\n这三款成品里你最吃哪种视觉风格？评论区聊聊你平时用 AI 做宣传片遇到过什么翻车坑！"
+  },
+  {
+    "bvid": "BV1e5CwzXEzc",
+    "aid": 117734297834754,
+    "title": "Snipaste可以卸了！28款神器合体才占7.6MB，Tools3000太狠了",
+    "created": 1796482835,
+    "length": "01:34",
+    "play": 31115,
+    "url": "https://www.bilibili.com/video/BV1e5CwzXEzc",
+    "desc": "Windows 用户真的可以卸载一堆效率软件了！ 今天实测一个超狠的开源项目 Tools3000（C++20 + Rust 原生开发，0 Electron，GPL-3.0 开源免费），直接把 28 种高频桌面效率工具塞进一套软件里，待机内存才约 7.6MB！\n实测覆盖平替工具清单：\n平替 Snipaste：截图、标注、滚动长截图、桌面贴图置顶、8 语种本地离线 OCR 与原位翻译\n平替 Everything：475 万文件毫秒级搜索 + 文档正文内容全文高亮检索\n平替 Ditto：持久化剪贴板历史，图文链接全保留、一键搜索直贴\n平替 Listary：文件对话框助手，打开/保存窗口一键秒跳常用目录\n平替 Screen Studio：按键回显、点击光圈、鼠标聚光灯与高光轨迹录屏特效\n更多实用模块：文本扩展器、窗口分屏布局、鼠标手势、空格预览，所有功能支持独立开关，兼容 Win10 / Win11。\n开源项目地址：https://github.com/yuan278501381/Tools3000\n章节空降\n00:00 开场：平替 Snipaste，28 款神器合体才占 7.6MB\n00:12 实机内存对比：C++ / Rust 原生微内核 vs 8 款分立全家桶\n00:25 平替 Snipaste：截图、标注、贴图置顶与本地离线 OCR\n00:36 平替 Ditto & 文本扩展：剪贴板历史与短语自动展开\n00:49 平替 Everything & Listary：475 万文件毫秒搜索、正文检索与目录秒跳\n01:07 平替 Screen Studio：按键回显、点击光圈、高光轨迹与独立开关"
+  },
+  {
+    "bvid": "BV1ra1YzbEQo",
+    "aid": 117709350117024,
+    "title": "劝你别再信网上「盐适量、油少许」的玄学菜谱了！这个狂揽 10.4 万星的开源神库把 374 道菜写成精确公式，连今晚吃什么都用 JS 算！",
+    "created": 1796439600,
+    "length": "03:13",
+    "play": 695,
+    "url": "https://www.bilibili.com/video/BV1ra1YzbEQo",
+    "desc": "劝你别再被网上「盐适量、油少许、翻炒片刻」的玄学菜谱折磨了！更崩溃的是炒到一半突然冒出原料表压根没提过的葱姜蒜。今天拆解 GitHub 突破 104,423+ Stars、采用 Unlicense 完全归入公有领域的传奇开源项目：Anduin2017/HowToCook（程序员做饭指南）。\n看完这 3 分 12 秒你能直接带走：\n1. 工程级精准菜谱规范：模板明文禁用「适量」「少量」「适当」和大小不一的勺碗单位，全部精确到克/毫升，附带 1~5 星难度、预估卡路里、明确等待秒数与结束判据\n2. 可执行公式与中间变量演示：以西红柿炒鸡蛋为例，西红柿/鸡蛋/油/盐直接按份数套公式计算，连西红柿块、鸡蛋液、半熟鸡蛋都定义成中间变量\n3. 374 道十大品类菜谱 + 19 篇厨房基础教程：涵盖荤菜 111 / 素菜 65 / 主食 59 / 水产 28 / 早餐 25 / 汤粥 24 / 饮料 23 / 甜品 19 等，从厨房准备、洗碗、空气炸锅到油温判断和炒糖色手把手入门\n4. 硬核程序员彩蛋与部署：用数学不等式组 + JavaScript 代码解决「今天吃什么」，配 markdownlint/textlint 审菜谱 PR，支持在线可视化站与 Docker 一行私有部署\n精准空降：\n00:00 适量破防：为什么「盐适量、油少许」让程序员血压飙升\n00:22 公式做菜①：严禁玄学词汇，精确到克/毫升与明确判断标准\n00:44 公式做菜②：把《西红柿炒鸡蛋》写成带中间变量的可执行公式\n01:06 菜谱全景：374 道十大品类菜谱 + 社区实拍成品展示\n01:29 厨房环境：19 篇「搭建环境」与空气炸锅/炒糖色进阶教程\n01:54 数学点菜：用不等式组 + JavaScript 代码解决「今天吃什么」\n02:14 一键部署①：文档 Lint 审 PR + Docker 一行起私有菜谱站\n02:33 一键部署②：Unlicense 公有领域，像改 Bug 一样给晚饭提 PR\n02:53 总结收尾：十万星开源宝藏，今晚先复现哪道菜\n开源仓库（Unlicense）：https://github.com/Anduin2017/HowToCook\n在线可视化菜谱站：https://howtocook.aiursoft.com\nDocker 私有部署：docker run -d -p 5000:5000 aiursoft/howtocookviewer\n你做饭时最被哪个菜谱词汇坑过（盐适量 / 少许 / 小火慢炖 / 翻炒片刻）？今晚想先复现哪道菜？欢迎评论区聊聊！"
+  },
+  {
+    "bvid": "BV1VmkWz2Etf",
+    "aid": 117728090265960,
+    "title": "GitHub图床天花板！2.75万星PicGo一键出外链",
+    "created": 1796388215,
+    "length": "01:00",
+    "play": 1345,
+    "url": "https://www.bilibili.com/video/BV1VmkWz2Etf",
+    "desc": "写博客、记笔记或者写开发文档，还在手动传图、来回复制图片外链？ 今天实测 GitHub 狂揽 2.75 万星的开源图床神器 PicGo（MIT 开源免费，全新 v3.0 桌面端），原生支持七牛云、腾讯云 COS、阿里云 OSS、GitHub 等 60+ 主流图床，传完自动复制 Markdown / HTML / URL 外链，还支持丰富插件市场与多设备云端配置同步，真正做到粘贴即上传、秒开高清原图。\n开源项目地址：https://github.com/Molunerfinn/PicGo\n章节空降\n00:00 开场：2.75万星开源图床神器 PicGo\n00:05 核心亮点：60+ 图床、无缝写作流与命令行安装\n00:20 PicGo v3.0 桌面端实测：设置、插件生态与官方云同步\n00:33 相册按图床分类管理与一键上传演示\n00:46 秒传成功自动复制外链，浏览器直出高清原图"
+  },
+  {
+    "bvid": "BV1XK1hzBEwB",
+    "aid": 117708863577462,
+    "title": "劝你投简历前别再用 Word 硬调格式了！一改两行就崩成两页？这个 3.7k 星开源中文 LaTeX 简历模板自带字体，3 分钟导出出版级一页纸 PDF！",
+    "created": 1796353200,
+    "length": "02:48",
+    "play": 499,
+    "url": "https://www.bilibili.com/video/BV1XK1hzBEwB",
+    "desc": "劝你投简历前别再用 Word 一行行硬调格式了！增删两行字就崩成两页，花哨免费模板又拉低专业感。今天安利一个在 GitHub 拿下 3,784+ Stars、747 Forks 的经典 MIT 开源项目：hijiangtao/resume，专治中文一页纸简历排版痛点，基于 XeLaTeX 打造，开箱即出出版级清晰度。\n\n看完这 2 分 47 秒你能直接带走：\n1. 极简克制的一页纸中文简历样张：黑白层次利落、通栏分节横线、起止时间自动严格右对齐，HR 扫读十秒直击重点\n2. 零乱码字体方案：仓库直接内置 Adobe 宋黑楷中文字体、TeX Gyre Termes 英文字体与 FontAwesome 图标，本地没装字体也能直接编\n3. 不到 90 行核心样式 + 极简语义宏：记住 \\name、\\section、\\datedsubsection 就能像写 Markdown 一样写简历，附带 linespacing_fix 收紧留白与范例内置的 STAR 法则/时间倒叙写法提示\n4. 两条零门槛上手路线：Overleaf 在线上传 zip 选 XeLaTeX 实时出高清矢量 PDF，或本地 Git 版本管理配跨平台 Makefile 一行 make zh_CN 自动构建\n\n精准空降：\n00:00 Word痛点：为什么改两行简历格式就崩成两页\n00:20 一页纸样张：黑白克制排版 + 日期自动严格右对齐实拍\n00:43 内置字体：XeLaTeX + Adobe 中文字体 + FontAwesome 开箱零乱码\n01:06 极简语法①：89 行 resume.cls 与 \\datedsubsection 右对齐神器\n01:30 极简语法②：linespacing_fix 控行距 + 范例内置 STAR 法则拆解\n01:51 两种编译①：Overleaf 在线零配置编译导出矢量 PDF\n02:08 两种编译②：本地 Git 版本管理 + 跨平台 Makefile 一行 make zh_CN\n02:28 总结收尾：MIT 开源免费，祝大家顺利拿下心仪 Offer\n\n开源仓库（MIT）：https://github.com/hijiangtao/resume\n上游灵感参考：https://github.com/billryan/resume\n\n你现在写简历用的是 Word、Markdown 还是 LaTeX？改简历时踩过最崩溃的排版坑是什么？欢迎评论区聊聊！"
+  },
+  {
+    "bvid": "BV1dFkyzuEpK",
+    "aid": 117722268571129,
+    "title": "一条拿手机随手拍的视频凭什么干到200万播放？拆解成瘾式叙事的5个心理学环节，为什么有些视频让人刷到停不下来",
+    "created": 1796299530,
+    "length": "04:30",
+    "play": 223,
+    "url": "https://www.bilibili.com/video/BV1dFkyzuEpK",
+    "desc": "同一家日料店，花大钱拍的电影级宣传片只有 237 播放，换成长手机随手拍的大厨挑战却干到 200 万+。在过去十年里，从泡面、软件到电话卡，大量看似平平无奇的产品都靠同一套底层结构跑出了 40 亿播放——核心从来不是画质多贵，而是故事在大脑里触发的 5 个连锁反应。\n\n4 分半钟你能直接带走一整套「停、留、感、完、转」内容检查清单：\n- 01 停下来（Stop）：单纯曝光效应（借用熟悉模板）+ 预测加工（打破观众大脑的下一步预期）\n- 02 留下来（Stay）：信息缺口理论（前 2 秒打开问号、把答案藏到最后）+ 权威捷径（1 秒完成环境/身份/氛围/看点四维定位）\n- 03 陷进去（Feel）：神经耦合 + 闭眼感官画面测试 + 手段-目的链（从产品参数下钻到观众自己的生活状态）\n- 04 看到底（Finish）：契诃夫的枪 + 零废帧磁吸剪辑铁律 + 「但是/所以」逻辑衔接 + 冯内古特 6 种经典情绪曲线\n- 05 发出去（Send）：社交货币 + 一句话可复述 + 高唤醒情绪传播规律\n\n⏱️ 精准章节空降：\n00:00 精致宣传片 237 播放 vs 手机随手拍 200 万+\n00:39 01 停下来：单纯曝光效应与打破预测\n01:29 02 留下来：信息缺口理论与权威捷径\n02:05 03 陷进去：神经耦合、闭眼测试与手段目的链\n03:12 04 看到底：契诃夫的枪、零废帧剪辑与情绪曲线\n03:49 05 发出去：社交货币与高唤醒传播法则\n04:11 总结金句：写稿剪辑 5 步检查清单\n\n🔗 原文参考（Tuan Le - The Psychology Behind Addictive Storytelling）\n\n这 5 个环节里，你平时写稿或剪片最容易卡在哪一步？欢迎在评论区聊聊你的实战体会👇"
+  },
+  {
+    "bvid": "BV1Cs1hzxE2D",
+    "aid": 117708662250152,
+    "title": "劝你别再当 AI 调包侠了！一训崩或死循环就抓瞎？这个 8.1 万星开源神库用 542 节课带你手写底层，还白送 414 个 Skills 和 6 卷书！",
+    "created": 1796266800,
+    "length": "03:24",
+    "play": 390,
+    "url": "https://www.bilibili.com/video/BV1Cs1hzxE2D",
+    "desc": "劝你别再天天只当 AI 调包侠了！框架封装虽然省事，却会把真正出问题的地方藏起来——模型 Loss 变 NaN 或 Agent 陷入死循环时，只有亲手写过迷你底层实现的人，一眼就知道该查哪一行。今天拆解 GitHub 狂揽 81,280+ Stars、MIT 协议完全免费的巨无霸学习仓库：AI Engineering from Scratch。\n\n\n看完这 3 分 23 秒你能直接带走：\n1. 完整 20 阶段 542 节手写路线（6 大卷）：Python / TypeScript / Rust / Julia / Go 五语言可运行代码，涵盖反向传播、Tokenizer、Attention、迷你大模型预训练、RAG、MCP、多智能体与生产部署\n2. 把 AI 编程助手变成一对一私教：内置 10 个学习 Skills（find-your-level 10 题定级、learn 互动带学、course-guide 排错定位，以及 17 课 MCP、5 课 Agent Skills、34 课 MCPA 与 Claude 认证备考路径）\n3. 3 个带本地严格判分器的实战硬核项目：Python 检索回归评估实验室、TypeScript 智能体链路与 Token 调试器、Rust 防重放工具调用防火墙\n4. 生产运维与现成资产直接打包带走：CI 自动编译的 6 卷免费 EPUB/PDF 电子书、SGLang 推理部署等一页式速查图卡，以及 414 个可一键安装的 Agent Skills + 100 套专家 Prompts\n\n\n精准空降：\n00:00 爆火开源：为什么调包侠一遇训崩和死循环就抓瞎\n00:18 手写底层①：反向传播 / 分词器 / 注意力 / Agent 循环亲手写透\n00:41 手写底层②：542 课统一四步闭环（Problem -> Build It -> Use It -> Ship It）\n01:05 六卷全景：20 阶段 6 大卷 + 5 种语言 + 梯度下降交互实验室\n01:29 AI私教①：10 个教学专用 Skill 打造一对一编程私教\n01:51 AI私教②：17 课 MCP / 5 课 Agent Skills / 34 课 MCPA 专项直通车\n02:08 三大实战：Python / TypeScript / Rust 带本地判分器的作品集项目\n02:27 交付带走①：6 卷免费 EPUB/PDF 电子书 + SGLang 生产速查卡\n02:48 交付带走②：414 个现成 Skills + 100 套 Prompts 一行脚本批量安装\n03:05 总结收尾：8.1 万星 MIT 免费神库，放进年度学习清单\n\n\n开源仓库（MIT）：https://github.com/rohitg00/ai-engineering-from-scratch\n在线交互学习站：https://aiengineeringfromscratch.com\n一键安装 AI 私教 Skill：npx skills add rohitg00/ai-engineering-from-scratch\n\n\n你平时学 AI 工程最卡壳的是数学底层、RAG 评估还是多智能体部署？欢迎评论区聊聊！"
+  },
+  {
+    "bvid": "BV1TAkizKEGD",
+    "aid": 117716681823742,
+    "title": "一口气讲透 9 个导演级运镜与空间转场术语：推拉镜、急推、无限画布、甩镜、视差，AI 剪片彻底告别 PPT 味（附指令模板+速查表）",
+    "created": 1796214283,
+    "length": "03:22",
+    "play": 509,
+    "url": "https://www.bilibili.com/video/BV1TAkizKEGD",
+    "desc": ""
+  },
+  {
+    "bvid": "BV1KE1hzhEQ3",
+    "aid": 117708460989980,
+    "title": "GitHub 又出狠活！4 个字母敲进去，一屏黑话全给翻译出来——能不能好好说话",
+    "created": 1796180400,
+    "length": "01:08",
+    "play": 848,
+    "url": "https://www.bilibili.com/video/BV1KE1hzhEQ3",
+    "desc": ""
+  },
+  {
+    "bvid": "BV1L81iztEYi",
+    "aid": 117711430491836,
+    "title": "当不同UP主第一次使用Codex是什么感觉？",
+    "created": 1796134118,
+    "length": "04:21",
+    "play": 940,
+    "url": "https://www.bilibili.com/video/BV1L81iztEYi",
+    "desc": "当不同领域的 4 位 UP 主第一次真正上手 Codex / AI 编程 Agent，反应居然完全两极反转——有人觉得世界观被重塑、职场要变天，有人通宵干到中午 12 点直呼「一直在赢」，也有人冷静拆解岗位分层，还有人一句话彻底治好了 AI 焦虑。\n\n时间轴空降：\n00:00 开题\n00:04 01 · Alan（邵艾伦）：世界观被重塑，坐工位的工作都已可被替代\n00:33 02 · 三理（三理Mit3uri）：Codex 狂信徒！原始人穿越现代社会，通宵上头\n01:29 03 · 晓辉博士：十分钟 AI 剪完三机位访谈，不再需要初级剪辑师\n02:49 04 · 泛式：珍妮机真的来了！人均变领导型 & 为什么普通人不用焦虑\n\n素材来源致谢（按出场顺序）：\n- 邵艾伦Clips_版本答案：BV1N314zSEe5\n- Pecco丶（三理Mit3uri 直播切片）：BV165y5zNEpH\n- 晓辉博士：BV1V3bN6GEA2\n- IHJin（泛式直播切片）：BV1QeEJ6xE4K"
+  },
+  {
+    "bvid": "BV12k1RzwEkY",
+    "aid": 117706196065893,
+    "title": "劝你别再死背 AI Agent 八股文了！面试官一问排障和追问链当场哑火？这套开源 100 题全景知识库直接带交互网页和四周通关路线！",
+    "created": 1796094000,
+    "length": "03:25",
+    "play": 543,
+    "url": "https://www.bilibili.com/video/BV12k1RzwEkY",
+    "desc": "劝你别再对着零散收藏夹死背 AI Agent 八股文了！背完概念一被面试官深挖循环容错、多智能体协作和生产排障就容易当场哑火。今天拆解一个 MIT 开源的高质量知识库——Agent Interview 100，它不是东拼西凑的背诵题单，而是用“以问题驱动学习”的思路，把 11 大模块、100 道精选问题和 2026 前沿工程实践做成了 Markdown + 交互式 HTML 双版本同源知识图谱。\n\n✨ 看完这 3 分 24 秒你能直接带走：\n1️⃣ 完整 Agent 技术栈四阶地图：涵盖 Agent 架构、RAG、工具调用与 MCP、多 Agent 与 A2A、记忆、规划推理、Context Engineering、评估、安全护栏、生产部署与框架选型\n2️⃣ 同源交互式网页体验：每道题配交互图解（如 #001 内置“任务分诊台”，答 3 题落位 L0~L5 自主性光谱），手机桌面都能读，单页可离线保存\n3️⃣ 7 种一线工程特色题型：#108 十层递进面试追问链、#104 生产故障排查、#107 代码 Review 改错、#020 RAG 指标手算，以及 Harness 三层抽象、Sandbox 选型、Computer Use / Deep Research、12-Factor Agents 等 2026 新考点\n4️⃣ 4 个热门岗位四周通关路线（Agent 应用 / RAG / AI 架构 / AI 安全）+ 5 个极简动手 Mini Project（从 50 行 Python 的 tiny-agent-loop 起步）\n\n⏱️ 精准空降：\n00:00 开场破防：为什么背完 Agent 八股文一追问就哑火\n00:18 全景地图：四阶递进 × 11 大模块 × 100 道精选问题\n00:38 交互阅读：同源交互式 HTML 网页 + 任务分诊台离线保存\n01:00 四段拆解：基础30%/中级50%/高级20%配比 + 统一四段式文章结构\n01:21 王牌题型①：#108 面试官 10 层递进追问链（从概念摸到 Staff+）\n01:47 王牌题型②：#104 生产排障 / #107 代码审查 / #020 RAG 量化手算\n02:05 王牌题型③：2026 前沿考点（Harness / Sandbox / Computer Use / 12-Factor）\n02:28 四周拿捏①：4 大热门岗位按题号 4 周冲刺路线图\n02:47 四周拿捏②：5 个极简动手 Mini Project（50 行 Python 起步）\n03:05 总结收尾：MIT 开源免费，收藏反复翻看\n\n🔗 开源仓库（MIT）：https://github.com/BigKunLun/Agent-Interview-100\n🌐 在线交互阅读版：https://bigkunlun.github.io/Agent-Interview-100/\n\n你目前在准备哪一类 AI 岗位（应用开发 / RAG / 架构 / 安全）？面试时被问过最刁钻的 Agent 问题是什么？欢迎评论区交流👇"
+  },
+  {
+    "bvid": "BV1hf12zEEQ9",
+    "aid": 117700592474779,
+    "title": "开源又出狠活！12 个 AI 工具加离线字幕素材库，斩获 1.1k Stars——Captae",
+    "created": 1796007600,
+    "length": "00:58",
+    "play": 893,
+    "url": "https://www.bilibili.com/video/BV1hf12zEEQ9",
+    "desc": ""
+  },
+  {
+    "bvid": "BV1XY13zEEcx",
+    "aid": 117695206921716,
+    "title": "开源又出狠活！一句话把视频填进 7 个平台，斩获 2.4k Stars——麦田",
+    "created": 1795921200,
+    "length": "01:23",
+    "play": 2072,
+    "url": "https://www.bilibili.com/video/BV1XY13zEEcx",
+    "desc": "每次剪完一条片子，都要在 B 站、小红书、抖音、视频号、YouTube、X 这些后台挨个传视频、填封面、改字数、排定时，真的太折腾了！今天实测这个 2.4k Stars 的 MIT 开源工作台「麦田（mdldm-maitian）」：接入 AI 助手后，一句话自动检查成片、写各平台差异化文案、校验合规并批量填进各家创作后台，数据每天还能自动采回本地大屏。\n🔗 本期开源项目：https://github.com/CzzzzzzJ/mdldm-maitian\n⏱️ 章节空降： 00:00 开场：一句话把视频填进 7 个平台 00:07 麦田定位：MIT 开源多平台发布中控与数据大屏 00:16 一键接入：复用本地专用浏览器，不存平台密码 00:25 实战演示：丢成片给 Agent 自动拆解发布流程 00:44 大屏监控：排期状态、粉丝与流量自动复盘 00:52 成品验收：创作后台视频/封面/文案全自动填好 01:04 安全机制：国内平台只填不发，人工核对勾选原创\n我是小锅饭，平时最喜欢折腾各种提升效率的 AI 工具！你平时同时发几个平台？最烦的是改文案还是传视频？欢迎评论区聊聊👇"
+  },
+  {
+    "bvid": "BV1AT1uzbE55",
+    "aid": 117694653273549,
+    "title": "不用买相机也不用请摄影师！我把两个开源 AI 神器合体成 ShotCraft，用群友照片+公益站一口气直出 6 张咖啡馆法式大片和完整攻略帖！",
+    "created": 1795878230,
+    "length": "02:45",
+    "play": 381,
+    "url": "https://www.bilibili.com/video/BV1AT1uzbE55",
+    "desc": "之前安利过 PoseWear 和 Female Portrait Director 这两个开源项目，一个出姿势参考板和初始提示词，一个把提示词增强到导演级。我突发奇想：把它俩合体，能不能像专业摄影博主一样全自动产出写真大片和拍照攻略帖？说干就干，直接让 Gemini 4 Neon 搭出开源项目 ShotCraft，连上第三方公益生图站（主包用不起高贵的 GPT😂），用 QQ 群友的真实人像照片一跑，效果直接稳得离谱！\n\n✨ 看完这 2 分 44 秒你能直接带走：\n1️⃣ 完整开源自动化项目 & Agent Skill（guohuiyuan/shotcraft）：一句话规划 6~9 镜景别节奏（全身/七分身/半身/特写）\n2️⃣ 解决 AI 人像塑料感的实战技巧：用自定义真实人像 + PoseWear 服饰/姿势/光影 6 格参考拼图 + Female Portrait Director 五段式导演增强\n3️⃣ 从出图到写稿一条龙：自动仿照爆款公众号排版，同步导出公众号长文（.md / .docx）、公众号小绿书与小红书图文笔记\n\n⏱️ 精准空降：\n00:00 先看成片：秋日窗边咖啡馆 6 连拍 AI 实拍大片\n00:14 脑洞起源：PoseWear + Female Portrait Director 合体对标爆款写真帖\n00:35 自建项目：Gemini 4 Neon 建工程取名 ShotCraft + 接公益生图站\n00:52 核心流程：借用群友真图 + 我的提示词 + 6 格参考拼图 → 实拍大片前后对照\n01:59 图文成稿：自动仿写完整公众号摄影攻略长文（三端齐出）\n02:16 小锅饭收尾 & ShotCraft 开源地址直达\n\n🔗 本期开源项目：https://github.com/guohuiyuan/shotcraft\n🔗 上游参考素材：https://github.com/atuizz/posewear\n🔗 导演提示词引擎：https://github.com/liyue-aigc/female-portrait-director\n\n我是小锅饭，喜欢研究 AI 工具做有趣的事！这 6 张咖啡馆酒红针织大片你最喜欢哪一张？下期想看我把哪些 AI 项目拼在一起？欢迎评论区告诉我👇"
+  },
+  {
+    "bvid": "BV1Ni1tzHEe2",
+    "aid": 117688965799784,
+    "title": "GitHub 又出狠活！12 表情贴图配 2 套横竖版式，丢个链接自动出片——sprite2video",
+    "created": 1795834800,
+    "length": "01:24",
+    "play": 604,
+    "url": "https://www.bilibili.com/video/BV1Ni1tzHEe2",
+    "desc": "12 表情角色贴图库配横竖双版式，丢一个链接就能自动出片——开源 Remotion 工作台 sprite2video。\n基于 Remotion 与 TypeScript（AGPL-3.0 开源），内置 3 个 Agent Skills（一条 `npx skills add` 即可安装）与 10 个数学合成免版权短音效；支持 16:9 卡普迪姆方格纸横屏与 9:16 大肥鱼竖屏两套标杆版式及角色/音色混搭，交给 Agent 后可自动拆解抓仓库、分镜与情绪贴图路由、配音时间轴、抽帧验收，最后连同 MP4 与 16:9 / 4:3 / 3:4 三规格封面一并交付，\n仓库地址：https://github.com/guohuiyuan/sprite2video"
+  },
+  {
+    "bvid": "BV1W91szGEQs",
+    "aid": 117688395372819,
+    "title": "GitHub 爆火 7.7 万 Stars！有人把整个人生拆成 774 条高性价比指南，只引顶刊论文和官方文件，连 AI 都能直接照书帮你拿主意！",
+    "created": 1795782694,
+    "length": "03:15",
+    "play": 1331,
+    "url": "https://www.bilibili.com/video/BV1W91szGEQs",
+    "desc": ""
+  },
+  {
+    "bvid": "BV1Nb1Wz6EcA",
+    "aid": 117687439072754,
+    "title": "GitHub 又出狠活！20 种人像风格导演式扩写，斩获 1.8k Stars——女性人像提示词导演",
+    "created": 1795768085,
+    "length": "01:22",
+    "play": 2378,
+    "url": "https://www.bilibili.com/video/BV1Nb1Wz6EcA",
+    "desc": "20 种人像风格导演式扩写，女性人像提示词导演 Skill 在 GitHub 斩获 1.8k Stars。\n它不是普通提示词合集，而是 MIT 开源的 62 文件模块化 Skill，适配 Codex、Claude Code、Cursor 等 Agent；按需加载单一风格路由防关键词冲突，锁定参数后拆成五官、服装、场景、镜头、光线五段摄影导演式扩写。视频用同一组 8 项参考图实测，把短标签原提示词重写后重出人像，构图与柔光质感对比一目了然，\n\n初始提示词生成网站：https://posewear.pages.dev/\n仓库地址：https://github.com/liyue-aigc/female-portrait-director"
+  },
+  {
+    "bvid": "BV15w1JzkE3K",
+    "aid": 117683848748863,
+    "title": "GitHub 又出狠活！Rust 重写、单文件仅 16.6 兆，专治 C 盘爆红的神器 WindowsCleaner，怒斩 5.2k Stars！",
+    "created": 1795748400,
+    "length": "01:52",
+    "play": 1742,
+    "url": "https://www.bilibili.com/video/BV15w1JzkE3K",
+    "desc": "还在忍受某数字全家桶满屏弹窗、越清越卡？C 盘爆红真不用急着重装系统！本期介绍 GitHub 斩获 5.2k Stars、累计下载超 7.4 万次的开源清淤神器 WindowsCleaner——底层由 Rust + Tauri 2 + Fluent UI 9 重写，单文件便携版仅 16.6 MB，零广告零弹窗，还自带 SignPath 开源代码签名。\n\n✨ 看完这 1 分 51 秒你能直接带走：\n1️⃣ 微软原生 Fluent 界面「小白一键清」：默认安全勾选 18 项，绝不误清回收站，新手闭眼点\n2️⃣ 21 项自定义深度清理 + 内置 3,714 条 Winapp2 软件规则：连休眠文件 hiberfil.sys、显卡着色器缓存、Windows Update 残留都能 4 线程并发揪出\n3️⃣ 硬核「无损软件搬家」：基于 NTFS 目录联接 + .wc-move.json 恢复清单，微信/QQ/Steam/VS Code 等 15 款空间大户一键迁去 D 盘，还能一键撤销不翻车\n4️⃣ 自动托盘守护 + 高级系统工具箱：支持按天数定时或 C 盘低于阈值自动清，顺手搞定用户文件夹迁移、虚拟内存调优与更新策略\n\n⏱️ 精准空降：\n00:00 开场：Rust 重写仅 16.6 MB，5.2k Stars C 盘神器\n00:10 C 盘痛点：爆红卡顿、全家桶弹窗、不敢乱删\n00:20 实机界面：微软原生 Fluent 风格 + 小白一键清\n00:29 深度清理：21 项自定义清理 + 3714 条 Winapp2 规则\n00:42 软件搬家：微信/QQ/Steam/VS Code 等 15 款无损搬家 + 一键撤销\n00:55 底层黑科技：Rust + Tauri 2 四线程扫描 & NTFS 目录联接\n01:07 自动守护：按天数定时或低空间阈值后台托盘自动清\n01:18 高级工具箱：用户文件夹迁移、虚拟内存、更新策略\n01:30 绿色便携：16.6 MB 免安装、7.4 万次下载、4 语支持、SignPath 签名\n01:40 开源仓库直达：https://github.com/darkmatter2048/WindowsCleaner （官网 wc.dyblog.online）\n\n你的 C 盘现在还剩多少 GB？最占空间的“毒瘤软件”是微信还是 Steam？欢迎在评论区晒一下你的清淤战绩👇"
+  },
+  {
+    "bvid": "BV1X21JzrEaz",
+    "aid": 117683429317267,
+    "title": "GitHub 又出狠活！98 个微信读书书单、2416 本好书划线全变 Markdown，斩获 1.0k Stars！",
+    "created": 1795706880,
+    "length": "01:37",
+    "play": 2785,
+    "url": "https://www.bilibili.com/video/BV1X21JzrEaz",
+    "desc": "98 个微信读书热门书单、2416 本高分好书的章节高赞划线全转成 Markdown——weread-hot-booklists，GitHub 1.0k Stars 开源项目。\n无需登录、不装客户端，点开 497 KB 总目录就能白嫖《比尔·盖茨书单》《牛津通识读本》《茅盾文学奖》等全书读者高赞金句，附带 238 行纯 Go 抓取脚本可增量同步；一键 git clone 直接丢进 Obsidian 或喂给 AI 当 RAG 知识库！\n\n✨ 看完这 1 分 36 秒你能直接带走：\n1️⃣ 整套免登录在线书单精华库（98 个热门书单 / 2944 份笔记 / 去重 2416 本书）\n2️⃣ 几分钟速览一本书的方法：直接看《影响力》2.8 万人划线、《活出生命的意义》2.2 万人划线等万人共识金句\n3️⃣ 把两千多本名著秒变 Obsidian 双链库 / 本地 AI RAG 知识库的现成玩法 + 238 行纯 Go 同步源码\n\n⏱️ 精准空降：\n00:00 开场：98 个微信读书书单全变 Markdown\n00:09 选书痛点：榜单太水、买书吃灰\n00:16 一库全收：2944 份笔记、2416 本去重好书\n00:27 豪华分类：英文原版/投资/牛津通识/茅盾文学奖/比尔·盖茨书单\n00:38 高赞精华：真 Markdown 笔记预览（章节划线+划线人数）\n00:48 万人共识：《影响力》2.8w /《活出生命的意义》2.2w 划线\n00:57 硬核源码：238 行纯 Go 零框架 main.go\n01:08 进阶玩法：导入 Obsidian & 喂给 AI 当 RAG 知识库\n01:18 一行上手：497 KB 总目录直达 & git clone 命令\n01:28 开源仓库地址：https://github.com/able8/weread-hot-booklists"
+  },
+  {
+    "bvid": "BV16M1EzUE3V",
+    "aid": 117682355576516,
+    "title": "承认吧，你根本不会聊天！和 90% 的人对话其实是在跟热搜吵架？2 分钟学会「危险级」好口才",
+    "created": 1795690503,
+    "length": "02:45",
+    "play": 310,
+    "url": "https://www.bilibili.com/video/BV16M1EzUE3V",
+    "desc": "劝你别再死背“高情商话术”了——因为和大多数人聊天，你其实只是在和他们刚刷过的热搜、新闻和网络热梗对话。真正让人嘴笨的从来不是词汇量不够，而是压根没把想说的话彻底想明白！\n\n别急着关，反串完了说正经的：作者自己从小学到七年级一上台就社恐大哭，后来靠这套「先想清、再留白、用框架」的笨办法，一路站上 400 人演讲台、攒下 5.2 万粉丝。\n\n✨ 看完这 2 分 44 秒，你能直接带走：\n1️⃣ 告别嘴笨的底层解法：为什么不需要背百科全书，只需用写作打磨出 5–9 个“思想弹药库”\n2️⃣ 2 个高情商冷场救命话术：对话卡壳 2 秒不再抢跑结巴，甚至敢说「我不知道」反而更显聪明\n3️⃣ 一招瞬间抓回全场注意力：在 2 倍速时代，如何用“刻意停顿”给金句打上聚光灯\n4️⃣ 2 套开口就能直接套用的万能框架：\n  · 宗师三段论（抛论点 → 讲逻辑 → 举例子）\n  · 微故事公式（提痛点 → 放大低谷 → 给解法）\n\n⏱️ 精准空降指路：\n00:00 开场：为什么清晰表达是“最危险的超能力”？\n00:29 底层前提：别当热搜复读机，建你的 5–9 个核心思想库\n00:59 第一招：为了清晰而写作（别写成流水账日记！）\n01:16 第二招：学会留白独处，让好点子自己浮出来\n01:33 第三招：跟“冷场”交朋友（附 2 句立刻能用的救场话术）\n01:58 第四招：反 2 倍速时代，用刻意停顿掌控全场\n02:15 第五招：2 套大脑辅助轮框架（宗师三段论 + 微故事）\n02:34 收官：5 块表达积木清单 & 30 天公开发声挑战\n\n💬 你平时最容易在什么场合突然嘴笨/大脑空白？评论区聊聊，看看哪一招最戳中你！\n（原文改编自 Hussain Ibarra《How to become dangerously well-spoken》，Evil_Neuro_CN 萌版贴图全程陪聊）"
+  },
+  {
+    "bvid": "BV1SyyrzbE3z",
+    "aid": 117677339187951,
+    "title": "GitHub 狠活！3800 多个独立项目收进一张表，斩获 62.3k Stars——中国独立开发者项目列表",
+    "created": 1795613952,
+    "length": "00:42",
+    "play": 2798,
+    "url": "https://www.bilibili.com/video/BV1SyyrzbE3z",
+    "desc": "一张表收齐 3800 多个中国独立开发者作品，GitHub 斩获 62.3k Stars。\n建库 9 年由 629 位贡献者持续维护、至今每天都在更新，主版面专收打开即用的网站和 App，另设程序员、游戏与 2018–2025 历史合集四个版面；从 AI 改图、量化选股、听障离线字幕到视频里实测的家庭配餐「今天吃什么」，每条都标明上线状态与一句话说明，\n仓库地址：https://github.com/1c7/chinese-independent-developer"
+  },
+  {
+    "bvid": "BV1ZAy6zBEfv",
+    "aid": 117676634610143,
+    "title": "GitHub 又出狠活！26 个 AI 技能，一本 40 万字的书读完再动笔——ljg-skills",
+    "created": 1795603182,
+    "length": "01:22",
+    "play": 13054,
+    "url": "https://www.bilibili.com/video/BV1ZAy6zBEfv",
+    "desc": "项目：https://github.com/lijigang/ljg-skills\nGitHub 上的 ljg-skills，26 个 AI 技能，一句话把 40 万字的书拆开。\n拆书、精读、论文阅读、降秩、约束、写作、圆桌各管一件事；一条 bunx 命令装进 Codex，MIT 开源，org-mode 与 Markdown 双分支任选。"
+  },
+  {
+    "bvid": "BV1yxyfzvEG3",
+    "aid": 117671014177492,
+    "title": "GitHub 又出狠活！9 款手写字体，AI 的 Markdown 一键排成作业纸——Panache",
+    "created": 1795517409,
+    "length": "01:12",
+    "play": 16496,
+    "url": "https://www.bilibili.com/video/BV1yxyfzvEG3",
+    "desc": "项目：https://github.com/SXP-Simon/Panache\nGitHub 上的 Panache，把 Markdown 一键排成手写作业纸。\nMarkdown 连 LaTeX 一起粘，分式根号表格化学式都按手写重画；纸张能换成自己拍的作业纸，导出 PNG / PDF / ZIP，本地 MCP 让 AI 助手直接调。"
+  },
+  {
+    "bvid": "BV1ExyXzGE9W",
+    "aid": 117666098583980,
+    "title": "GitHub 又出狠活！12 个素材库，连中英提示词都配好了——衣姿 PoseWear",
+    "created": 1795442381,
+    "length": "00:38",
+    "play": 2335,
+    "url": "https://www.bilibili.com/video/BV1ExyXzGE9W",
+    "desc": "项目：https://github.com/atuizz/posewear\n12 个素材库、每张图都配好中英提示词——衣姿 PoseWear，1.9k 星的姿势/服装/人像参考图库。\n姿势 98 组（每组正面/俯拍/仰拍/侧面/斜侧五个角度）、深度姿势 1439 张、表情 95 个头模、发型 122、动画服装 1760 套；点开一张，中文描述和英文提示词各有一个复制键，收藏和组合提示词都存本地。纯静态无后端，贴自己的 Key 就能在浏览器里试穿（OpenAI / Gemini / 豆包 Seedream / 自定义中转），在线版 posewear.pages.dev。"
+  },
+  {
+    "bvid": "BV1PgyDzyE9Q",
+    "aid": 117665695864217,
+    "title": "GitHub 又出狠活！3.4k 星的 Git 练习场，交张女装照——Dress",
+    "created": 1795436198,
+    "length": "00:39",
+    "play": 3455,
+    "url": "https://www.bilibili.com/video/BV1PgyDzyE9Q",
+    "desc": "项目：https://github.com/Cute-Dress/Dress\n一个用女装照当作业的开源 Git 练习场：3.4k 星，A 到 Z 二十六个字母文件夹。\n不要求写代码，Fork → 建分支 → 提交 → 发 PR 走一遍就懂；每个 PR 自带四条自查清单（图压到 1MB、清 EXIF 敏感信息、命名符合 A-Z、本人原创），命名乱来直接 Close。2168 次提交，README 有中英日三版。"
+  },
+  {
+    "bvid": "BV1rXy5zuE4E",
+    "aid": 117660226492789,
+    "title": "GitHub 又出狠活！知乎评论连楼中楼抓全，签名自己算——ZhihuApis",
+    "created": 1795352719,
+    "length": "00:36",
+    "play": 1680,
+    "url": "https://www.bilibili.com/video/BV1rXy5zuE4E",
+    "desc": "项目：https://github.com/cv-cat/ZhihuApis\n知乎评论连楼中楼一次抓全，x-zse-96 签名不用自己拼——ZhihuApis，一份 Python 写的开源知乎评论采集服务。\n两个 POST 接口：\n文章 /get_article_all_comment、回答 /get_answer_all_comment，自动翻页递归楼中楼，返回的 author / content / like_count / child_comments 全拆好；\n内嵌 JS 运行时算 x-zse-96，Cookie 一贴就跑；\nFastAPI 起在 5007，/docs 直接调，Docker 一行部署。\n实测丢给 Agent 一句话，两分钟扒回 8.7 万字知乎语料，附带原文链接的报告。"
+  },
+  {
+    "bvid": "BV1z3yGzbEHo",
+    "aid": 117657424632186,
+    "title": "GitHub 又出狠活！小红书爬虫 8.5k 星，笔记评论私信全拿下——Spider_XHS",
+    "created": 1795316400,
+    "length": "00:37",
+    "play": 4881,
+    "url": "https://www.bilibili.com/video/BV1z3yGzbEHo",
+    "desc": "MIT 开源：github.com/cv-cat/Spider_XHS\nGitHub 又出狠活！小红书爬虫 8.5k 星，笔记评论私信全拿下——Spider_XHS\n五个平台的功能表全打勾：笔记正文、图集原图、评论、私信、直播弹幕，创作者平台上传、蒲公英 KOL 数据都有。一条链接丢给 Agent 说句「缓存」，产物直接落本地文件夹（detail.txt + image_0.jpg + Excel 索引）。\n#GitHub #Spider_XHS #小红书爬虫 #数据采集 #Python #AI编程 #开源项目 #Agent"
+  },
+  {
+    "bvid": "BV1BaypzREST",
+    "aid": 117648750810376,
+    "title": "GitHub 又出狠活！一个快捷键就冒出一张便签，Markdown 双栏实时预览，斩获 5.6k Stars——花笺",
+    "created": 1795177500,
+    "length": "00:44",
+    "play": 1897,
+    "url": "https://www.bilibili.com/video/BV1BaypzREST",
+    "desc": "项目：https://github.com/Achilng/floral-notepaper\n\n一个快捷键，桌面就冒出一张便签——花笺，5.6k Stars 的开源桌面便签，Rust + React 写的。\n按下 Ctrl+Space，空便签直接浮在正在看的东西上面；左边全部笔记、中间写、右边实时预览，编辑 / 分栏 / 预览一键切；笔记全在本机，支持 .md 导入导出，Windows 和 macOS 都有安装包。"
+  },
+  {
+    "bvid": "BV1uLsY6BELg",
+    "aid": 117643549873719,
+    "title": "GitHub 又出狠活！一篇文章同步 29 个平台，斩获 6.6k Stars，公众号、知乎、掘金全给草稿——Wechatsync",
+    "created": 1795098180,
+    "length": "00:37",
+    "play": 1569,
+    "url": "https://www.bilibili.com/video/BV1uLsY6BELg",
+    "desc": "仓库：github.com/wechatsync/Wechatsync ｜ 6652 Stars\n\nGitHub 又出狠活！一篇文章同步 29 个平台，斩获 6.6k Stars，公众号、知乎、掘金全给草稿——Wechatsync\n一篇文章，勾几个平台，29 个后台的草稿一次全躺好——Wechatsync，GitHub 6.6k Stars。回到文章页点一下，标题、正文、封面它自己认，图片自己传；出来的永远是草稿，号还是你自己那个，发不发、什么时候发，最后一步仍然由你点。"
+  },
+  {
+    "bvid": "BV17Rs865EaV",
+    "aid": 117642945892684,
+    "title": "GitHub 又出狠活！一本 .txt 换 26 个文件：书评、人物卡、人物图全自动——novel-scan",
+    "created": 1795088987,
+    "length": "00:48",
+    "play": 3558,
+    "url": "https://www.bilibili.com/video/BV17Rs865EaV",
+    "desc": "仓库：https://github.com/guohuiyuan/novel-scan\n\n一本 .txt 换 26 个文件：书评、人物卡、人物图，GitHub 开源的扫书 Agent。\n一本长篇网文丢进去，出来的是能直接发的扫书稿：8 维评分书评、女主逐条人物卡（外貌锚点 + 名场面台词）、结构化 JSON，还能按外貌反推人物图。\n子代理直读原文、引文逐字可核验，成品不带行号——幻觉在源头就被堵住。流程是切块 → 子代理并行读 → 逐人物汇总 → 组装交付，这次一本 172 块跑了 72 分钟。\n\n装法：git clone 到 ~/.workbuddy/skills/novel-scan"
+  },
+  {
+    "bvid": "BV1ALs465E2Y",
+    "aid": 117641251396421,
+    "title": "一袋夜明珠闯天京，女总裁跪下来叫他\"圣主\"",
+    "created": 1795063125,
+    "length": "12:21",
+    "play": 231,
+    "url": "https://www.bilibili.com/video/BV1ALs465E2Y",
+    "desc": "1996 年，十八岁的禹言是猎鹰大队最年轻的小队长。一次越境伏击踩进毒贩和雇佣兵合做的套，\n六个弟兄两死一残；他留下断后，抱着战友的遗体沉进丛林沼泽。泥底一道石缝把他送进山腹古洞，\n两具坐化的骸骨、一份失传的《天心诀》全诀、一株千年才长一截的翠玉墨竹——七天之后，他从崖壁\n爬回人间，等来的是一纸强制退伍令。\n\n回青山一中读高三，同桌是全市第一的杜宛若；高考后揣着一袋夜明珠闯进天京，在圣龙保全当外场\n保镖。夜明珠在港岛拍卖会上一夜扬名，也把圣龙集团总裁关敏晴引到他面前——三十五岁的女人跪\n下来，叫他\"圣主\"。\n\n白天谈配套、跑批文、造中国人自己的车，撞合资潮那堵墙；晚上清理门户、应付暗杀。圣门的烂摊子、\n圣女的不近人情、情敌身后那只看不见的手，一样一样压上来，身边的女人也越来越多。\n\n作者禹岩（又名禹言），南京人，武汉大学毕业，起点中文网签约作家。这本书是他的处女作，2006 年\n2 月起在起点连载，290 章、约 111 万字；当年只有八百个订阅，他还是写完了。他后来那本《极品\n家丁》订阅破万、起点总收藏第七。\n\n⚠️ 开读前先看雷点：全书 1 处雷点（许念欣知情藏起卫星电话，导致男主荒岛困了近两年）、\n24 处郁闷点（虐心 8、拒女 4、擦边 3、拉皮条 2、漏女 2、百合 2、虐主 2、神雕 1）。\n九位女主领了证，叶子和候芸到全书结束都没等到——收尾这一笔，争议最大。"
+  },
+  {
+    "bvid": "BV1VYsm6pEfm",
+    "aid": 117636318892359,
+    "title": "好家伙！Github又出狠活神器！抓包、MITM、指纹伪装塞进一个客户端，斩获 3.9k Stars，AI 还能自己写协议分析报告",
+    "created": 1794987867,
+    "length": "00:54",
+    "play": 6727,
+    "url": "https://www.bilibili.com/video/BV1VYsm6pEfm",
+    "desc": "Electron 35 + React 19 + TypeScript｜Apache-2.0｜★ 3.9k\nhttps://github.com/Mouseww/anything-analyzer\n\n抓包、MITM 代理、JS Hook、指纹伪装，全塞进一个桌面客户端。\n\nAnything Analyzer：内置浏览器实时录制，AI 自己把协议读成报告\n· 建个会话填目标站点，打开内置浏览器就开录\n· 请求表一行一条：Method / Domain / Path / Status / 耗时 / 来源（CDP）\n· 不止 XHR：fetch、xhr 的 Hook 一起记，交互录制也留着\n· 勾一批请求丢给 AI，它逐个调工具读详情，生成接口清单与分析报告\n· 报告可存 Markdown，丢给 IDE 或 Agent 继续啃"
+  },
+  {
+    "bvid": "BV1P7s66nE6T",
+    "aid": 117632493756326,
+    "title": "狠活！Github又出狠活神器！斩获 6.5k Stars，音乐下载这块最高的山来了！一个搜索框搜遍网易云、QQ、酷狗、酷我、咪咕、汽水等 14 个音源",
+    "created": 1794929591,
+    "length": "00:54",
+    "play": 4734,
+    "url": "https://www.bilibili.com/video/BV1P7s66nE6T",
+    "desc": "仓库：https://github.com/guohuiyuan/go-music-dl\n\n一个搜索框，搜遍 14 个音乐源。\n\ngo-music-dl 是 Go 写的全网音乐搜索与下载工具。网易云、QQ音乐、酷狗、酷我、咪咕、\n汽水音乐、Spotify、Apple Music、千千、joox、bilibili、5sing、jamendo，加上本地\n音乐，14 个源一次搜完。\n\n搜到的歌直接能放，封面和歌词铺满整屏；某个源没版权或者挂了，它自己往下换。看中了\n就下载，队列里成功、跳过、失败都标清楚，下完直接跳到文件目录。\n\n命令行和网页两套界面，写脚本批量跑也行。\n\nGo 写的，AGPL-3.0 开源，6.5k Stars。"
+  },
+  {
+    "bvid": "BV1ZVsu6QEC4",
+    "aid": 117628869943269,
+    "title": "夯到爆！Github又出狠活神器！斩获36.9k Stars，录屏剪辑这块最高的山来了！支持自动缩放、光标美化、点击动效、一键套背景、60帧导出等功能",
+    "created": 1794874355,
+    "length": "01:18",
+    "play": 13037,
+    "url": "https://www.bilibili.com/video/BV1ZVsu6QEC4",
+    "desc": "一个开源录屏编辑器，录完直接在时间轴里改，不用再导进剪辑软件。\n\nGitHub：https://github.com/webadderallorg/Recordly\n官网：https://recordly.dev\n\n它解决什么问题：给项目录 demo、做产品演示，录出来的画面往往干巴巴——鼠标飘、看不清点了哪、四周一圈系统界面很脏。以前要么再开一个剪辑软件手动打关键帧，要么找动效外包。Recordly 把这些塞进一个窗口：录制、时间轴剪辑、光标美化、成片背景，全在一条时间轴上完成。\n\n主要能力：\n· 录制整屏或单个窗口，同时收麦克风和系统声音\n· 时间轴拖拽剪辑：裁剪、手动缩放区间、变速区间、文字/图片标注、额外音轨、画面裁切\n· 自动缩放建议：跟着鼠标活动自动生成，不用手打关键帧\n· 光标美化：大小、平滑、运动模糊、点击弹跳、点击扩散动效、循环光标\n· 成片背景：内置墙纸、纯色、渐变、背景模糊、圆角、投影、内边距，比例预设一键切\n· 摄像头气泡：位置预设、镜像、圆角阴影、跟随缩放\n· 扩展市场：点击音效、设备边框、浏览器样机、墙纸等社区扩展\n· 导出 MP4 / GIF，分辨率四档、编码三档、帧率 24/30/60\n· 项目存成 .recordly 文件，随时接着改\n\n时间轴：\n0:00 做演示视频，以前真得会剪辑\n0:06 Recordly：录屏 + 剪辑合到一个软件\n0:11 背景：墙纸、渐变、纯色，点一下套上\n0:18 边框、圆角、阴影、内边距\n0:25 鼠标：大小、平滑、点击弹跳\n0:30 点击扩散动效\n0:36 循环光标、运动模糊\n0:42 实时预览，所见即所得\n0:48 导出：MP4 / GIF、四档分辨率、最高 60 帧\n0:55 后台导出，不用盯进度条\n1:00 成片弹出 + 导出文件列表\n1:07 三平台、AGPL 开源、求个 Star\n\n支持平台：macOS 14+ / Windows 10 (Build 19041+) / Linux（X11、Wayland）\n\n许可证：AGPL-3.0，可自由使用和修改，二次分发需开源。\nStar 数截至 2026-11-17：36,921（3,038 forks）\n\n如果这个视频帮你省了一个剪辑软件的订阅费，去仓库点个 Star，对开源项目真的有用。"
+  },
+  {
+    "bvid": "BV1ZWss6FEGE",
+    "aid": 117621068405569,
+    "title": "GitHub届又传来喜讯！小说下载这块最高的山来了！一个 Go 写的多源小说下载器，22 个书源一键搜完，TXT / EPUB 全格式导出",
+    "created": 1794755152,
+    "length": "00:59",
+    "play": 20296,
+    "url": "https://www.bilibili.com/video/BV1ZWss6FEGE",
+    "desc": "一个用 Go 写的聚合式小说下载器：22 个书源并发搜索，一键下载，导出 TXT / EPUB / HTML。\n\n⭐ 项目地址：https://github.com/guohuiyuan/go-novel-dl\n\n【它到底解决什么问题】\n找一本小说，最烦的不是没有源，而是源太多——这个站有前 200 章，那个站封面全、简介全，还有一个站排版最舒服。go-novel-dl 干的事就是：你把书名丢进去，它同时打所有书源，把同一本书的各站版本摆一排，你挑最顺眼的那本读、那本下。\n\n【核心能力】\n· 聚合搜索：并发请求多个站点，按书名 / 作者归并同作品变体，达量提前返回并取消剩余慢源\n· 混合排序：关键词匹配 + 站点优先级 + 简介完整度 + 封面可用性，挑出最像\"正版\"的那条结果\n· URL 直达：粘贴小说链接就能解析，CLI 与 Web 都支持\n· Web 阅读器：滚动续读、上下文预加载，主题 / 背景 / 字号 / 排版可调，读到哪自动记住\n· 异步任务队列：前端轮询进度，30 秒滑动窗口估算下载速度，加速、卡住、重试回退都看得见\n· 多格式导出：TXT / EPUB / HTML，文件名支持 {title} {author} {site} {book_id} 占位符\n· 分阶段落盘：原始 / 处理后 / 导出三层存储，中断不白干\n· 统一配置：CLI 与 Web 共用 SQLite 配置中心，站点级可配 Cookie、镜像、并发、抓图、繁简转换\n· 三种形态一套运行时：CLI 交互、Web UI、桌面壳底层复用同一个服务\n\n【支持站点（举例）】\nESJ Zone、SFACG、刺猬猫、若初文学、爱丽丝书屋、3A 电子书、Linovelib、轻之文库、KadoKado、哔哩轻小说、神凑轻小说……（上游站点结构常变，适配会持续维护）\n\n【本期内容】\n00:00 GitHub 上又传来喜讯，一个把「找书」做绝的开源项目\n00:08 它就是 go-novel-dl：纯 Go、多源、CLI + Web\n00:17 聚合搜索：一个书名，跳出一排各站版本\n00:24 在线阅读器：字号、背景、排版随便调\n00:29 详情页与一键下载\n00:34 任务队列：进度实时、断点续传、慢源重试\n00:40 导出 TXT / EPUB / HTML\n00:49 结尾：才 255 个 Star，觉得有用就点一颗\n\n【写在最后】\n如果这个工具帮你省了时间，去仓库点个 Star 就是最实在的支持——Star 越多，作者越有动力继续修失效站点、适配新站。\n用的人多了，站点适配才跟得上。\n\n⚠️ 本项目仅供个人学习、研究与已获授权内容的备份使用。请支持正版阅读，遵守各站点用户协议与当地法律法规，不要用于任何商业用途或二次分发。"
+  },
+  {
+    "bvid": "BV1mEnQ6CEPH",
+    "aid": 117504735189054,
+    "title": "从零手动实现自动微分框架：对偶法与计算图",
+    "created": 1792980123,
+    "length": "04:52",
+    "play": 83,
+    "url": "https://www.bilibili.com/video/BV1mEnQ6CEPH",
+    "desc": ""
+  },
+  {
+    "bvid": "BV1ZJn86YEVb",
+    "aid": 117490860431205,
+    "title": "考研数学施密特正交化：从投影到公式，完整推导一遍",
+    "created": 1792768394,
+    "length": "01:25",
+    "play": 327,
+    "url": "https://www.bilibili.com/video/BV1ZJn86YEVb",
+    "desc": ""
+  },
+  {
+    "bvid": "BV1tCnC6sEmN",
+    "aid": 117482069169798,
+    "title": "汽水Cookie怎么获得",
+    "created": 1792634283,
+    "length": "00:38",
+    "play": 310,
+    "url": "https://www.bilibili.com/video/BV1tCnC6sEmN",
+    "desc": "fiddle下载：https://pan.quark.cn/s/02487b68ec68#/list/share"
+  },
+  {
+    "bvid": "BV1VL8P6CE2U",
+    "aid": 117128187352622,
+    "title": "深圳最美海岸线，从西涌穿越到东涌",
+    "created": 1787234697,
+    "length": "15:12",
+    "play": 107,
+    "url": "https://www.bilibili.com/video/BV1VL8P6CE2U",
+    "desc": "作为有东涌穿越到西涌成功经验的老玩家，我，带着2个兄弟来东西涌探险。我们一出发就备齐物资，戴好手套，换上运动衣，开启东西涌穿越挑战。我们的路线是：从西丽乘坐公交车前往西涌，途经 2 号沙滩、4 号沙滩（西涌）、天文台、鬼仔角，最后抵达东涌，顺利走完完整路线。\n\n2026年8月9日，一辈子难忘，那天真的累坏了，深圳最热的一天穿越的，峰哥负责临时起意，差点把我带走，心率突破了极限，一直在鼻涕，还头晕，晚上的时候，先坐了2个小时头晕巴士，差点趋势，交通瘫痪，打网约车堵车，最后晚上12点才回到宿舍，听说是，明星来大鹏新区，一堆人来小岛追星，导致交通瘫痪了。"
+  },
+  {
+    "bvid": "BV1dtdwBTEUc",
+    "aid": 116532461967260,
+    "title": "GPT-5.5 + Opus 4.7 低成本使用方案｜我直接买了10个号",
+    "created": 1778144428,
+    "length": "01:55",
+    "play": 2939,
+    "url": "https://www.bilibili.com/video/BV1dtdwBTEUc",
+    "desc": ""
+  },
+  {
+    "bvid": "BV14WorBTEBU",
+    "aid": 116476275072474,
+    "title": "无限白嫖 Copilot？MCP-Chat 开源神技实测！把 IDE AI 变成免费 OpenAI API，Token 随便刷不花钱！",
+    "created": 1777287163,
+    "length": "02:49",
+    "play": 4101,
+    "url": "https://www.bilibili.com/video/BV14WorBTEBU",
+    "desc": "大家好，我是小锅饭～今天给大家带来一个超实用的开源项目：MCP-Chat —— 它能把你 IDE 里的 AI（比如 Copilot）通过 MCP 协议“暴露”成标准 OpenAI API 接口，实现无限循环对话 + 免费 Token 使用！\n✅ 支持本地部署\n✅ 可配置 VS Code / Cursor / Windsurf 等编辑器\n✅ 一键启动 Web UI + API 服务\n✅ 实测调用成功，卡住也能续上！\n📌 项目地址：https://github.com/maile456/mcp-chat\n💡 即使没有 Copilot，也可以把其他 IDE 的 AI 暴露成 API 给别的工具用！\n👉 适合开发者、AI 爱好者、想省 token 钱的你！\n别忘了点个 Star ⭐ 支持作者，也欢迎在评论区交流使用心得！"
+  },
+  {
+    "bvid": "BV1KqosBWEnK",
+    "aid": 116447636362405,
+    "title": "哈基米bot带我玩转gpt-image-v2！群友神图合集，憋笑挑战开始，不笑给你两币！",
+    "created": 1776852593,
+    "length": "03:02",
+    "play": 981,
+    "url": "https://www.bilibili.com/video/BV1KqosBWEnK",
+    "desc": "关注我，给你发完整版图片合集"
+  },
+  {
+    "bvid": "BV1F2DQB6E1R",
+    "aid": 116390509942990,
+    "title": "MBTI已经过时，现在是SBTI的时代",
+    "created": 1775978464,
+    "length": "02:38",
+    "play": 100,
+    "url": "https://www.bilibili.com/video/BV1F2DQB6E1R",
+    "desc": "歌单链接：https://www.kugou.com/yy/special/single/9470236.html\n\nSBTI测试，是一个戏仿版人格测试，以MBTI为框架推出荒诞的戏称，通过完成答题之后测出“送钱者”、“草者”、“吗喽”、“尤物”等抽象自嘲标签。2026年4月9日，SBTI测试冲上热搜，该测试的界面回应了MBTI，表示“MBTI已经过时，SBTI来了”"
+  },
+  {
+    "bvid": "BV1tdDuBeE3b",
+    "aid": 116346385997205,
+    "title": "【开源推荐】用Go语言打造的跨平台小说神器，支持Web与桌面端",
+    "created": 1775305125,
+    "length": "02:57",
+    "play": 1232,
+    "url": "https://www.bilibili.com/video/BV1tdDuBeE3b",
+    "desc": "项目名称： go-novel-dl\nGitHub地址： https://github.com/guohuiyuan/go-novel-dl\n大家好，我是小锅饭！时隔一个月终于忙里偷闲更新了！😭\n这次给大家带来的项目是一个全渠道小说下载器。以前找小说太费劲，不如自己动手做一个！本项目基于GitHub上的Python项目重构，我将其完全重写为了 Go语言 (Golang)，不仅性能更强，还实现了跨平台运行。\n✨ 核心亮点\n多渠道聚合：目前支持 13个 小说渠道，包含大家常用的搜索源。\n双端体验：既提供了命令行（CLI）工具，也打包了 Rust 桌面端，同时支持 Web 端访问，满足不同场景需求。\n本地化存储：支持将小说下载到本地（download目录），也支持直接通过浏览器下载，方便离线阅读。\n娱乐自由：旨在解决找书难、阅读受限的问题，帮你快速聚合全网资源。\n⚠️ 注意事项\n反爬机制：部分网站（如 ESJ）访问较慢，部分渠道可能会出现 403 Forbidden 错误，建议多尝试或切换渠道。\n格式优化：目前下载的格式（如目录、排版）还在持续优化中，部分书籍可能需要微调，欢迎提交 Issue 或 PR 一起改进！\n💻 技术栈\n语言：Golang (Go)\n桌面端：Rust (tao/wry等)\n架构：CLI + Web Server\n如果你也喜欢这个项目，或者觉得它能帮你解决找书的烦恼，请务必给我一键三连"
+  },
+  {
+    "bvid": "BV1h4w2zMEoh",
+    "aid": 116239330450071,
+    "title": "睦子米也要塔菲摇",
+    "created": 1773671607,
+    "length": "00:16",
+    "play": 101,
+    "url": "https://www.bilibili.com/video/BV1h4w2zMEoh",
+    "desc": "工作流：小珠光 BV1ZjfDBSEaM"
+  },
+  {
+    "bvid": "BV1Tnw7zSEXM",
+    "aid": 116238508367273,
+    "title": "驼背也要叉子摇",
+    "created": 1773659112,
+    "length": "00:15",
+    "play": 367,
+    "url": "https://www.bilibili.com/video/BV1Tnw7zSEXM",
+    "desc": ""
+  },
+  {
+    "bvid": "BV1WGwTzLExt",
+    "aid": 116232485409058,
+    "title": "睦子米跳舞，可可又爱爱",
+    "created": 1773567137,
+    "length": "00:12",
+    "play": 71,
+    "url": "https://www.bilibili.com/video/BV1WGwTzLExt",
+    "desc": "图源：酒馆Segawa\n动作迁移：wan2.2\n原视频：BV1JyZ7B8EDq"
+  },
+  {
+    "bvid": "BV1rzwJzLEfr",
+    "aid": 116221899052817,
+    "title": "🥵我的大刀早已饥渴难耐了🥵",
+    "created": 1773405473,
+    "length": "00:56",
+    "play": 386,
+    "url": "https://www.bilibili.com/video/BV1rzwJzLEfr",
+    "desc": "感谢像素大佬comfyui的动作迁移教程https://www.bilibili.com/video/BV1z3iJBVEMk，以及astrbot的手办化插件，https://github.com/shskjw/astrbot_plugin_shoubanhua"
+  },
+  {
+    "bvid": "BV1TfPDzSEeQ",
+    "aid": 116199132241283,
+    "title": "手把手教你用 Docker 搭建 QQ 表白墙！集成 NapCat、AI 大模型与趣味机器人",
+    "created": 1773058213,
+    "length": "15:24",
+    "play": 945,
+    "url": "https://www.bilibili.com/video/BV1TfPDzSEeQ",
+    "desc": ""
+  },
+  {
+    "bvid": "BV1TwNAz7EBC",
+    "aid": 116187589578923,
+    "title": "【开源推荐】拒绝水印烦恼！这款免费 AI 神器一键清除视频水印，画质无损还支持动态移除！",
+    "created": 1772882105,
+    "length": "02:05",
+    "play": 4681,
+    "url": "https://www.bilibili.com/video/BV1TwNAz7EBC",
+    "desc": "还在为下载的视频满是水印、硬字幕而头疼吗？市面上工具要么收费昂贵，要么去完留痕？今天给大家安利 GitHub 开源项目 video-subtitle-remover (VSR)。\n🚀 核心亮点：\n强力去水印：不仅针对静态水印，连视频中移动的动态水印也能完美识别并移除。\nAI 智能填充：基于深度学习算法，自动修复去除区域，告别马赛克和模糊，实现真正的“无痕”效果。\n本地运行免费：无需上传云端，保护隐私，完全免费开源。\n🔗 项目地址（点击直达）：\nhttps://github.com/YaoFANGUK/video-subtitle-remover\n从此收藏素材再无阻碍，二次创作更自由！赶紧去 Star 支持一下开发者吧！"
+  },
+  {
+    "bvid": "BV1TmPYzNEQe",
+    "aid": 116186801118658,
+    "title": "【开源推荐】B站运营黑科技！自动帮粉丝视频三连+查看热度标签，粉丝粘性暴涨！",
+    "created": 1772870096,
+    "length": "03:32",
+    "play": 6464,
+    "url": "https://www.bilibili.com/video/BV1TmPYzNEQe",
+    "desc": "做UP主最头疼的是什么？是粉丝发了视频没人互动，是投稿时不知道打什么标签没流量！\n今天分享一个开源神器 bilibili-up-admin，专门解决这两个问题：\n🔥 核心亮点一：粉丝自动三连\n系统自动监测粉丝新投稿，一键执行点赞+投币+收藏。\n让粉丝感受到被“翻牌”的温暖，极大提升粉丝活跃度和忠诚度！\n告别手动一个个点，批量自动化维护核心粉。\n🏷️ 核心亮点二：智能标签推荐\n集成AI大模型，根据你的视频标题和简介，自动生成高热度、精准的推荐标签。\n不再盲目蹭热点，系统分析当前趋势，助你视频更容易被算法推荐！\n🛠️ 其他功能：评论/私信统一管理、AI自动回复、数据看板。\n💻 部署简单：Go语言编写，单文件运行，数据本地存储。\n👉 项目地址：https://github.com/guohuiyuan/bilibili-up-admin"
+  },
+  {
+    "bvid": "BV1WXAizeEZ9",
+    "aid": 116151971549635,
+    "title": "【开源推荐】考研估分神器！Go语言打造实时排行榜系统，一键部署超简单",
+    "created": 1772338643,
+    "length": "03:05",
+    "play": 674,
+    "url": "https://www.bilibili.com/video/BV1WXAizeEZ9",
+    "desc": "【项目介绍】\n本视频展示了一个专为考研复试阶段打造的“考研分数统计与实时排行榜系统”（KY Score System）。这是一个基于 Go 语言构建的高性能、极简且开箱即用的估分与志愿填报辅助工具，旨在帮助考生通过直观的“成绩排名”和“方向筛选”，快速定位自己的竞争位置。\n【核心亮点】\n🌟 极致体验：优雅的“哈工大蓝”现代化 UI，完美适配手机与电脑端。\n⚙️ 零代码配置：考试科目、报考方向无需改动代码，修改 config.json 即可动态生成表单。\n📊 智能实时排名：纯后端动态计算，支持最低分过滤，筛选后名次自动实时重排。\n🔒 安全隐私：准考证号+身份证双重校验，防篡改密钥机制，IP 频率监控防灌水。\n🐳 极简部署：单文件跨平台应用或一条 Docker 命令即可上线，内置 SQLite 零依赖。\n【技术栈】\n后端：Go 1.25 + Gin 框架\n数据库：GORM + SQLite（内置）\n前端：Bootstrap 5 + 原生 JS（无重型库）\n部署：Docker / GitHub Actions 自动化构建\n【适用场景】\n各大高校考研复试期间的民间分数线统计、考生自助估分排名、导师/招生组数据收集与分析。\n开源地址：https://github.com/guohuiyuan/ky-score-system\n录分网站：https://score.zeabur.app/ky/"
+  },
+  {
+    "bvid": "BV1S4ADzmEv5",
+    "aid": 116143129956457,
+    "title": "现在的年轻人真是一点都不满足",
+    "created": 1772203637,
+    "length": "00:31",
+    "play": 781,
+    "url": "https://www.bilibili.com/video/BV1S4ADzmEv5",
+    "desc": "现在的年轻人\n真是一点都不满足，\n以前我们连\n电子轨道都没有，\n四大基本力\n也就是刚分家。\n但那时候很方便，\n物质都是等离子态，\n不过整个宇宙处处\n均匀、热平衡，\n光子根本跑不远，出门就撞人。\n哪像现在，宇宙空荡荡的，\n还要聚变成恒星才肯发光"
+  },
+  {
+    "bvid": "BV1PzArzUEmk",
+    "aid": 116137895468358,
+    "title": "软微将继续引来一大波的信徒",
+    "created": 1772123727,
+    "length": "00:19",
+    "play": 492,
+    "url": "https://www.bilibili.com/video/BV1PzArzUEmk",
+    "desc": "26考研，北大软微将继续引来一大波的信徒，像海底的女妖呼唤无知的水手一样，而这些人终究都是祭品，最后拿着看似很高的分数连双非都高攀不起，还要和别人辩解说这是京区，要是水区我还能更高！"
+  },
+  {
+    "bvid": "BV1YFA6zxEQM",
+    "aid": 116136838434879,
+    "title": "QQ农场Android获取微信code方法",
+    "created": 1772107612,
+    "length": "01:32",
+    "play": 8386,
+    "url": "https://www.bilibili.com/video/BV1YFA6zxEQM",
+    "desc": "转自QQ群\nQQ农场Android获取微信code方法"
+  },
+  {
+    "bvid": "BV1KsfhBCEhz",
+    "aid": 116131805270401,
+    "title": "如果你是一战，我建议你去考软微",
+    "created": 1772030867,
+    "length": "00:42",
+    "play": 2042,
+    "url": "https://www.bilibili.com/video/BV1KsfhBCEhz",
+    "desc": "如果你是一战，我建议你去考软微，拿下top2人这一辈子就满足了 如果你是二战，我建议你去考软微，有过一战的沉淀二战的你已经无比强大，数据也显示软微二战上岸率很高 如果你是三战，我建议你考软微，因为软微放两年实习，考上了之前两战浪费的时间通通弥补 如果你是四战，我还是建议你考软微，此时的你已经无牵无挂，工作丢了，女朋友跑了，父母失望了，朋友失联了，唯有上北大你才能拿回属于你的一切"
+  },
+  {
+    "bvid": "BV16BcpzUErv",
+    "aid": 116067145879949,
+    "title": "【开源项目推荐】QQ表白墙：自动化表白墙运营",
+    "created": 1771044269,
+    "length": "02:50",
+    "play": 3985,
+    "url": "https://www.bilibili.com/video/BV16BcpzUErv",
+    "desc": "免费开源项目，无需代码！ 本视频全程展示 QzoneWall-Go（开源项目） 的真实功能，让您直观感受社区驱动的黑科技魅力：\n✨ 群内投稿魔法：成员在QQ群发送表白消息，系统自动匿名处理（全程无技术术语）\n✨ 管理员后台：Web界面实时审核投稿，一键过稿/拒稿+批量处理（流畅操作演示）\n✨ QQ空间自动发布：投稿瞬间渲染成精美截图，无缝发布到空间（动态效果实录）\n✨ 开源核心价值：项目已开源至 GitHub（https://github.com/guohuiyuan/qzonewall-go），社区持续优化功能！免费使用、自由贡献，让表白墙真正属于每个QQ群。"
+  },
+  {
+    "bvid": "BV1x8rWBLEoS",
+    "aid": 115894122518249,
+    "title": "35块钱的快乐？我是去旅游的，结果变成了荒野求生？！",
+    "created": 1768404237,
+    "length": "01:36",
+    "play": 558,
+    "url": "https://www.bilibili.com/video/BV1x8rWBLEoS",
+    "desc": "纪念深圳天文台，第一次徒步"
+  },
+  {
+    "bvid": "BV1D3rMBGEkT",
+    "aid": 115865852909726,
+    "title": "2026.01.07，陪2.6旬老人过生日",
+    "created": 1767972804,
+    "length": "08:49",
+    "play": 77,
+    "url": "https://www.bilibili.com/video/BV1D3rMBGEkT",
+    "desc": "视频越来越清晰，记忆越来越陌生，我重新看了一遍六道2019生活区的拍自闭区视频，节奏太好了，真不会剪辑"
+  },
+  {
+    "bvid": "BV1ncvXBKE1N",
+    "aid": 115821074454646,
+    "title": "探秘哈工深校外宿舍和健身房",
+    "created": 1767289483,
+    "length": "08:17",
+    "play": 1362,
+    "url": "https://www.bilibili.com/video/BV1ncvXBKE1N",
+    "desc": "趁着月高风黑拍的这期视频"
+  },
+  {
+    "bvid": "BV1jziTBqEJn",
+    "aid": 115813541679513,
+    "title": "跨年就跨年，不要跨到别人身上去了",
+    "created": 1767174564,
+    "length": "00:37",
+    "play": 112,
+    "url": "https://www.bilibili.com/video/BV1jziTBqEJn",
+    "desc": "又重新试了gptsovits的使用，越来越方便了"
+  },
+  {
+    "bvid": "BV11ivCBnExX",
+    "aid": 115796797890374,
+    "title": "冷门UP也想做自媒体",
+    "created": 1766918993,
+    "length": "02:27",
+    "play": 341,
+    "url": "https://www.bilibili.com/video/BV11ivCBnExX",
+    "desc": "UP主11408考研2年上岸了，想做自媒体"
+  },
+  {
+    "bvid": "BV1684y1A76v",
+    "aid": 610941639,
+    "title": "【开源项目推荐】go语言编写、github 1k fork的QQ机器人项目",
+    "created": 1678732507,
+    "length": "01:49",
+    "play": 3793,
+    "url": "https://www.bilibili.com/video/BV1684y1A76v",
+    "desc": "ZeroBot-Plugin\ngo编写, 我参与了一年多的github开源项目, 目前已经有1k fork,1.7k star\n推荐给大家使用, 同时看能不能抓个壮丁🤤\n\n搭建教程:\nhttps://www.bilibili.com/video/BV1nd4y1Q72v\n\nQQ群:\n609640932"
+  },
+  {
+    "bvid": "BV1Wd4y1E7Q2",
+    "aid": 392395158,
+    "title": "【开源项目推荐】把服务器变成一个云盘------filebrowser",
+    "created": 1673171861,
+    "length": "01:57",
+    "play": 13129,
+    "url": "https://www.bilibili.com/video/BV1Wd4y1E7Q2",
+    "desc": "go编写的云盘开源项目,filebrowser\n\n使用参考：\n[filebrowser 使用方法详细介绍](https://www.jianshu.com/p/3b759480e8b4)\n\n安装命令\n\n```\ncurl -O https://github.ffffffff0x.com/https://github.com/filebrowser/filebrowser/releases/download/v2.23.0/linux-amd64-filebrowser.tar.gz\n\nmkdir filebrowser\n\ntar -zxvf linux-amd64-filebrowser.tar.gz -C filebrowser\n\ncd filebrowser\n\nchmod 755 filebrowser\n\n./filebrowser -d filebrowser.db config init\n\n./filebrowser -d filebrowser.db users add xiaoguofan 123456 --perm.admin\n\n./filebrowser -d filebrowser.db config set --address 0.0.0.0\n\n./filebrowser -d filebrowser.db config set --port 1234\n\n./filebrowser -d filebrowser.db config set --root /\n```\n\n启动命令\n\n```\n/root/filebrowser/filebrowser -d /root/filebrowser/filebrowser.db --disable-preview-resize --disable-type-detection-by-header --cache-dir /root/filebrowser/cache\n```\n\n设置守护进程\n/etc/systemd/system/filebrowser.service \n\n```\n[Unit]\n\nDescription=Filebrowser\n\nAfter=network-online.target\n\n[Service]\n\nUser=root\n\nGroup=root\n\nType=simple\n\nRestart=always\n\n/root/filebrowser/filebrowser -d /root/filebrowser/filebrowser.db --disable-preview-resize --disable-type-detection-by-header --cache-dir /root/filebrowser/cache\n\n[Install]\n\nWantedBy=multi-user.target\n```"
+  },
+  {
+    "bvid": "BV1SG4y1d7Nx",
+    "aid": 860581968,
+    "title": "huggingface, ai界的github",
+    "created": 1669455501,
+    "length": "09:37",
+    "play": 3479,
+    "url": "https://www.bilibili.com/video/BV1SG4y1d7Nx",
+    "desc": "简单介绍一下白嫖huggingface的白嫖\n\n参考\n[Text-to-Music](https://huggingface.co/spaces/Mubert/Text-to-Music)\n[hoshino 清晰术](https://www.yuque.com/chenbaiyu/pfrgkd/wdey72?)"
+  }
+]
