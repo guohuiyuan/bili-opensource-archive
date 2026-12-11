@@ -9,7 +9,7 @@
 | 推荐内容 | **B 站 42 期**（空间共 70 条投稿，其余为非开源内容） + 抖音 1 条 |
 | 去重仓库 | **43 个**（累计 ★ 573,349） |
 | 时间跨度 | 2022-11-26 ~ 2026-12-10 |
-| 最近更新 | 2026-12-11 10:49 |
+| 最近更新 | 2026-12-11 10:50 |
 
 > 数据自动生成：`scripts/fetch_bili_space.py` → `scripts/extract_repos.py` → `scripts/build_archive.py`。
 > 简介里的链接有 `https://github.com/owner/repo` 和裸写 `owner/repo` 两种形式，脚本都已覆盖；
@@ -21,7 +21,7 @@
 
 | # | 项目 | ★ | 语言 | 一句话简介 | 首次推荐 | 出处 |
 |---:|---|---:|---|---|---|---|
-| 1 | [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | 1.2k | TypeScript | 小电视空降助手（Re 复活版？） | — | [抖音](https://www.douyin.com/video/7717537303664626979) |
+| 1 | [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | 1.2k | TypeScript | 小电视空降助手（Re 复活版？） | 2026-12-10 | [抖音](https://www.douyin.com/video/7717537303664626979) |
 | 2 | [andrewngcanton-gif/MCP-SuperAssistant-G](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) | 746 | TypeScript | Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit… | 2026-12-10 | [`BV1XcCjzZERn`](https://www.bilibili.com/video/BV1XcCjzZERn) |
 | 3 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 33.1k | TypeScript | Clone any viral video with AI agents. Not just a script, the whole workflow: swa… | 2026-12-09 | [`BV1UnCazcEYF`](https://www.bilibili.com/video/BV1UnCazcEYF) |
 | 4 | [Kiteretsu77/CodecOPSD](https://github.com/Kiteretsu77/CodecOPSD) | 149 | Python | Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA… | 2026-12-09 | [`BV1WPCbzLEWR`](https://www.bilibili.com/video/BV1WPCbzLEWR) |
@@ -416,11 +416,11 @@
 
 ## 其他平台推广（1 条）
 
-B 站之外同步发过的推广，人工登记（抖音视频页为 JS 渲染，脚本取不到发布日）。
+B 站之外同步发过的推广，人工登记。
 
 | 日期 | 平台 | 视频 | 项目 | ★ |
 |---|---|---|---|---:|
-| — | 抖音 | [看B站总被恰饭打断？953星开源神器BilibiliSponsorBlock自动跳广告](https://www.douyin.com/video/7717537303664626979) | [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | 1.2k |
+| 2026-12-10 | 抖音 | [看B站总被恰饭打断？953星开源神器BilibiliSponsorBlock自动跳广告](https://www.douyin.com/video/7717537303664626979) | [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | 1.2k |
 
 ## 数据文件
 

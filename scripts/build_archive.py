@@ -56,7 +56,7 @@ EXTRA_ENTRIES = [
         "platform": "抖音",
         "url": "https://www.douyin.com/video/7717537303664626979",
         "title": "看B站总被恰饭打断？953星开源神器BilibiliSponsorBlock自动跳广告",
-        "created": None,
+        "created": 1796875200,  # 2026-12-10
         "note": "小电视空降助手（B 站恰饭/片头片尾自动空降）",
     },
 ]
@@ -384,12 +384,12 @@ def main():
     if extra_rows:
         A(f"## 其他平台推广（{len(extra_rows)} 条）")
         A("")
-        A("B 站之外同步发过的推广，人工登记（抖音视频页为 JS 渲染，脚本取不到发布日）。")
+        A("B 站之外同步发过的推广，人工登记。")
         A("")
         A("| 日期 | 平台 | 视频 | 项目 | ★ |")
         A("|---|---|---|---|---:|")
         for e, m in extra_rows:
-            A(f"| — | {e['platform']} | [{esc(e['title'])}]({e['url']}) | "
+            A(f"| {fmt_ts(e.get('created')) or '—'} | {e['platform']} | [{esc(e['title'])}]({e['url']}) | "
               f"[{e['repo']}](https://github.com/{e['repo']}) | {fmt_stars(m.get('stars'))} |")
         A("")
 
