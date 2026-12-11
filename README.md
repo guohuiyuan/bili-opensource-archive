@@ -9,7 +9,7 @@
 | 推荐内容 | **B 站 42 期**（空间共 70 条投稿，其余为非开源内容） + 抖音 1 条 |
 | 去重仓库 | **43 个**（累计 ★ 573,349） |
 | 时间跨度 | 2022-11-26 ~ 2026-12-10 |
-| 最近更新 | 2026-12-11 10:41 |
+| 最近更新 | 2026-12-11 10:49 |
 
 > 数据自动生成：`scripts/fetch_bili_space.py` → `scripts/extract_repos.py` → `scripts/build_archive.py`。
 > 简介里的链接有 `https://github.com/owner/repo` 和裸写 `owner/repo` 两种形式，脚本都已覆盖；
@@ -444,4 +444,7 @@ python scripts/build_archive.py
 
 ---
 
-本仓库仅做链接归档与索引，所有项目版权归各自作者所有。
+## 许可证
+
+本仓库的抓取脚本与整理后的数据以 **GNU AGPL-3.0** 授权（见 [LICENSE](LICENSE)）。
+被收录项目的代码版权归各自作者所有，请遵循各项目自身的开源许可。

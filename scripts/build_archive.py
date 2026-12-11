@@ -426,7 +426,10 @@ def main():
     A("")
     A("---")
     A("")
-    A("本仓库仅做链接归档与索引，所有项目版权归各自作者所有。")
+    A("## 许可证")
+    A("")
+    A("本仓库的抓取脚本与整理后的数据以 **GNU AGPL-3.0** 授权（见 [LICENSE](LICENSE)）。")
+    A("被收录项目的代码版权归各自作者所有，请遵循各项目自身的开源许可。")
 
     with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
