@@ -6,109 +6,65 @@
 | 统计项 | 数值 |
 |---|---|
 | UP 主空间 | [3493078960703680](https://space.bilibili.com/3493078960703680) |
-| 开源推荐期数 | **40 期**（空间共 70 条投稿，其余为非开源内容，未收录） |
-| 去重仓库 | **87 个**（累计 ★ 739,562） |
+| 开源推荐期数 | **42 期**（空间共 70 条投稿，其余为非开源内容，未收录） |
+| 去重仓库 | **42 个**（累计 ★ 572,195） |
 | 时间跨度 | 2022-11-26 ~ 2026-12-10 |
-| 最近更新 | 2026-12-11 09:53 |
+| 最近更新 | 2026-12-11 10:03 |
 
 > 数据自动生成：`scripts/fetch_bili_space.py` → `scripts/extract_repos.py` → `scripts/build_archive.py`。
 > 简介里的链接有 `https://github.com/owner/repo` 和裸写 `owner/repo` 两种形式，脚本都已覆盖；
 > 所有仓库都通过了 GitHub API 校验（不存在的笔误写法会被剔除）。
+> 一期塞进二三十个项目的《大肥鱼开源榜》噪音过大，未计入本档案。
 > 两张表均按**推荐时间倒序**，最新一期在最上面。
 
-## 一、项目总表（按首次推荐时间倒序，87 个）
+## 一、项目总表（按首次推荐时间倒序，42 个）
 
 | # | 项目 | ★ | 语言 | 一句话简介 | 首次推荐 |
 |---:|---|---:|---|---|---|
 | 1 | [andrewngcanton-gif/MCP-SuperAssistant-G](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) | 746 | TypeScript | Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit… | [2026-12-10](https://www.bilibili.com/video/BV1XcCjzZERn) |
 | 2 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 33.1k | TypeScript | Clone any viral video with AI agents. Not just a script, the whole workflow: swa… | [2026-12-09](https://www.bilibili.com/video/BV1UnCazcEYF) |
 | 3 | [Kiteretsu77/CodecOPSD](https://github.com/Kiteretsu77/CodecOPSD) | 149 | Python | Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA… | [2026-12-09](https://www.bilibili.com/video/BV1WPCbzLEWR) |
-| 4 | [maotoumao/MusicFree](https://github.com/maotoumao/MusicFree) | 29.5k | TypeScript | 插件化、定制化、无广告的免费音乐播放器 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 5 | [algerkong/AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer) | 18.3k | TypeScript | 一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 6 | [listen1/listen1_desktop](https://github.com/listen1/listen1_desktop) | 11.5k | JavaScript | one for all free music in china (Windows, Mac, Linux desktop) | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 7 | [CharlesPikachu/musicdl](https://github.com/CharlesPikachu/musicdl) | 8.9k | Python | Musicdl: A lightweight music downloader written in pure python. (轻量级无损音乐下载器，支持数十… | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 8 | [cwuom/NeriPlayer](https://github.com/cwuom/NeriPlayer) | 4.8k | Kotlin | A native Android audio player that combines multi-source streaming, local contro… | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 9 | [foamzou/melody](https://github.com/foamzou/melody) | 3.7k | JavaScript | 我的音乐精灵 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 10 | [wood3n/biu](https://github.com/wood3n/biu) | 2.8k | TypeScript | Bilibili音乐播放器 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 11 | [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2.5k | AngelScript | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 12 | [bbplayer-app/BBPlayer](https://github.com/bbplayer-app/BBPlayer) | 1.5k | TypeScript | 一款简约、好用的 BiliBili 媒体播放器。 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 13 | [lovegaoshi/azusa-player-mobile](https://github.com/lovegaoshi/azusa-player-mobile) | 1.4k | TypeScript | 移动端的抽象b站音乐播放器 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 14 | [kenmingwang/azusa-player](https://github.com/kenmingwang/azusa-player) | 624 | TypeScript | A 3rd party Bilibili audio player / 一个Bilibili第三方音频播放器 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 15 | [AprDeci/bili-music](https://github.com/AprDeci/bili-music) | 567 | Dart | 全平台B站源的音乐app | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 16 | [HanversionOvO/BiliMusic](https://github.com/HanversionOvO/BiliMusic) | 558 | TypeScript | Turn your bilibili into music player | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 17 | [DJChanahCJD/otter-music](https://github.com/DJChanahCJD/otter-music) | 530 | TypeScript | 基于 React + Capacitor 的免费音乐 App，支持多音源搜索、网易云登录、主流平台歌单导入，以及 B 站音源搜索播放，安装包仅 2.5 MB。基… | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 18 | [Miaoyww/NonsPlayer](https://github.com/Miaoyww/NonsPlayer) | 380 | Rust | Multiple music streaming services & High performance. 跨平台、多音源的音乐播放器 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 19 | [flwfdd/MergeMusic](https://github.com/flwfdd/MergeMusic) | 338 | HTML | 聚合网易云音乐、QQ音乐、bilibili的单页面音乐播放下载网站。 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 20 | [licpp/BiliMusic-Desktop](https://github.com/licpp/BiliMusic-Desktop) | 286 | Rust | B站音乐播放器，整理自己的音乐库。支持 macOS、Windows、Android、iOS 自签版、鸿蒙自签版，可选云同步。 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 21 | [NaivG/bilimusic](https://github.com/NaivG/bilimusic) | 276 | Dart | 基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 22 | [Jmiao11/bili-music](https://github.com/Jmiao11/bili-music) | 265 | TypeScript | Bili Music 是一个基于 Tauri v2 + Rust的桌面音乐播放器，把 B 站音乐区当作曲库来听歌。 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 23 | [Ocyss/wasm-music](https://github.com/Ocyss/wasm-music) | 184 | TypeScript | Bilibili🎶音乐姬: 仅帮助用户从视频页下载音乐(封面,Tags,歌词,字幕 写入支持)的油猴脚本 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 24 | [u2x1/bmsc](https://github.com/u2x1/bmsc) | 144 | Dart | Bilibili, but audio | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 25 | [LingyunStudio/RustMusic](https://github.com/LingyunStudio/RustMusic) | 128 | Rust | 精美的高性能跨平台桌面音乐播放器（Rust + Tauri 2 + React）：本地曲库 / 网易云 / QQ / 酷狗 / B 站 / Navidrome… | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 26 | [voidning/bilibili_music](https://github.com/voidning/bilibili_music) | 106 | TypeScript | 优雅的第三方哔哩哔哩音乐播放器,以更好的方式聆听 B 站收藏的音乐 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 27 | [YuiNijika/MusicStorm](https://github.com/YuiNijika/MusicStorm) | 90 | TypeScript | 支持网易云&哔哩哔哩&本地模式的高颜值音乐播放器 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 28 | [vst93/bili-fm](https://github.com/vst93/bili-fm) | 84 | Go | bilifm - 通过音频来听 B 站节目，可作为音乐播放器或知识学习工具。使用 Go + mygo 原生开发，支持 Windows、macOS 和 Linux… | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 29 | [soda-rx/Bili_Play_Android](https://github.com/soda-rx/Bili_Play_Android) | 28 | Kotlin | 一款基于 Material Design 风格设计的在线音乐软件。在 Android 设备上，随时随地，聆听全网音乐。 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 30 | [ourhome-macro/Bilibili-radio](https://github.com/ourhome-macro/Bilibili-radio) | 19 | Python | 一个实时b站音频播放器，可后台收听从而达到减省流量的作用。 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 31 | [xxdz-Official/biliJiyin](https://github.com/xxdz-Official/biliJiyin) | 6 | JavaScript | 【哔哩极音】可以将B站播放列表改造成音乐播放器！由【小小电子xxdz】开发 | [2026-12-08](https://www.bilibili.com/video/BV1ELkozmE2S) |
-| 32 | [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | 49.4k | Python | OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 33 | [ShareX/ShareX](https://github.com/ShareX/ShareX) | 42.1k | C# | ShareX is a free and open-source application that enables users to capture or re… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 34 | [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) | 31.9k | C++ | Powerful yet simple to use screenshot software :desktop_computer: :camera_flash: | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 35 | [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) | 8.5k | C++ | Snow Shot is free, open-source screenshot software and a screen recording tool f… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 36 | [xushengfeng/eSearch](https://github.com/xushengfeng/eSearch) | 7.6k | TypeScript | 截屏 离线OCR 搜索翻译 以图搜图 贴图 录屏 万向滚动截屏 屏幕翻译   Screenshot  Offline OCR   Search   Transl… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 37 | [greenshot/greenshot](https://github.com/greenshot/greenshot) | 5.3k | C# | Greenshot for Windows - for more information look here: | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 38 | [TheJoeFin/Text-Grab](https://github.com/TheJoeFin/Text-Grab) | 5.1k | C# | Use OCR in Windows quickly and easily with Text Grab. With optional background p… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 39 | [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 4.5k | Swift | Feature-packed native macOS screenshot & recording tool: annotate, auto-redact P… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 40 | [ksnip/ksnip](https://github.com/ksnip/ksnip) | 3.4k | C++ | ksnip the cross-platform screenshot and annotation tool | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 41 | [dynobo/normcap](https://github.com/dynobo/normcap) | 2.8k | Python | OCR powered screen-capture tool to capture information instead of images | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 42 | [xland/ScreenCapture](https://github.com/xland/ScreenCapture) | 1.6k | C++ | A feature-rich screen capture software with just a single executable file | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 43 | [CM-idea/SnowAir](https://github.com/CM-idea/SnowAir) | 1.4k | C++ | SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。 | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 44 | [MrTangLuyao/sniplite](https://github.com/MrTangLuyao/sniplite) | 920 | C | A tiny, fast screenshot and pin tool written in assembly and C, with OCR and lon… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 45 | [MMFoundation/OhMyShot](https://github.com/MMFoundation/OhMyShot) | 816 | Swift | A native macOS capture tool: screenshots, recordings, annotation, pins and on-de… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 46 | [yuxino/Kiri](https://github.com/yuxino/Kiri) | 628 | Rust | 截图、录屏和文字识别工具，支持 macOS、Windows、Linux。Screenshots, screen recording, and OCR for m… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 47 | [XMuli/SunnyCapturer](https://github.com/XMuli/SunnyCapturer) | 618 | C++ | 跨平台截图软件，支持离线 OCR、图片翻译、贴图、钉图、录屏与 GIF，已归档。 Cross-platform screenshot tool with OCR… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 48 | [jswysnemc/mark-shot](https://github.com/jswysnemc/mark-shot) | 537 | Rust | Native screenshot, annotation, pin, local OCR and screen recording tool in Rust… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 49 | [Renly1994/PicRope](https://github.com/Renly1994/PicRope) | 431 | C# | Windows 截图暂存与桌面贴图工具。自动收集、单击复制、拖拽取用，支持图片篮子、文字信封和本地图片编辑。 | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 50 | [hunmer/aboutme-pets](https://github.com/hunmer/aboutme-pets) | 270 | Python | Q版模型娘动画素材 animation assets | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 51 | [duyuanfu/evan-ocr](https://github.com/duyuanfu/evan-ocr) | 174 | C++ | C++ 写了一款比 Snipaste/PixPin 更爽的免费截贴图 OCR 神器 | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 52 | [WangsYi/PureUtils](https://github.com/WangsYi/PureUtils) | 4 | Go | Windows modular native GPU desktop suite: PureShot, PureClip, PureImage, PureZip… | [2026-12-08](https://www.bilibili.com/video/BV18Mk9zREqx) |
-| 53 | [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | 5.1k | Python | Motion films that never cut to the next slide: every beat grows out of the one b… | [2026-12-07](https://www.bilibili.com/video/BV1fFkUzREPA) |
-| 54 | [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) | 1.2k | C++ | Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS… | [2026-12-05](https://www.bilibili.com/video/BV1e5CwzXEzc) |
-| 55 | [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook) | 104.7k | - | Programmer's guide about how to cook at home. | [2026-12-05](https://www.bilibili.com/video/BV1ra1YzbEQo) |
-| 56 | [Molunerfinn/PicGo](https://github.com/Molunerfinn/PicGo) | 27.6k | TypeScript | :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian,… | [2026-12-04](https://www.bilibili.com/video/BV1VmkWz2Etf) |
-| 57 | [billryan/resume](https://github.com/billryan/resume) | 11.6k | TeX | An elegant \LaTeX\ résumé template. 大陆镜像 https://gods.coding.net/p/resume/git | [2026-12-04](https://www.bilibili.com/video/BV1XK1hzBEwB) |
-| 58 | [hijiangtao/resume](https://github.com/hijiangtao/resume) | 3.8k | TeX | 个人中文简历 Latex 源码 https://hijiangtao.github.io/ | [2026-12-04](https://www.bilibili.com/video/BV1XK1hzBEwB) |
-| 59 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 83.0k | Python | Learn AI Engineering! Learn it. Build it. Ship it for others. | [2026-12-03](https://www.bilibili.com/video/BV1Cs1hzxE2D) |
-| 60 | [BigKunLun/Agent-Interview-100](https://github.com/BigKunLun/Agent-Interview-100) | 542 | HTML | AI Agent 面试知识库 100 题 \| 涵盖 Agent 架构、RAG、工具使用、多 Agent、记忆、规划推理、提示工程、评估、安全对齐、生产部署、框… | [2026-12-01](https://www.bilibili.com/video/BV12k1RzwEkY) |
-| 61 | [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | 2.9k | JavaScript | 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏 | [2026-11-29](https://www.bilibili.com/video/BV1XY13zEEcx) |
-| 62 | [guohuiyuan/shotcraft](https://github.com/guohuiyuan/shotcraft) | 3 | Python | 自动化人像摄影技巧图文生成引擎 & Agent Skill｜联动 PoseWear 参考图库、Female Portrait Director 导演优化与 Na… | [2026-11-28](https://www.bilibili.com/video/BV1AT1uzbE55) |
-| 63 | [guohuiyuan/sprite2video](https://github.com/guohuiyuan/sprite2video) | 3 | TypeScript | 一篇文章 / GitHub 仓库 → 带角色贴图库、连续代码动效、动作绑定音效、AI 配音与 B 站投稿三件套的 Remotion 视频工作台 & Agent… | [2026-11-28](https://www.bilibili.com/video/BV1Ni1tzHEe2) |
-| 64 | [liyue-aigc/female-portrait-director](https://github.com/liyue-aigc/female-portrait-director) | 1.8k | - | A modular Codex Skill for directing and expanding detailed AI female portrait pr… | [2026-11-27](https://www.bilibili.com/video/BV1Nb1Wz6EcA) |
-| 65 | [darkmatter2048/WindowsCleaner](https://github.com/darkmatter2048/WindowsCleaner) | 5.4k | Rust | Windows Cleaner——专治C盘爆红及各种不服！ | [2026-11-27](https://www.bilibili.com/video/BV15w1JzkE3K) |
-| 66 | [able8/weread-hot-booklists](https://github.com/able8/weread-hot-booklists) | 1.1k | Go | 微信读书 热门书单榜 热门笔记 | [2026-11-26](https://www.bilibili.com/video/BV1X21JzrEaz) |
-| 67 | [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 62.7k | - | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 | [2026-11-25](https://www.bilibili.com/video/BV1SyyrzbE3z) |
-| 68 | [lijigang/ljg-skills](https://github.com/lijigang/ljg-skills) | 7.9k | TypeScript | - | [2026-11-25](https://www.bilibili.com/video/BV1ZAy6zBEfv) |
-| 69 | [SXP-Simon/Panache](https://github.com/SXP-Simon/Panache) | 1.0k | Rust | 「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, a… | [2026-11-24](https://www.bilibili.com/video/BV1yxyfzvEG3) |
-| 70 | [atuizz/posewear](https://github.com/atuizz/posewear) | 2.6k | JavaScript | 12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference… | [2026-11-23](https://www.bilibili.com/video/BV1ExyXzGE9W) |
-| 71 | [Cute-Dress/Dress](https://github.com/Cute-Dress/Dress) | 3.5k | Python | 好耶 是女装 \| 备份·接受PR | [2026-11-23](https://www.bilibili.com/video/BV1PgyDzyE9Q) |
-| 72 | [cv-cat/ZhihuApis](https://github.com/cv-cat/ZhihuApis) | 66 | JavaScript | 知乎算法逆向 | [2026-11-22](https://www.bilibili.com/video/BV1rXy5zuE4E) |
-| 73 | [cv-cat/Spider_XHS](https://github.com/cv-cat/Spider_XHS) | 8.7k | Python | 小红书爬虫数据采集，小红书逆向，私信，直播，小红书全域运营解决方案 | [2026-11-22](https://www.bilibili.com/video/BV1z3yGzbEHo) |
-| 74 | [Achilng/floral-notepaper](https://github.com/Achilng/floral-notepaper) | 5.7k | Rust | 花笺，轻量优雅的跨平台桌面便签工具，支持 Markdown 编辑与预览 | [2026-11-20](https://www.bilibili.com/video/BV1BaypzREST) |
-| 75 | [wechatsync/Wechatsync](https://github.com/wechatsync/Wechatsync) | 6.7k | TypeScript | 一键同步文章到多个内容平台，支持今日头条、WordPress、知乎、简书、掘金、CSDN、typecho各大平台，一次发布，多平台同步发布。解放个人生产力 | [2026-11-19](https://www.bilibili.com/video/BV1uLsY6BELg) |
-| 76 | [guohuiyuan/novel-scan](https://github.com/guohuiyuan/novel-scan) | 13 | Python | 长篇网文扫书 Agent Skill：一本 .txt 进去，出来一套能直接发的扫书稿（标题党大标题 + 封面 + 8 维评分 + 简介 + 男主卡 + 女主逐条… | [2026-11-19](https://www.bilibili.com/video/BV17Rs865EaV) |
-| 77 | [Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer) | 4.0k | TypeScript | 全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   \|  All… | [2026-11-18](https://www.bilibili.com/video/BV1VYsm6pEfm) |
-| 78 | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl) | 7.3k | Go | 一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平… | [2026-11-17](https://www.bilibili.com/video/BV1P7s66nE6T) |
-| 79 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 38.3k | TypeScript | Create polished demo videos without editing skills. Mac/Windows/Linux | [2026-11-17](https://www.bilibili.com/video/BV1ZVsu6QEC4) |
-| 80 | [maile456/mcp-chat](https://github.com/maile456/mcp-chat) | 43 | Vue | 把 IDE 里的 AI（Copilot/Cursor/Windsurf）变成 ChatGPT + OpenAI API。一次对话，无限调用 | [2026-04-27](https://www.bilibili.com/video/BV14WorBTEBU) |
-| 81 | [guohuiyuan/go-novel-dl](https://github.com/guohuiyuan/go-novel-dl) | 496 | Go | go-novel-dl 是 Go 语言开发的多源小说下载器，支持 CLI 与 Web 界面，可跨站点并发搜索、一键下载并导出，已适配 ESJZone、SFACG… | [2026-04-04](https://www.bilibili.com/video/BV1tdDuBeE3b) |
-| 82 | [shskjw/astrbot_plugin_shoubanhua](https://github.com/shskjw/astrbot_plugin_shoubanhua) | 75 | Python | 支持第三方所有OpenAI绘图格式和原生Google Gemini 终极缝合怪，文生图/图生图插件 | [2026-03-13](https://www.bilibili.com/video/BV1rzwJzLEfr) |
-| 83 | [YaoFANGUK/video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover) | 14.1k | Python | 基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for… | [2026-03-07](https://www.bilibili.com/video/BV1TwNAz7EBC) |
-| 84 | [guohuiyuan/bilibili-up-admin](https://github.com/guohuiyuan/bilibili-up-admin) | 25 | Go | - | [2026-03-07](https://www.bilibili.com/video/BV1TmPYzNEQe) |
-| 85 | [guohuiyuan/ky-score-system](https://github.com/guohuiyuan/ky-score-system) | 0 | Go Template | 基于 Go 语言和动态配置构建的高性能、极简、开箱即用的考研估分与志愿填报辅助系统。 | [2026-03-01](https://www.bilibili.com/video/BV1WXAizeEZ9) |
-| 86 | [guohuiyuan/qzonewall-go](https://github.com/guohuiyuan/qzonewall-go) | 11 | Go | 一个给 QQ 群用的「表白墙/投稿墙」服务。 | [2026-02-14](https://www.bilibili.com/video/BV16BcpzUErv) |
-| 87 | [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) 🗄️ | 35.8k | Go | File Browser provides a file managing interface within a specified directory and… | [2023-01-08](https://www.bilibili.com/video/BV1Wd4y1E7Q2) |
+| 4 | [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | 5.1k | Python | Motion films that never cut to the next slide: every beat grows out of the one b… | [2026-12-07](https://www.bilibili.com/video/BV1fFkUzREPA) |
+| 5 | [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) | 1.2k | C++ | Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS… | [2026-12-05](https://www.bilibili.com/video/BV1e5CwzXEzc) |
+| 6 | [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook) | 104.7k | - | Programmer's guide about how to cook at home. | [2026-12-05](https://www.bilibili.com/video/BV1ra1YzbEQo) |
+| 7 | [Molunerfinn/PicGo](https://github.com/Molunerfinn/PicGo) | 27.6k | TypeScript | :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian,… | [2026-12-04](https://www.bilibili.com/video/BV1VmkWz2Etf) |
+| 8 | [billryan/resume](https://github.com/billryan/resume) | 11.6k | TeX | An elegant \LaTeX\ résumé template. 大陆镜像 https://gods.coding.net/p/resume/git | [2026-12-04](https://www.bilibili.com/video/BV1XK1hzBEwB) |
+| 9 | [hijiangtao/resume](https://github.com/hijiangtao/resume) | 3.8k | TeX | 个人中文简历 Latex 源码 https://hijiangtao.github.io/ | [2026-12-04](https://www.bilibili.com/video/BV1XK1hzBEwB) |
+| 10 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 83.0k | Python | Learn AI Engineering! Learn it. Build it. Ship it for others. | [2026-12-03](https://www.bilibili.com/video/BV1Cs1hzxE2D) |
+| 11 | [itorr/nbnhhsh](https://github.com/itorr/nbnhhsh) | 6.3k | JavaScript | 😩「能不能好好说话？」 拼音首字母缩写翻译工具 | [2026-12-02](https://www.bilibili.com/video/BV1KE1hzhEQ3) |
+| 12 | [BigKunLun/Agent-Interview-100](https://github.com/BigKunLun/Agent-Interview-100) | 542 | HTML | AI Agent 面试知识库 100 题 \| 涵盖 Agent 架构、RAG、工具使用、多 Agent、记忆、规划推理、提示工程、评估、安全对齐、生产部署、框… | [2026-12-01](https://www.bilibili.com/video/BV12k1RzwEkY) |
+| 13 | [sol1560/Captae](https://github.com/sol1560/Captae) | 2.4k | Rust | Local media downloader and library for macOS, Windows and Linux, with a browser… | [2026-11-30](https://www.bilibili.com/video/BV1hf12zEEQ9) |
+| 14 | [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) | 2.9k | JavaScript | 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏 | [2026-11-29](https://www.bilibili.com/video/BV1XY13zEEcx) |
+| 15 | [guohuiyuan/shotcraft](https://github.com/guohuiyuan/shotcraft) | 3 | Python | 自动化人像摄影技巧图文生成引擎 & Agent Skill｜联动 PoseWear 参考图库、Female Portrait Director 导演优化与 Na… | [2026-11-28](https://www.bilibili.com/video/BV1AT1uzbE55) |
+| 16 | [guohuiyuan/sprite2video](https://github.com/guohuiyuan/sprite2video) | 3 | TypeScript | 一篇文章 / GitHub 仓库 → 带角色贴图库、连续代码动效、动作绑定音效、AI 配音与 B 站投稿三件套的 Remotion 视频工作台 & Agent… | [2026-11-28](https://www.bilibili.com/video/BV1Ni1tzHEe2) |
+| 17 | [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 79.0k | HTML | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原… | [2026-11-27](https://www.bilibili.com/video/BV1W91szGEQs) |
+| 18 | [liyue-aigc/female-portrait-director](https://github.com/liyue-aigc/female-portrait-director) | 1.8k | - | A modular Codex Skill for directing and expanding detailed AI female portrait pr… | [2026-11-27](https://www.bilibili.com/video/BV1Nb1Wz6EcA) |
+| 19 | [darkmatter2048/WindowsCleaner](https://github.com/darkmatter2048/WindowsCleaner) | 5.4k | Rust | Windows Cleaner——专治C盘爆红及各种不服！ | [2026-11-27](https://www.bilibili.com/video/BV15w1JzkE3K) |
+| 20 | [able8/weread-hot-booklists](https://github.com/able8/weread-hot-booklists) | 1.1k | Go | 微信读书 热门书单榜 热门笔记 | [2026-11-26](https://www.bilibili.com/video/BV1X21JzrEaz) |
+| 21 | [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 62.7k | - | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 | [2026-11-25](https://www.bilibili.com/video/BV1SyyrzbE3z) |
+| 22 | [lijigang/ljg-skills](https://github.com/lijigang/ljg-skills) | 7.9k | TypeScript | - | [2026-11-25](https://www.bilibili.com/video/BV1ZAy6zBEfv) |
+| 23 | [SXP-Simon/Panache](https://github.com/SXP-Simon/Panache) | 1.0k | Rust | 「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, a… | [2026-11-24](https://www.bilibili.com/video/BV1yxyfzvEG3) |
+| 24 | [atuizz/posewear](https://github.com/atuizz/posewear) | 2.6k | JavaScript | 12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference… | [2026-11-23](https://www.bilibili.com/video/BV1ExyXzGE9W) |
+| 25 | [Cute-Dress/Dress](https://github.com/Cute-Dress/Dress) | 3.5k | Python | 好耶 是女装 \| 备份·接受PR | [2026-11-23](https://www.bilibili.com/video/BV1PgyDzyE9Q) |
+| 26 | [cv-cat/ZhihuApis](https://github.com/cv-cat/ZhihuApis) | 66 | JavaScript | 知乎算法逆向 | [2026-11-22](https://www.bilibili.com/video/BV1rXy5zuE4E) |
+| 27 | [cv-cat/Spider_XHS](https://github.com/cv-cat/Spider_XHS) | 8.7k | Python | 小红书爬虫数据采集，小红书逆向，私信，直播，小红书全域运营解决方案 | [2026-11-22](https://www.bilibili.com/video/BV1z3yGzbEHo) |
+| 28 | [Achilng/floral-notepaper](https://github.com/Achilng/floral-notepaper) | 5.7k | Rust | 花笺，轻量优雅的跨平台桌面便签工具，支持 Markdown 编辑与预览 | [2026-11-20](https://www.bilibili.com/video/BV1BaypzREST) |
+| 29 | [wechatsync/Wechatsync](https://github.com/wechatsync/Wechatsync) | 6.7k | TypeScript | 一键同步文章到多个内容平台，支持今日头条、WordPress、知乎、简书、掘金、CSDN、typecho各大平台，一次发布，多平台同步发布。解放个人生产力 | [2026-11-19](https://www.bilibili.com/video/BV1uLsY6BELg) |
+| 30 | [guohuiyuan/novel-scan](https://github.com/guohuiyuan/novel-scan) | 13 | Python | 长篇网文扫书 Agent Skill：一本 .txt 进去，出来一套能直接发的扫书稿（标题党大标题 + 封面 + 8 维评分 + 简介 + 男主卡 + 女主逐条… | [2026-11-19](https://www.bilibili.com/video/BV17Rs865EaV) |
+| 31 | [Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer) | 4.0k | TypeScript | 全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   \|  All… | [2026-11-18](https://www.bilibili.com/video/BV1VYsm6pEfm) |
+| 32 | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl) | 7.3k | Go | 一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平… | [2026-11-17](https://www.bilibili.com/video/BV1P7s66nE6T) |
+| 33 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 38.3k | TypeScript | Create polished demo videos without editing skills. Mac/Windows/Linux | [2026-11-17](https://www.bilibili.com/video/BV1ZVsu6QEC4) |
+| 34 | [maile456/mcp-chat](https://github.com/maile456/mcp-chat) | 43 | Vue | 把 IDE 里的 AI（Copilot/Cursor/Windsurf）变成 ChatGPT + OpenAI API。一次对话，无限调用 | [2026-04-27](https://www.bilibili.com/video/BV14WorBTEBU) |
+| 35 | [guohuiyuan/go-novel-dl](https://github.com/guohuiyuan/go-novel-dl) | 496 | Go | go-novel-dl 是 Go 语言开发的多源小说下载器，支持 CLI 与 Web 界面，可跨站点并发搜索、一键下载并导出，已适配 ESJZone、SFACG… | [2026-04-04](https://www.bilibili.com/video/BV1tdDuBeE3b) |
+| 36 | [shskjw/astrbot_plugin_shoubanhua](https://github.com/shskjw/astrbot_plugin_shoubanhua) | 75 | Python | 支持第三方所有OpenAI绘图格式和原生Google Gemini 终极缝合怪，文生图/图生图插件 | [2026-03-13](https://www.bilibili.com/video/BV1rzwJzLEfr) |
+| 37 | [YaoFANGUK/video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover) | 14.1k | Python | 基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for… | [2026-03-07](https://www.bilibili.com/video/BV1TwNAz7EBC) |
+| 38 | [guohuiyuan/bilibili-up-admin](https://github.com/guohuiyuan/bilibili-up-admin) | 25 | Go | - | [2026-03-07](https://www.bilibili.com/video/BV1TmPYzNEQe) |
+| 39 | [guohuiyuan/ky-score-system](https://github.com/guohuiyuan/ky-score-system) | 0 | Go Template | 基于 Go 语言和动态配置构建的高性能、极简、开箱即用的考研估分与志愿填报辅助系统。 | [2026-03-01](https://www.bilibili.com/video/BV1WXAizeEZ9) |
+| 40 | [guohuiyuan/qzonewall-go](https://github.com/guohuiyuan/qzonewall-go) | 11 | Go | 一个给 QQ 群用的「表白墙/投稿墙」服务。 | [2026-02-14](https://www.bilibili.com/video/BV16BcpzUErv) |
+| 41 | [FloatTech/ZeroBot-Plugin](https://github.com/FloatTech/ZeroBot-Plugin) | 2.6k | Go | 基于 ZeroBot 的 OneBot 插件 | [2023-03-14](https://www.bilibili.com/video/BV1684y1A76v) |
+| 42 | [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) 🗄️ | 35.8k | Go | File Browser provides a file managing interface within a specified directory and… | [2023-01-08](https://www.bilibili.com/video/BV1Wd4y1E7Q2) |
 
-## 二、按视频归档（40 期，最近在前）
+## 二、按视频归档（42 期，最近在前）
 
 ### 2026-12-10 · [反重力额度又见底了？GitHub 这款开源神器直接救场！复用网页端订阅额度，让网页 AI 秒变本地编程助手](https://www.bilibili.com/video/BV1XcCjzZERn)
 
@@ -133,72 +89,6 @@
 | 项目 | ★ | 语言 | 简介 |
 |---|---:|---|---|
 | [Kiteretsu77/CodecOPSD](https://github.com/Kiteretsu77/CodecOPSD) | 149 | Python | Drop redundant condition tokens, keep the quality, generate faster on… |
-
-### 2026-12-08 · [《大肥鱼开源榜 #02》把B站当音乐播放器有多爽？23款支持B站音源的开源音乐神器双维算分！冠军174万分断层封王！](https://www.bilibili.com/video/BV1ELkozmE2S)
-
-`BV1ELkozmE2S`　时长 10:39　播放 550
-
-| 项目 | ★ | 语言 | 简介 |
-|---|---:|---|---|
-| [cwuom/NeriPlayer](https://github.com/cwuom/NeriPlayer) | 4.8k | Kotlin | A native Android audio player that combines multi-source streaming, lo… |
-| [maotoumao/MusicFree](https://github.com/maotoumao/MusicFree) | 29.5k | TypeScript | 插件化、定制化、无广告的免费音乐播放器 |
-| [algerkong/AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer) | 18.3k | TypeScript | 一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制 |
-| [kenmingwang/azusa-player](https://github.com/kenmingwang/azusa-player) | 624 | TypeScript | A 3rd party Bilibili audio player / 一个Bilibili第三方音频播放器 |
-| [listen1/listen1_desktop](https://github.com/listen1/listen1_desktop) | 11.5k | JavaScript | one for all free music in china (Windows, Mac, Linux desktop) |
-| [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl) | 7.3k | Go | 一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐… |
-| [AprDeci/bili-music](https://github.com/AprDeci/bili-music) | 567 | Dart | 全平台B站源的音乐app |
-| [wood3n/biu](https://github.com/wood3n/biu) | 2.8k | TypeScript | Bilibili音乐播放器 |
-| [CharlesPikachu/musicdl](https://github.com/CharlesPikachu/musicdl) | 8.9k | Python | Musicdl: A lightweight music downloader written in pure python. (轻量级无损… |
-| [licpp/BiliMusic-Desktop](https://github.com/licpp/BiliMusic-Desktop) | 286 | Rust | B站音乐播放器，整理自己的音乐库。支持 macOS、Windows、Android、iOS 自签版、鸿蒙自签版，可选云同步。 |
-| [foamzou/melody](https://github.com/foamzou/melody) | 3.7k | JavaScript | 我的音乐精灵 |
-| [xxdz-Official/biliJiyin](https://github.com/xxdz-Official/biliJiyin) | 6 | JavaScript | 【哔哩极音】可以将B站播放列表改造成音乐播放器！由【小小电子xxdz】开发 |
-| [chen310/BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | 2.5k | AngelScript | PotPlayer 哔哩哔哩插件：可以直接在 PotPlayer 中播放哔哩哔哩中的视频、直播和音乐 |
-| [bbplayer-app/BBPlayer](https://github.com/bbplayer-app/BBPlayer) | 1.5k | TypeScript | 一款简约、好用的 BiliBili 媒体播放器。 |
-| [soda-rx/Bili_Play_Android](https://github.com/soda-rx/Bili_Play_Android) | 28 | Kotlin | 一款基于 Material Design 风格设计的在线音乐软件。在 Android 设备上，随时随地，聆听全网音乐。 |
-| [YuiNijika/MusicStorm](https://github.com/YuiNijika/MusicStorm) | 90 | TypeScript | 支持网易云&哔哩哔哩&本地模式的高颜值音乐播放器 |
-| [lovegaoshi/azusa-player-mobile](https://github.com/lovegaoshi/azusa-player-mobile) | 1.4k | TypeScript | 移动端的抽象b站音乐播放器 |
-| [Miaoyww/NonsPlayer](https://github.com/Miaoyww/NonsPlayer) | 380 | Rust | Multiple music streaming services & High performance. 跨平台、多音源的音乐播放器 |
-| [ourhome-macro/Bilibili-radio](https://github.com/ourhome-macro/Bilibili-radio) | 19 | Python | 一个实时b站音频播放器，可后台收听从而达到减省流量的作用。 |
-| [DJChanahCJD/otter-music](https://github.com/DJChanahCJD/otter-music) | 530 | TypeScript | 基于 React + Capacitor 的免费音乐 App，支持多音源搜索、网易云登录、主流平台歌单导入，以及 B 站音源搜索播放，安装包… |
-| [Jmiao11/bili-music](https://github.com/Jmiao11/bili-music) | 265 | TypeScript | Bili Music 是一个基于 Tauri v2 + Rust的桌面音乐播放器，把 B 站音乐区当作曲库来听歌。 |
-| [LingyunStudio/RustMusic](https://github.com/LingyunStudio/RustMusic) | 128 | Rust | 精美的高性能跨平台桌面音乐播放器（Rust + Tauri 2 + React）：本地曲库 / 网易云 / QQ / 酷狗 / B 站 /… |
-| [HanversionOvO/BiliMusic](https://github.com/HanversionOvO/BiliMusic) | 558 | TypeScript | Turn your bilibili into music player |
-| [flwfdd/MergeMusic](https://github.com/flwfdd/MergeMusic) | 338 | HTML | 聚合网易云音乐、QQ音乐、bilibili的单页面音乐播放下载网站。 |
-| [NaivG/bilimusic](https://github.com/NaivG/bilimusic) | 276 | Dart | 基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器 |
-| [Ocyss/wasm-music](https://github.com/Ocyss/wasm-music) | 184 | TypeScript | Bilibili🎶音乐姬: 仅帮助用户从视频页下载音乐(封面,Tags,歌词,字幕 写入支持)的油猴脚本 |
-| [u2x1/bmsc](https://github.com/u2x1/bmsc) | 144 | Dart | Bilibili, but audio |
-| [voidning/bilibili_music](https://github.com/voidning/bilibili_music) | 106 | TypeScript | 优雅的第三方哔哩哔哩音乐播放器,以更好的方式聆听 B 站收藏的音乐 |
-| [vst93/bili-fm](https://github.com/vst93/bili-fm) | 84 | Go | bilifm - 通过音频来听 B 站节目，可作为音乐播放器或知识学习工具。使用 Go + mygo 原生开发，支持 Windows、mac… |
-| [hunmer/aboutme-pets](https://github.com/hunmer/aboutme-pets) | 270 | Python | Q版模型娘动画素材 animation assets |
-
-### 2026-12-08 · [《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！](https://www.bilibili.com/video/BV18Mk9zREqx)
-
-`BV18Mk9zREqx`　时长 08:22　播放 1,304
-
-| 项目 | ★ | 语言 | 简介 |
-|---|---:|---|---|
-| [ShareX/ShareX](https://github.com/ShareX/ShareX) | 42.1k | C# | ShareX is a free and open-source application that enables users to cap… |
-| [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | 49.4k | Python | OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印… |
-| [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) | 31.9k | C++ | Powerful yet simple to use screenshot software :desktop_computer: :cam… |
-| [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) | 8.5k | C++ | Snow Shot is free, open-source screenshot software and a screen record… |
-| [xushengfeng/eSearch](https://github.com/xushengfeng/eSearch) | 7.6k | TypeScript | 截屏 离线OCR 搜索翻译 以图搜图 贴图 录屏 万向滚动截屏 屏幕翻译   Screenshot  Offline OCR   Searc… |
-| [greenshot/greenshot](https://github.com/greenshot/greenshot) | 5.3k | C# | Greenshot for Windows - for more information look here: |
-| [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) | 1.2k | C++ | Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): in… |
-| [TheJoeFin/Text-Grab](https://github.com/TheJoeFin/Text-Grab) | 5.1k | C# | Use OCR in Windows quickly and easily with Text Grab. With optional ba… |
-| [ksnip/ksnip](https://github.com/ksnip/ksnip) | 3.4k | C++ | ksnip the cross-platform screenshot and annotation tool |
-| [CM-idea/SnowAir](https://github.com/CM-idea/SnowAir) | 1.4k | C++ | SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。 |
-| [jswysnemc/mark-shot](https://github.com/jswysnemc/mark-shot) | 537 | Rust | Native screenshot, annotation, pin, local OCR and screen recording too… |
-| [MrTangLuyao/sniplite](https://github.com/MrTangLuyao/sniplite) | 920 | C | A tiny, fast screenshot and pin tool written in assembly and C, with O… |
-| [XMuli/SunnyCapturer](https://github.com/XMuli/SunnyCapturer) | 618 | C++ | 跨平台截图软件，支持离线 OCR、图片翻译、贴图、钉图、录屏与 GIF，已归档。 Cross-platform screenshot too… |
-| [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | 4.5k | Swift | Feature-packed native macOS screenshot & recording tool: annotate, aut… |
-| [dynobo/normcap](https://github.com/dynobo/normcap) | 2.8k | Python | OCR powered screen-capture tool to capture information instead of imag… |
-| [xland/ScreenCapture](https://github.com/xland/ScreenCapture) | 1.6k | C++ | A feature-rich screen capture software with just a single executable f… |
-| [MMFoundation/OhMyShot](https://github.com/MMFoundation/OhMyShot) | 816 | Swift | A native macOS capture tool: screenshots, recordings, annotation, pins… |
-| [yuxino/Kiri](https://github.com/yuxino/Kiri) | 628 | Rust | 截图、录屏和文字识别工具，支持 macOS、Windows、Linux。Screenshots, screen recording, and… |
-| [Renly1994/PicRope](https://github.com/Renly1994/PicRope) | 431 | C# | Windows 截图暂存与桌面贴图工具。自动收集、单击复制、拖拽取用，支持图片篮子、文字信封和本地图片编辑。 |
-| [duyuanfu/evan-ocr](https://github.com/duyuanfu/evan-ocr) | 174 | C++ | C++ 写了一款比 Snipaste/PixPin 更爽的免费截贴图 OCR 神器 |
-| [WangsYi/PureUtils](https://github.com/WangsYi/PureUtils) | 4 | Go | Windows modular native GPU desktop suite: PureShot, PureClip, PureImag… |
-| [hunmer/aboutme-pets](https://github.com/hunmer/aboutme-pets) | 270 | Python | Q版模型娘动画素材 animation assets |
 
 ### 2026-12-07 · [AI做宣传片天花板来了！4.9k星，onetake一镜到底不翻PPT](https://www.bilibili.com/video/BV1fFkUzREPA)
 
@@ -249,6 +139,16 @@
 |---|---:|---|---|
 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 83.0k | Python | Learn AI Engineering! Learn it. Build it. Ship it for others. |
 
+### 2026-12-02 · [GitHub 又出狠活！4 个字母敲进去，一屏黑话全给翻译出来——能不能好好说话](https://www.bilibili.com/video/BV1KE1hzhEQ3)
+
+`BV1KE1hzhEQ3`　时长 01:08　播放 848
+
+| 项目 | ★ | 语言 | 简介 |
+|---|---:|---|---|
+| [itorr/nbnhhsh](https://github.com/itorr/nbnhhsh) | 6.3k | JavaScript | 😩「能不能好好说话？」 拼音首字母缩写翻译工具 |
+
+> 该期简介未写仓库地址，表格中的仓库由作者确认后补入。
+
 ### 2026-12-01 · [劝你别再死背 AI Agent 八股文了！面试官一问排障和追问链当场哑火？这套开源 100 题全景知识库直接带交互网页和四周通关路线！](https://www.bilibili.com/video/BV12k1RzwEkY)
 
 `BV12k1RzwEkY`　时长 03:25　播放 543
@@ -256,6 +156,16 @@
 | 项目 | ★ | 语言 | 简介 |
 |---|---:|---|---|
 | [BigKunLun/Agent-Interview-100](https://github.com/BigKunLun/Agent-Interview-100) | 542 | HTML | AI Agent 面试知识库 100 题 \| 涵盖 Agent 架构、RAG、工具使用、多 Agent、记忆、规划推理、提示工程、评估、安… |
+
+### 2026-11-30 · [开源又出狠活！12 个 AI 工具加离线字幕素材库，斩获 1.1k Stars——Captae](https://www.bilibili.com/video/BV1hf12zEEQ9)
+
+`BV1hf12zEEQ9`　时长 00:58　播放 893
+
+| 项目 | ★ | 语言 | 简介 |
+|---|---:|---|---|
+| [sol1560/Captae](https://github.com/sol1560/Captae) | 2.4k | Rust | Local media downloader and library for macOS, Windows and Linux, with… |
+
+> 该期简介未写仓库地址，表格中的仓库由作者确认后补入。
 
 ### 2026-11-29 · [开源又出狠活！一句话把视频填进 7 个平台，斩获 2.4k Stars——麦田](https://www.bilibili.com/video/BV1XY13zEEcx)
 
@@ -282,6 +192,16 @@
 | 项目 | ★ | 语言 | 简介 |
 |---|---:|---|---|
 | [guohuiyuan/sprite2video](https://github.com/guohuiyuan/sprite2video) | 3 | TypeScript | 一篇文章 / GitHub 仓库 → 带角色贴图库、连续代码动效、动作绑定音效、AI 配音与 B 站投稿三件套的 Remotion 视频工作… |
+
+### 2026-11-27 · [GitHub 爆火 7.7 万 Stars！有人把整个人生拆成 774 条高性价比指南，只引顶刊论文和官方文件，连 AI 都能直接照书帮你拿主意！](https://www.bilibili.com/video/BV1W91szGEQs)
+
+`BV1W91szGEQs`　时长 03:15　播放 1,331
+
+| 项目 | ★ | 语言 | 简介 |
+|---|---:|---|---|
+| [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 79.0k | HTML | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本… |
+
+> 该期简介未写仓库地址，表格中的仓库由作者确认后补入。
 
 ### 2026-11-27 · [GitHub 又出狠活！20 种人像风格导演式扩写，斩获 1.8k Stars——女性人像提示词导演](https://www.bilibili.com/video/BV1Nb1Wz6EcA)
 
@@ -475,6 +395,16 @@
 |---|---:|---|---|
 | [guohuiyuan/qzonewall-go](https://github.com/guohuiyuan/qzonewall-go) | 11 | Go | 一个给 QQ 群用的「表白墙/投稿墙」服务。 |
 
+### 2023-03-14 · [【开源项目推荐】go语言编写、github 1k fork的QQ机器人项目](https://www.bilibili.com/video/BV1684y1A76v)
+
+`BV1684y1A76v`　时长 01:49　播放 3,793
+
+| 项目 | ★ | 语言 | 简介 |
+|---|---:|---|---|
+| [FloatTech/ZeroBot-Plugin](https://github.com/FloatTech/ZeroBot-Plugin) | 2.6k | Go | 基于 ZeroBot 的 OneBot 插件 |
+
+> 该期简介未写仓库地址，表格中的仓库由作者确认后补入。
+
 ### 2023-01-08 · [【开源项目推荐】把服务器变成一个云盘------filebrowser](https://www.bilibili.com/video/BV1Wd4y1E7Q2)
 
 `BV1Wd4y1E7Q2`　时长 01:57　播放 13,129
@@ -482,19 +412,6 @@
 | 项目 | ★ | 语言 | 简介 |
 |---|---:|---|---|
 | [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) | 35.8k | Go | File Browser provides a file managing interface within a specified dir… |
-
-## 三、待补：标题提到开源项目但简介没留地址（6 期）
-
-这几期看标题是在推荐开源项目，但简介正文为空或没有写地址，脚本无法自动收录。补完简介后重跑即可。
-
-| 日期 | 视频 | 时长 |
-|---|---|---|
-| 2026-12-02 | [GitHub 又出狠活！4 个字母敲进去，一屏黑话全给翻译出来——能不能好好说话](https://www.bilibili.com/video/BV1KE1hzhEQ3) | 01:08 |
-| 2026-11-30 | [开源又出狠活！12 个 AI 工具加离线字幕素材库，斩获 1.1k Stars——Captae](https://www.bilibili.com/video/BV1hf12zEEQ9) | 00:58 |
-| 2026-11-27 | [GitHub 爆火 7.7 万 Stars！有人把整个人生拆成 774 条高性价比指南，只引顶刊论文和官方文件，连 AI 都能直接照书帮你拿主意！](https://www.bilibili.com/video/BV1W91szGEQs) | 03:15 |
-| 2026-03-09 | [手把手教你用 Docker 搭建 QQ 表白墙！集成 NapCat、AI 大模型与趣味机器人](https://www.bilibili.com/video/BV1TfPDzSEeQ) | 15:24 |
-| 2023-03-14 | [【开源项目推荐】go语言编写、github 1k fork的QQ机器人项目](https://www.bilibili.com/video/BV1684y1A76v) | 01:49 |
-| 2022-11-26 | [huggingface, ai界的github](https://www.bilibili.com/video/BV1SG4y1d7Nx) | 09:37 |
 
 ## 数据文件
 

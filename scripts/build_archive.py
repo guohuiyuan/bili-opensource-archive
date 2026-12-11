@@ -35,6 +35,20 @@ OPEN_SRC_RE = re.compile(
     r"github|开源|stars|star\b|仓库|项目推荐|docker|搭建|gitee", re.I
 )
 
+# 《大肥鱼开源榜》一期塞二三十个项目，噪音过大，整期不计入
+EXCLUDE_TITLE_RE = re.compile(r"大肥鱼开源榜")
+
+# 明确不算开源推荐、也不进待补的期数
+EXCLUDE_BV = {"BV1TfPDzSEeQ", "BV1SG4y1d7Nx"}
+
+# 简介没写地址、但已确认的期数：BV → [(repo, 说明)]
+MANUAL_REPOS = {
+    "BV1KE1hzhEQ3": [("itorr/nbnhhsh", "4 个字母敲进去翻译一屏黑话")],
+    "BV1hf12zEEQ9": [("sol1560/Captae", "12 个 AI 工具 + 离线字幕素材库")],
+    "BV1W91szGEQs": [("eternity4719/HowToLiveBetter", "774 条高性价比人生指南")],
+    "BV1684y1A76v": [("FloatTech/ZeroBot-Plugin", "Go 语言 QQ 机器人框架")],
+}
+
 
 def gh_headers():
     h = {"Accept": "application/vnd.github+json", "User-Agent": "bili-gh-archive"}
@@ -133,6 +147,36 @@ def main():
     projects = json.load(open(os.path.join(DATA, "projects.json"), encoding="utf-8"))
     videos = json.load(open(os.path.join(DATA, "videos.json"), encoding="utf-8"))
     cache = load_cache()
+
+    # ---- 期数层面的过滤与人工补录 ----
+    excluded = {
+        v["bvid"] for v in videos
+        if EXCLUDE_TITLE_RE.search(v["title"] or "") or v["bvid"] in EXCLUDE_BV
+    }
+    projects = [p for p in projects if p["video_bvid"] not in excluded]
+    vmap = {v["bvid"]: v for v in videos}
+    for bv, items in MANUAL_REPOS.items():
+        if bv in excluded or bv not in vmap:
+            continue
+        v = vmap[bv]
+        for repo, note in items:
+            projects.append(
+                {
+                    "repo": repo,
+                    "url": f"https://github.com/{repo}",
+                    "owner": repo.split("/")[0],
+                    "name": repo.split("/")[1],
+                    "video_bvid": bv,
+                    "video_url": v["url"],
+                    "video_title": v["title"],
+                    "video_created": v["created"],
+                    "video_length": v["length"],
+                    "context": f"人工确认（简介未写地址）：{note}",
+                    "manual": True,
+                }
+            )
+    print(f"排除 {len(excluded)} 期（大肥鱼开源榜/指定不算），人工补录 "
+          f"{sum(len(x) for b, x in MANUAL_REPOS.items() if b not in excluded)} 条")
 
     uniq = OrderedDict()
     for p in projects:
@@ -233,9 +277,12 @@ def main():
     src_videos.sort(key=lambda t: -(t[0]["created"] or 0))
 
     # 标题明显是开源推荐、但简介里没留地址的期数 → 单独列在末尾待补
+    has_repo = {p["video_bvid"] for p in projects}
     pending = [
         v for v in videos
-        if v["repo_count"] == 0 and OPEN_SRC_RE.search(v["title"] or "")
+        if v["bvid"] not in has_repo
+        and v["bvid"] not in excluded
+        and OPEN_SRC_RE.search(v["title"] or "")
     ]
     pending.sort(key=lambda x: -(x["created"] or 0))
 
@@ -255,6 +302,7 @@ def main():
     A("> 数据自动生成：`scripts/fetch_bili_space.py` → `scripts/extract_repos.py` → `scripts/build_archive.py`。")
     A("> 简介里的链接有 `https://github.com/owner/repo` 和裸写 `owner/repo` 两种形式，脚本都已覆盖；")
     A("> 所有仓库都通过了 GitHub API 校验（不存在的笔误写法会被剔除）。")
+    A("> 一期塞进二三十个项目的《大肥鱼开源榜》噪音过大，未计入本档案。")
     A("> 两张表均按**推荐时间倒序**，最新一期在最上面。")
     A("")
     A("## 一、项目总表（按首次推荐时间倒序，{n} 个）".format(n=len(master)))
@@ -283,6 +331,9 @@ def main():
             A(f"| [{name}](https://github.com/{name}) | {fmt_stars(m.get('stars'))} | "
               f"{m.get('language') or '-'} | {cut(m.get('description'), 70) or '-'} |")
         A("")
+        if v["bvid"] in MANUAL_REPOS:
+            A("> 该期简介未写仓库地址，表格中的仓库由作者确认后补入。")
+            A("")
 
     if pending:
         A(f"## 三、待补：标题提到开源项目但简介没留地址（{len(pending)} 期）")
