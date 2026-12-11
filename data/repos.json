@@ -1,121 +1,19 @@
 [
   {
-    "repo": "Anduin2017/HowToCook",
-    "url": "https://github.com/Anduin2017/HowToCook",
-    "stars": 104667,
-    "language": null,
-    "description": "Programmer's guide about how to cook at home.",
-    "archived": false,
-    "pushed_at": "2026-11-17T15:15:21Z",
-    "license": "Unlicense",
-    "first_video_bvid": "BV1ra1YzbEQo",
-    "first_video_title": "劝你别再信网上「盐适量、油少许」的玄学菜谱了！这个狂揽 10.4 万星的开源神库把 374 道菜写成精确公式，连今晚吃什么都用 JS 算！",
-    "first_video_created": 1796439600,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1ra1YzbEQo"
-    ]
-  },
-  {
-    "repo": "rohitg00/ai-engineering-from-scratch",
-    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-    "stars": 82960,
-    "language": "Python",
-    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-    "archived": false,
-    "pushed_at": "2026-12-09T17:51:04Z",
-    "license": "MIT",
-    "first_video_bvid": "BV1Cs1hzxE2D",
-    "first_video_title": "劝你别再当 AI 调包侠了！一训崩或死循环就抓瞎？这个 8.1 万星开源神库用 542 节课带你手写底层，还白送 414 个 Skills 和 6 卷书！",
-    "first_video_created": 1796266800,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1Cs1hzxE2D"
-    ]
-  },
-  {
-    "repo": "1c7/chinese-independent-developer",
-    "url": "https://github.com/1c7/chinese-independent-developer",
-    "stars": 62658,
-    "language": null,
-    "description": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
-    "archived": false,
-    "pushed_at": "2026-12-10T21:41:00Z",
-    "license": null,
-    "first_video_bvid": "BV1SyyrzbE3z",
-    "first_video_title": "GitHub 狠活！3800 多个独立项目收进一张表，斩获 62.3k Stars——中国独立开发者项目列表",
-    "first_video_created": 1795613952,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1SyyrzbE3z"
-    ]
-  },
-  {
-    "repo": "hiroi-sora/Umi-OCR",
-    "url": "https://github.com/hiroi-sora/Umi-OCR",
-    "stars": 49353,
-    "language": "Python",
-    "description": "OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。",
-    "archived": false,
-    "pushed_at": "2025-11-20T14:58:13Z",
-    "license": "MIT",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "ShareX/ShareX",
-    "url": "https://github.com/ShareX/ShareX",
-    "stars": 42067,
-    "language": "C#",
-    "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
-    "archived": false,
-    "pushed_at": "2026-12-01T12:54:22Z",
-    "license": "GPL-3.0",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "webadderallorg/Recordly",
-    "url": "https://github.com/webadderallorg/Recordly",
-    "stars": 38304,
+    "repo": "andrewngcanton-gif/MCP-SuperAssistant-G",
+    "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+    "stars": 746,
     "language": "TypeScript",
-    "description": "Create polished demo videos without editing skills. Mac/Windows/Linux",
+    "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
     "archived": false,
-    "pushed_at": "2026-12-10T10:15:49Z",
-    "license": "AGPL-3.0",
-    "first_video_bvid": "BV1ZVsu6QEC4",
-    "first_video_title": "夯到爆！Github又出狠活神器！斩获36.9k Stars，录屏剪辑这块最高的山来了！支持自动缩放、光标美化、点击动效、一键套背景、60帧导出等功能",
-    "first_video_created": 1794874355,
+    "pushed_at": "2026-12-10T13:08:14Z",
+    "license": "GPL-3.0",
+    "first_video_bvid": "BV1XcCjzZERn",
+    "first_video_title": "反重力额度又见底了？GitHub 这款开源神器直接救场！复用网页端订阅额度，让网页 AI 秒变本地编程助手",
+    "first_video_created": 1796872279,
     "video_count": 1,
     "video_bvids": [
-      "BV1ZVsu6QEC4"
-    ]
-  },
-  {
-    "repo": "filebrowser/filebrowser",
-    "url": "https://github.com/filebrowser/filebrowser",
-    "stars": 35816,
-    "language": "Go",
-    "description": "File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files.",
-    "archived": true,
-    "pushed_at": "2026-07-31T10:06:58Z",
-    "license": "Apache-2.0",
-    "first_video_bvid": "BV1Wd4y1E7Q2",
-    "first_video_title": "【开源项目推荐】把服务器变成一个云盘------filebrowser",
-    "first_video_created": 1673171861,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1Wd4y1E7Q2"
+      "BV1XcCjzZERn"
     ]
   },
   {
@@ -136,20 +34,20 @@
     ]
   },
   {
-    "repo": "flameshot-org/flameshot",
-    "url": "https://github.com/flameshot-org/flameshot",
-    "stars": 31873,
-    "language": "C++",
-    "description": "Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:",
+    "repo": "Kiteretsu77/CodecOPSD",
+    "url": "https://github.com/Kiteretsu77/CodecOPSD",
+    "stars": 149,
+    "language": "Python",
+    "description": "Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA + H3-Image & more",
     "archived": false,
-    "pushed_at": "2026-12-07T05:09:56Z",
-    "license": "GPL-3.0",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
+    "pushed_at": "2026-12-10T15:37:49Z",
+    "license": "NOASSERTION",
+    "first_video_bvid": "BV1WPCbzLEWR",
+    "first_video_title": "MiniMax-H3视频生成提速8.4倍！CodecOPSD删掉70%冗余词元，单卡L20实测",
+    "first_video_created": 1796747764,
     "video_count": 1,
     "video_bvids": [
-      "BV18Mk9zREqx"
+      "BV1WPCbzLEWR"
     ]
   },
   {
@@ -170,23 +68,6 @@
     ]
   },
   {
-    "repo": "Molunerfinn/PicGo",
-    "url": "https://github.com/Molunerfinn/PicGo",
-    "stars": 27564,
-    "language": "TypeScript",
-    "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
-    "archived": false,
-    "pushed_at": "2026-12-09T07:49:53Z",
-    "license": "MIT",
-    "first_video_bvid": "BV1VmkWz2Etf",
-    "first_video_title": "GitHub图床天花板！2.75万星PicGo一键出外链",
-    "first_video_created": 1796388215,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1VmkWz2Etf"
-    ]
-  },
-  {
     "repo": "algerkong/AlgerMusicPlayer",
     "url": "https://github.com/algerkong/AlgerMusicPlayer",
     "stars": 18274,
@@ -201,40 +82,6 @@
     "video_count": 1,
     "video_bvids": [
       "BV1ELkozmE2S"
-    ]
-  },
-  {
-    "repo": "YaoFANGUK/video-subtitle-remover",
-    "url": "https://github.com/YaoFANGUK/video-subtitle-remover",
-    "stars": 14101,
-    "language": "Python",
-    "description": "基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures.",
-    "archived": false,
-    "pushed_at": "2026-12-04T02:40:00Z",
-    "license": "Apache-2.0",
-    "first_video_bvid": "BV1TwNAz7EBC",
-    "first_video_title": "【开源推荐】拒绝水印烦恼！这款免费 AI 神器一键清除视频水印，画质无损还支持动态移除！",
-    "first_video_created": 1772882105,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1TwNAz7EBC"
-    ]
-  },
-  {
-    "repo": "billryan/resume",
-    "url": "https://github.com/billryan/resume",
-    "stars": 11608,
-    "language": "TeX",
-    "description": "An elegant \\LaTeX\\ résumé template. 大陆镜像 https://gods.coding.net/p/resume/git",
-    "archived": false,
-    "pushed_at": "2024-03-15T08:48:48Z",
-    "license": "MIT",
-    "first_video_bvid": "BV1XK1hzBEwB",
-    "first_video_title": "劝你投简历前别再用 Word 硬调格式了！一改两行就崩成两页？这个 3.7k 星开源中文 LaTeX 简历模板自带字体，3 分钟导出出版级一页纸 PDF！",
-    "first_video_created": 1796353200,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1XK1hzBEwB"
     ]
   },
   {
@@ -272,194 +119,6 @@
     ]
   },
   {
-    "repo": "cv-cat/Spider_XHS",
-    "url": "https://github.com/cv-cat/Spider_XHS",
-    "stars": 8736,
-    "language": "Python",
-    "description": "小红书爬虫数据采集，小红书逆向，私信，直播，小红书全域运营解决方案",
-    "archived": false,
-    "pushed_at": "2026-10-22T14:38:11Z",
-    "license": null,
-    "first_video_bvid": "BV1z3yGzbEHo",
-    "first_video_title": "GitHub 又出狠活！小红书爬虫 8.5k 星，笔记评论私信全拿下——Spider_XHS",
-    "first_video_created": 1795316400,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1z3yGzbEHo"
-    ]
-  },
-  {
-    "repo": "mg-chao/snow-shot",
-    "url": "https://github.com/mg-chao/snow-shot",
-    "stars": 8544,
-    "language": "C++",
-    "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
-    "archived": false,
-    "pushed_at": "2026-12-10T18:37:27Z",
-    "license": "NOASSERTION",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "lijigang/ljg-skills",
-    "url": "https://github.com/lijigang/ljg-skills",
-    "stars": 7885,
-    "language": "TypeScript",
-    "description": "",
-    "archived": false,
-    "pushed_at": "2026-11-02T09:23:57Z",
-    "license": "MIT",
-    "first_video_bvid": "BV1ZAy6zBEfv",
-    "first_video_title": "GitHub 又出狠活！26 个 AI 技能，一本 40 万字的书读完再动笔——ljg-skills",
-    "first_video_created": 1795603182,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1ZAy6zBEfv"
-    ]
-  },
-  {
-    "repo": "xushengfeng/eSearch",
-    "url": "https://github.com/xushengfeng/eSearch",
-    "stars": 7608,
-    "language": "TypeScript",
-    "description": "截屏 离线OCR 搜索翻译 以图搜图 贴图 录屏 万向滚动截屏 屏幕翻译   Screenshot  Offline OCR   Search   Translate   Search for picture   Paste the picture on the screen   Screen recorder   Omnidirectional scrolling screenshot   Screen translator  支持Windows Linux macOS",
-    "archived": false,
-    "pushed_at": "2026-11-20T06:51:52Z",
-    "license": "GPL-3.0",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "guohuiyuan/go-music-dl",
-    "url": "https://github.com/guohuiyuan/go-music-dl",
-    "stars": 7336,
-    "language": "Go",
-    "description": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
-    "archived": false,
-    "pushed_at": "2026-12-10T04:54:32Z",
-    "license": "AGPL-3.0",
-    "first_video_bvid": "BV1P7s66nE6T",
-    "first_video_title": "狠活！Github又出狠活神器！斩获 6.5k Stars，音乐下载这块最高的山来了！一个搜索框搜遍网易云、QQ、酷狗、酷我、咪咕、汽水等 14 个音源",
-    "first_video_created": 1794929591,
-    "video_count": 2,
-    "video_bvids": [
-      "BV1P7s66nE6T",
-      "BV1ELkozmE2S"
-    ]
-  },
-  {
-    "repo": "wechatsync/Wechatsync",
-    "url": "https://github.com/wechatsync/Wechatsync",
-    "stars": 6733,
-    "language": "TypeScript",
-    "description": "一键同步文章到多个内容平台，支持今日头条、WordPress、知乎、简书、掘金、CSDN、typecho各大平台，一次发布，多平台同步发布。解放个人生产力",
-    "archived": false,
-    "pushed_at": "2026-12-01T11:51:58Z",
-    "license": "GPL-3.0",
-    "first_video_bvid": "BV1uLsY6BELg",
-    "first_video_title": "GitHub 又出狠活！一篇文章同步 29 个平台，斩获 6.6k Stars，公众号、知乎、掘金全给草稿——Wechatsync",
-    "first_video_created": 1795098180,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1uLsY6BELg"
-    ]
-  },
-  {
-    "repo": "Achilng/floral-notepaper",
-    "url": "https://github.com/Achilng/floral-notepaper",
-    "stars": 5733,
-    "language": "Rust",
-    "description": "花笺，轻量优雅的跨平台桌面便签工具，支持 Markdown 编辑与预览",
-    "archived": false,
-    "pushed_at": "2026-11-03T16:18:43Z",
-    "license": "MIT",
-    "first_video_bvid": "BV1BaypzREST",
-    "first_video_title": "GitHub 又出狠活！一个快捷键就冒出一张便签，Markdown 双栏实时预览，斩获 5.6k Stars——花笺",
-    "first_video_created": 1795177500,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1BaypzREST"
-    ]
-  },
-  {
-    "repo": "darkmatter2048/WindowsCleaner",
-    "url": "https://github.com/darkmatter2048/WindowsCleaner",
-    "stars": 5411,
-    "language": "Rust",
-    "description": "Windows Cleaner——专治C盘爆红及各种不服！",
-    "archived": false,
-    "pushed_at": "2026-12-06T04:40:34Z",
-    "license": "NOASSERTION",
-    "first_video_bvid": "BV15w1JzkE3K",
-    "first_video_title": "GitHub 又出狠活！Rust 重写、单文件仅 16.6 兆，专治 C 盘爆红的神器 WindowsCleaner，怒斩 5.2k Stars！",
-    "first_video_created": 1795748400,
-    "video_count": 1,
-    "video_bvids": [
-      "BV15w1JzkE3K"
-    ]
-  },
-  {
-    "repo": "greenshot/greenshot",
-    "url": "https://github.com/greenshot/greenshot",
-    "stars": 5324,
-    "language": "C#",
-    "description": "Greenshot for Windows - for more information look here:",
-    "archived": false,
-    "pushed_at": "2026-12-08T22:49:23Z",
-    "license": "GPL-3.0",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "TheJoeFin/Text-Grab",
-    "url": "https://github.com/TheJoeFin/Text-Grab",
-    "stars": 5121,
-    "language": "C#",
-    "description": "Use OCR in Windows quickly and easily with Text Grab. With optional background process and notifications.",
-    "archived": false,
-    "pushed_at": "2026-12-07T00:28:28Z",
-    "license": "MIT",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "feitangyuan/onetake",
-    "url": "https://github.com/feitangyuan/onetake",
-    "stars": 5110,
-    "language": "Python",
-    "description": "Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.",
-    "archived": false,
-    "pushed_at": "2026-12-03T13:36:00Z",
-    "license": "NOASSERTION",
-    "first_video_bvid": "BV1fFkUzREPA",
-    "first_video_title": "AI做宣传片天花板来了！4.9k星，onetake一镜到底不翻PPT",
-    "first_video_created": 1796618825,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1fFkUzREPA"
-    ]
-  },
-  {
     "repo": "cwuom/NeriPlayer",
     "url": "https://github.com/cwuom/NeriPlayer",
     "stars": 4846,
@@ -474,57 +133,6 @@
     "video_count": 1,
     "video_bvids": [
       "BV1ELkozmE2S"
-    ]
-  },
-  {
-    "repo": "sw33tLie/macshot",
-    "url": "https://github.com/sw33tLie/macshot",
-    "stars": 4530,
-    "language": "Swift",
-    "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
-    "archived": false,
-    "pushed_at": "2026-11-24T03:50:41Z",
-    "license": "GPL-3.0",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "Mouseww/anything-analyzer",
-    "url": "https://github.com/Mouseww/anything-analyzer",
-    "stars": 3975,
-    "language": "TypeScript",
-    "description": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",
-    "archived": false,
-    "pushed_at": "2026-12-09T03:27:06Z",
-    "license": "Apache-2.0",
-    "first_video_bvid": "BV1VYsm6pEfm",
-    "first_video_title": "好家伙！Github又出狠活神器！抓包、MITM、指纹伪装塞进一个客户端，斩获 3.9k Stars，AI 还能自己写协议分析报告",
-    "first_video_created": 1794987867,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1VYsm6pEfm"
-    ]
-  },
-  {
-    "repo": "hijiangtao/resume",
-    "url": "https://github.com/hijiangtao/resume",
-    "stars": 3800,
-    "language": "TeX",
-    "description": "个人中文简历 Latex 源码 https://hijiangtao.github.io/",
-    "archived": false,
-    "pushed_at": "2024-09-04T03:15:27Z",
-    "license": "MIT",
-    "first_video_bvid": "BV1XK1hzBEwB",
-    "first_video_title": "劝你投简历前别再用 Word 硬调格式了！一改两行就崩成两页？这个 3.7k 星开源中文 LaTeX 简历模板自带字体，3 分钟导出出版级一页纸 PDF！",
-    "first_video_created": 1796353200,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1XK1hzBEwB"
     ]
   },
   {
@@ -545,57 +153,6 @@
     ]
   },
   {
-    "repo": "Cute-Dress/Dress",
-    "url": "https://github.com/Cute-Dress/Dress",
-    "stars": 3504,
-    "language": "Python",
-    "description": "好耶 是女装 | 备份·接受PR",
-    "archived": false,
-    "pushed_at": "2026-12-10T21:30:41Z",
-    "license": "NOASSERTION",
-    "first_video_bvid": "BV1PgyDzyE9Q",
-    "first_video_title": "GitHub 又出狠活！3.4k 星的 Git 练习场，交张女装照——Dress",
-    "first_video_created": 1795436198,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1PgyDzyE9Q"
-    ]
-  },
-  {
-    "repo": "ksnip/ksnip",
-    "url": "https://github.com/ksnip/ksnip",
-    "stars": 3404,
-    "language": "C++",
-    "description": "ksnip the cross-platform screenshot and annotation tool",
-    "archived": false,
-    "pushed_at": "2026-10-21T10:17:13Z",
-    "license": "GPL-3.0",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "CzzzzzzJ/mdldm-maitian",
-    "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
-    "stars": 2917,
-    "language": "JavaScript",
-    "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
-    "archived": false,
-    "pushed_at": "2026-12-10T04:26:29Z",
-    "license": "MIT",
-    "first_video_bvid": "BV1XY13zEEcx",
-    "first_video_title": "开源又出狠活！一句话把视频填进 7 个平台，斩获 2.4k Stars——麦田",
-    "first_video_created": 1795921200,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1XY13zEEcx"
-    ]
-  },
-  {
     "repo": "wood3n/biu",
     "url": "https://github.com/wood3n/biu",
     "stars": 2848,
@@ -613,41 +170,6 @@
     ]
   },
   {
-    "repo": "dynobo/normcap",
-    "url": "https://github.com/dynobo/normcap",
-    "stars": 2796,
-    "language": "Python",
-    "description": "OCR powered screen-capture tool to capture information instead of images",
-    "archived": false,
-    "pushed_at": "2026-10-31T14:49:31Z",
-    "license": "NOASSERTION",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "atuizz/posewear",
-    "url": "https://github.com/atuizz/posewear",
-    "stars": 2630,
-    "language": "JavaScript",
-    "description": "12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser",
-    "archived": false,
-    "pushed_at": "2026-12-03T08:52:05Z",
-    "license": "MIT",
-    "first_video_bvid": "BV1ExyXzGE9W",
-    "first_video_title": "GitHub 又出狠活！12 个素材库，连中英提示词都配好了——衣姿 PoseWear",
-    "first_video_created": 1795442381,
-    "video_count": 2,
-    "video_bvids": [
-      "BV1ExyXzGE9W",
-      "BV1AT1uzbE55"
-    ]
-  },
-  {
     "repo": "chen310/BilibiliPotPlayer",
     "url": "https://github.com/chen310/BilibiliPotPlayer",
     "stars": 2476,
@@ -662,41 +184,6 @@
     "video_count": 1,
     "video_bvids": [
       "BV1ELkozmE2S"
-    ]
-  },
-  {
-    "repo": "liyue-aigc/female-portrait-director",
-    "url": "https://github.com/liyue-aigc/female-portrait-director",
-    "stars": 1831,
-    "language": null,
-    "description": "A modular Codex Skill for directing and expanding detailed AI female portrait prompts.",
-    "archived": false,
-    "pushed_at": "2026-07-15T13:22:05Z",
-    "license": "MIT",
-    "first_video_bvid": "BV1Nb1Wz6EcA",
-    "first_video_title": "GitHub 又出狠活！20 种人像风格导演式扩写，斩获 1.8k Stars——女性人像提示词导演",
-    "first_video_created": 1795768085,
-    "video_count": 2,
-    "video_bvids": [
-      "BV1Nb1Wz6EcA",
-      "BV1AT1uzbE55"
-    ]
-  },
-  {
-    "repo": "xland/ScreenCapture",
-    "url": "https://github.com/xland/ScreenCapture",
-    "stars": 1628,
-    "language": "C++",
-    "description": "A feature-rich screen capture software with just a single executable file",
-    "archived": false,
-    "pushed_at": "2026-10-14T01:29:54Z",
-    "license": "MIT",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
     ]
   },
   {
@@ -734,143 +221,6 @@
     ]
   },
   {
-    "repo": "CM-idea/SnowAir",
-    "url": "https://github.com/CM-idea/SnowAir",
-    "stars": 1351,
-    "language": "C++",
-    "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
-    "archived": false,
-    "pushed_at": "2026-12-10T05:56:50Z",
-    "license": "Apache-2.0",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "yuan278501381/Tools3000",
-    "url": "https://github.com/yuan278501381/Tools3000",
-    "stars": 1162,
-    "language": "C++",
-    "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
-    "archived": false,
-    "pushed_at": "2026-12-10T17:09:20Z",
-    "license": "GPL-3.0",
-    "first_video_bvid": "BV1e5CwzXEzc",
-    "first_video_title": "Snipaste可以卸了！28款神器合体才占7.6MB，Tools3000太狠了",
-    "first_video_created": 1796482835,
-    "video_count": 2,
-    "video_bvids": [
-      "BV1e5CwzXEzc",
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "able8/weread-hot-booklists",
-    "url": "https://github.com/able8/weread-hot-booklists",
-    "stars": 1121,
-    "language": "Go",
-    "description": "微信读书 热门书单榜 热门笔记",
-    "archived": false,
-    "pushed_at": "2021-07-18T15:12:41Z",
-    "license": null,
-    "first_video_bvid": "BV1X21JzrEaz",
-    "first_video_title": "GitHub 又出狠活！98 个微信读书书单、2416 本好书划线全变 Markdown，斩获 1.0k Stars！",
-    "first_video_created": 1795706880,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1X21JzrEaz"
-    ]
-  },
-  {
-    "repo": "SXP-Simon/Panache",
-    "url": "https://github.com/SXP-Simon/Panache",
-    "stars": 1044,
-    "language": "Rust",
-    "description": "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout,  through a local MCP server with AI assistants. Panache turn notes, LaTeX math, tables, diagrams and thoughts into pages.",
-    "archived": false,
-    "pushed_at": "2026-12-10T16:36:09Z",
-    "license": "AGPL-3.0",
-    "first_video_bvid": "BV1yxyfzvEG3",
-    "first_video_title": "GitHub 又出狠活！9 款手写字体，AI 的 Markdown 一键排成作业纸——Panache",
-    "first_video_created": 1795517409,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1yxyfzvEG3"
-    ]
-  },
-  {
-    "repo": "MrTangLuyao/sniplite",
-    "url": "https://github.com/MrTangLuyao/sniplite",
-    "stars": 920,
-    "language": "C",
-    "description": "A tiny, fast screenshot and pin tool written in assembly and C, with OCR and long screenshots",
-    "archived": false,
-    "pushed_at": "2026-12-10T18:10:25Z",
-    "license": "MIT",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "MMFoundation/OhMyShot",
-    "url": "https://github.com/MMFoundation/OhMyShot",
-    "stars": 816,
-    "language": "Swift",
-    "description": "A native macOS capture tool: screenshots, recordings, annotation, pins and on-device OCR, built to cost nothing while it waits in the menu bar. Apple silicon, macOS 26+.",
-    "archived": false,
-    "pushed_at": "2026-12-11T01:22:48Z",
-    "license": "GPL-3.0",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "andrewngcanton-gif/MCP-SuperAssistant-G",
-    "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
-    "stars": 746,
-    "language": "TypeScript",
-    "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
-    "archived": false,
-    "pushed_at": "2026-12-10T13:08:14Z",
-    "license": "GPL-3.0",
-    "first_video_bvid": "BV1XcCjzZERn",
-    "first_video_title": "反重力额度又见底了？GitHub 这款开源神器直接救场！复用网页端订阅额度，让网页 AI 秒变本地编程助手",
-    "first_video_created": 1796872279,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1XcCjzZERn"
-    ]
-  },
-  {
-    "repo": "yuxino/Kiri",
-    "url": "https://github.com/yuxino/Kiri",
-    "stars": 628,
-    "language": "Rust",
-    "description": "截图、录屏和文字识别工具，支持 macOS、Windows、Linux。Screenshots, screen recording, and OCR for macOS, Windows, and Linux.",
-    "archived": false,
-    "pushed_at": "2026-12-08T06:13:23Z",
-    "license": "MIT",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
     "repo": "kenmingwang/azusa-player",
     "url": "https://github.com/kenmingwang/azusa-player",
     "stars": 624,
@@ -885,23 +235,6 @@
     "video_count": 1,
     "video_bvids": [
       "BV1ELkozmE2S"
-    ]
-  },
-  {
-    "repo": "XMuli/SunnyCapturer",
-    "url": "https://github.com/XMuli/SunnyCapturer",
-    "stars": 618,
-    "language": "C++",
-    "description": "跨平台截图软件，支持离线 OCR、图片翻译、贴图、钉图、录屏与 GIF，已归档。 Cross-platform screenshot tool with OCR, translation, pinning, recording and GIF. Archived.",
-    "archived": false,
-    "pushed_at": "2026-11-30T18:17:58Z",
-    "license": "NOASSERTION",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
     ]
   },
   {
@@ -939,40 +272,6 @@
     ]
   },
   {
-    "repo": "BigKunLun/Agent-Interview-100",
-    "url": "https://github.com/BigKunLun/Agent-Interview-100",
-    "stars": 542,
-    "language": "HTML",
-    "description": "AI Agent 面试知识库 100 题 | 涵盖 Agent 架构、RAG、工具使用、多 Agent、记忆、规划推理、提示工程、评估、安全对齐、生产部署、框架选型",
-    "archived": false,
-    "pushed_at": "2026-11-09T11:00:55Z",
-    "license": "MIT",
-    "first_video_bvid": "BV12k1RzwEkY",
-    "first_video_title": "劝你别再死背 AI Agent 八股文了！面试官一问排障和追问链当场哑火？这套开源 100 题全景知识库直接带交互网页和四周通关路线！",
-    "first_video_created": 1796094000,
-    "video_count": 1,
-    "video_bvids": [
-      "BV12k1RzwEkY"
-    ]
-  },
-  {
-    "repo": "jswysnemc/mark-shot",
-    "url": "https://github.com/jswysnemc/mark-shot",
-    "stars": 537,
-    "language": "Rust",
-    "description": "Native screenshot, annotation, pin, local OCR and screen recording tool in Rust for Linux and Windows",
-    "archived": false,
-    "pushed_at": "2026-12-08T19:05:18Z",
-    "license": "Apache-2.0",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
     "repo": "DJChanahCJD/otter-music",
     "url": "https://github.com/DJChanahCJD/otter-music",
     "stars": 530,
@@ -987,41 +286,6 @@
     "video_count": 1,
     "video_bvids": [
       "BV1ELkozmE2S"
-    ]
-  },
-  {
-    "repo": "guohuiyuan/go-novel-dl",
-    "url": "https://github.com/guohuiyuan/go-novel-dl",
-    "stars": 496,
-    "language": "Go",
-    "description": "go-novel-dl 是 Go 语言开发的多源小说下载器，支持 CLI 与 Web 界面，可跨站点并发搜索、一键下载并导出，已适配 ESJZone、SFACG、刺猬猫、若初文学等多个书源。novel-dl交流群：1094455212",
-    "archived": false,
-    "pushed_at": "2026-11-26T15:45:05Z",
-    "license": "AGPL-3.0",
-    "first_video_bvid": "BV1tdDuBeE3b",
-    "first_video_title": "【开源推荐】用Go语言打造的跨平台小说神器，支持Web与桌面端",
-    "first_video_created": 1775305125,
-    "video_count": 2,
-    "video_bvids": [
-      "BV1tdDuBeE3b",
-      "BV1ZWss6FEGE"
-    ]
-  },
-  {
-    "repo": "Renly1994/PicRope",
-    "url": "https://github.com/Renly1994/PicRope",
-    "stars": 431,
-    "language": "C#",
-    "description": "Windows 截图暂存与桌面贴图工具。自动收集、单击复制、拖拽取用，支持图片篮子、文字信封和本地图片编辑。",
-    "archived": false,
-    "pushed_at": "2026-11-16T13:32:44Z",
-    "license": "NOASSERTION",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
     ]
   },
   {
@@ -1093,24 +357,6 @@
     ]
   },
   {
-    "repo": "hunmer/aboutme-pets",
-    "url": "https://github.com/hunmer/aboutme-pets",
-    "stars": 270,
-    "language": "Python",
-    "description": "Q版模型娘动画素材 animation assets",
-    "archived": false,
-    "pushed_at": "2026-11-19T03:08:21Z",
-    "license": null,
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 2,
-    "video_bvids": [
-      "BV18Mk9zREqx",
-      "BV1ELkozmE2S"
-    ]
-  },
-  {
     "repo": "Jmiao11/bili-music",
     "url": "https://github.com/Jmiao11/bili-music",
     "stars": 265,
@@ -1142,40 +388,6 @@
     "video_count": 1,
     "video_bvids": [
       "BV1ELkozmE2S"
-    ]
-  },
-  {
-    "repo": "duyuanfu/evan-ocr",
-    "url": "https://github.com/duyuanfu/evan-ocr",
-    "stars": 174,
-    "language": "C++",
-    "description": "C++ 写了一款比 Snipaste/PixPin 更爽的免费截贴图 OCR 神器",
-    "archived": false,
-    "pushed_at": "2026-11-04T07:47:54Z",
-    "license": "MIT",
-    "first_video_bvid": "BV18Mk9zREqx",
-    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
-    "first_video_created": 1796661683,
-    "video_count": 1,
-    "video_bvids": [
-      "BV18Mk9zREqx"
-    ]
-  },
-  {
-    "repo": "Kiteretsu77/CodecOPSD",
-    "url": "https://github.com/Kiteretsu77/CodecOPSD",
-    "stars": 149,
-    "language": "Python",
-    "description": "Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA + H3-Image & more",
-    "archived": false,
-    "pushed_at": "2026-12-10T15:37:49Z",
-    "license": "NOASSERTION",
-    "first_video_bvid": "BV1WPCbzLEWR",
-    "first_video_title": "MiniMax-H3视频生成提速8.4倍！CodecOPSD删掉70%冗余词元，单卡L20实测",
-    "first_video_created": 1796747764,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1WPCbzLEWR"
     ]
   },
   {
@@ -1264,57 +476,6 @@
     ]
   },
   {
-    "repo": "shskjw/astrbot_plugin_shoubanhua",
-    "url": "https://github.com/shskjw/astrbot_plugin_shoubanhua",
-    "stars": 75,
-    "language": "Python",
-    "description": "支持第三方所有OpenAI绘图格式和原生Google Gemini 终极缝合怪，文生图/图生图插件",
-    "archived": false,
-    "pushed_at": "2026-10-31T12:18:10Z",
-    "license": "AGPL-3.0",
-    "first_video_bvid": "BV1rzwJzLEfr",
-    "first_video_title": "🥵我的大刀早已饥渴难耐了🥵",
-    "first_video_created": 1773405473,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1rzwJzLEfr"
-    ]
-  },
-  {
-    "repo": "cv-cat/ZhihuApis",
-    "url": "https://github.com/cv-cat/ZhihuApis",
-    "stars": 66,
-    "language": "JavaScript",
-    "description": "知乎算法逆向",
-    "archived": false,
-    "pushed_at": "2026-11-20T14:40:37Z",
-    "license": null,
-    "first_video_bvid": "BV1rXy5zuE4E",
-    "first_video_title": "GitHub 又出狠活！知乎评论连楼中楼抓全，签名自己算——ZhihuApis",
-    "first_video_created": 1795352719,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1rXy5zuE4E"
-    ]
-  },
-  {
-    "repo": "maile456/mcp-chat",
-    "url": "https://github.com/maile456/mcp-chat",
-    "stars": 43,
-    "language": "Vue",
-    "description": "把 IDE 里的 AI（Copilot/Cursor/Windsurf）变成 ChatGPT + OpenAI API。一次对话，无限调用",
-    "archived": false,
-    "pushed_at": "2026-08-10T18:02:18Z",
-    "license": "MIT",
-    "first_video_bvid": "BV14WorBTEBU",
-    "first_video_title": "无限白嫖 Copilot？MCP-Chat 开源神技实测！把 IDE AI 变成免费 OpenAI API，Token 随便刷不花钱！",
-    "first_video_created": 1777287163,
-    "video_count": 1,
-    "video_bvids": [
-      "BV14WorBTEBU"
-    ]
-  },
-  {
     "repo": "soda-rx/Bili_Play_Android",
     "url": "https://github.com/soda-rx/Bili_Play_Android",
     "stars": 28,
@@ -1329,23 +490,6 @@
     "video_count": 1,
     "video_bvids": [
       "BV1ELkozmE2S"
-    ]
-  },
-  {
-    "repo": "guohuiyuan/bilibili-up-admin",
-    "url": "https://github.com/guohuiyuan/bilibili-up-admin",
-    "stars": 25,
-    "language": "Go",
-    "description": "",
-    "archived": false,
-    "pushed_at": "2026-05-30T12:13:38Z",
-    "license": "AGPL-3.0",
-    "first_video_bvid": "BV1TmPYzNEQe",
-    "first_video_title": "【开源推荐】B站运营黑科技！自动帮粉丝视频三连+查看热度标签，粉丝粘性暴涨！",
-    "first_video_created": 1772870096,
-    "video_count": 1,
-    "video_bvids": [
-      "BV1TmPYzNEQe"
     ]
   },
   {
@@ -1366,40 +510,6 @@
     ]
   },
   {
-    "repo": "guohuiyuan/novel-scan",
-    "url": "https://github.com/guohuiyuan/novel-scan",
-    "stars": 13,
-    "language": "Python",
-    "description": "长篇网文扫书 Agent Skill：一本 .txt 进去，出来一套能直接发的扫书稿（标题党大标题 + 封面 + 8 维评分 + 简介 + 男主卡 + 女主逐条含外貌与名场面）+ 人物卡 + 结构化 JSON + 按外貌反推的人物图。子代理直读原文，引文逐字可核验，成品无行号。",
-    "archived": false,
-    "pushed_at": "2026-11-20T14:18:14Z",
-    "license": "AGPL-3.0",
-    "first_video_bvid": "BV17Rs865EaV",
-    "first_video_title": "GitHub 又出狠活！一本 .txt 换 26 个文件：书评、人物卡、人物图全自动——novel-scan",
-    "first_video_created": 1795088987,
-    "video_count": 1,
-    "video_bvids": [
-      "BV17Rs865EaV"
-    ]
-  },
-  {
-    "repo": "guohuiyuan/qzonewall-go",
-    "url": "https://github.com/guohuiyuan/qzonewall-go",
-    "stars": 11,
-    "language": "Go",
-    "description": "一个给 QQ 群用的「表白墙/投稿墙」服务。",
-    "archived": false,
-    "pushed_at": "2026-03-14T07:04:21Z",
-    "license": null,
-    "first_video_bvid": "BV16BcpzUErv",
-    "first_video_title": "【开源项目推荐】QQ表白墙：自动化表白墙运营",
-    "first_video_created": 1771044269,
-    "video_count": 1,
-    "video_bvids": [
-      "BV16BcpzUErv"
-    ]
-  },
-  {
     "repo": "xxdz-Official/biliJiyin",
     "url": "https://github.com/xxdz-Official/biliJiyin",
     "stars": 6,
@@ -1417,6 +527,347 @@
     ]
   },
   {
+    "repo": "hiroi-sora/Umi-OCR",
+    "url": "https://github.com/hiroi-sora/Umi-OCR",
+    "stars": 49353,
+    "language": "Python",
+    "description": "OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。",
+    "archived": false,
+    "pushed_at": "2025-11-20T14:58:13Z",
+    "license": "MIT",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "ShareX/ShareX",
+    "url": "https://github.com/ShareX/ShareX",
+    "stars": 42067,
+    "language": "C#",
+    "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+    "archived": false,
+    "pushed_at": "2026-12-01T12:54:22Z",
+    "license": "GPL-3.0",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "flameshot-org/flameshot",
+    "url": "https://github.com/flameshot-org/flameshot",
+    "stars": 31873,
+    "language": "C++",
+    "description": "Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:",
+    "archived": false,
+    "pushed_at": "2026-12-07T05:09:56Z",
+    "license": "GPL-3.0",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "mg-chao/snow-shot",
+    "url": "https://github.com/mg-chao/snow-shot",
+    "stars": 8544,
+    "language": "C++",
+    "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
+    "archived": false,
+    "pushed_at": "2026-12-10T18:37:27Z",
+    "license": "NOASSERTION",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "xushengfeng/eSearch",
+    "url": "https://github.com/xushengfeng/eSearch",
+    "stars": 7608,
+    "language": "TypeScript",
+    "description": "截屏 离线OCR 搜索翻译 以图搜图 贴图 录屏 万向滚动截屏 屏幕翻译   Screenshot  Offline OCR   Search   Translate   Search for picture   Paste the picture on the screen   Screen recorder   Omnidirectional scrolling screenshot   Screen translator  支持Windows Linux macOS",
+    "archived": false,
+    "pushed_at": "2026-11-20T06:51:52Z",
+    "license": "GPL-3.0",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "greenshot/greenshot",
+    "url": "https://github.com/greenshot/greenshot",
+    "stars": 5324,
+    "language": "C#",
+    "description": "Greenshot for Windows - for more information look here:",
+    "archived": false,
+    "pushed_at": "2026-12-08T22:49:23Z",
+    "license": "GPL-3.0",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "TheJoeFin/Text-Grab",
+    "url": "https://github.com/TheJoeFin/Text-Grab",
+    "stars": 5121,
+    "language": "C#",
+    "description": "Use OCR in Windows quickly and easily with Text Grab. With optional background process and notifications.",
+    "archived": false,
+    "pushed_at": "2026-12-07T00:28:28Z",
+    "license": "MIT",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "sw33tLie/macshot",
+    "url": "https://github.com/sw33tLie/macshot",
+    "stars": 4530,
+    "language": "Swift",
+    "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
+    "archived": false,
+    "pushed_at": "2026-11-24T03:50:41Z",
+    "license": "GPL-3.0",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "ksnip/ksnip",
+    "url": "https://github.com/ksnip/ksnip",
+    "stars": 3404,
+    "language": "C++",
+    "description": "ksnip the cross-platform screenshot and annotation tool",
+    "archived": false,
+    "pushed_at": "2026-10-21T10:17:13Z",
+    "license": "GPL-3.0",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "dynobo/normcap",
+    "url": "https://github.com/dynobo/normcap",
+    "stars": 2796,
+    "language": "Python",
+    "description": "OCR powered screen-capture tool to capture information instead of images",
+    "archived": false,
+    "pushed_at": "2026-10-31T14:49:31Z",
+    "license": "NOASSERTION",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "xland/ScreenCapture",
+    "url": "https://github.com/xland/ScreenCapture",
+    "stars": 1628,
+    "language": "C++",
+    "description": "A feature-rich screen capture software with just a single executable file",
+    "archived": false,
+    "pushed_at": "2026-10-14T01:29:54Z",
+    "license": "MIT",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "CM-idea/SnowAir",
+    "url": "https://github.com/CM-idea/SnowAir",
+    "stars": 1351,
+    "language": "C++",
+    "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
+    "archived": false,
+    "pushed_at": "2026-12-10T05:56:50Z",
+    "license": "Apache-2.0",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "MrTangLuyao/sniplite",
+    "url": "https://github.com/MrTangLuyao/sniplite",
+    "stars": 920,
+    "language": "C",
+    "description": "A tiny, fast screenshot and pin tool written in assembly and C, with OCR and long screenshots",
+    "archived": false,
+    "pushed_at": "2026-12-10T18:10:25Z",
+    "license": "MIT",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "MMFoundation/OhMyShot",
+    "url": "https://github.com/MMFoundation/OhMyShot",
+    "stars": 816,
+    "language": "Swift",
+    "description": "A native macOS capture tool: screenshots, recordings, annotation, pins and on-device OCR, built to cost nothing while it waits in the menu bar. Apple silicon, macOS 26+.",
+    "archived": false,
+    "pushed_at": "2026-12-11T01:22:48Z",
+    "license": "GPL-3.0",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "yuxino/Kiri",
+    "url": "https://github.com/yuxino/Kiri",
+    "stars": 628,
+    "language": "Rust",
+    "description": "截图、录屏和文字识别工具，支持 macOS、Windows、Linux。Screenshots, screen recording, and OCR for macOS, Windows, and Linux.",
+    "archived": false,
+    "pushed_at": "2026-12-08T06:13:23Z",
+    "license": "MIT",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "XMuli/SunnyCapturer",
+    "url": "https://github.com/XMuli/SunnyCapturer",
+    "stars": 618,
+    "language": "C++",
+    "description": "跨平台截图软件，支持离线 OCR、图片翻译、贴图、钉图、录屏与 GIF，已归档。 Cross-platform screenshot tool with OCR, translation, pinning, recording and GIF. Archived.",
+    "archived": false,
+    "pushed_at": "2026-11-30T18:17:58Z",
+    "license": "NOASSERTION",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "jswysnemc/mark-shot",
+    "url": "https://github.com/jswysnemc/mark-shot",
+    "stars": 537,
+    "language": "Rust",
+    "description": "Native screenshot, annotation, pin, local OCR and screen recording tool in Rust for Linux and Windows",
+    "archived": false,
+    "pushed_at": "2026-12-08T19:05:18Z",
+    "license": "Apache-2.0",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "Renly1994/PicRope",
+    "url": "https://github.com/Renly1994/PicRope",
+    "stars": 431,
+    "language": "C#",
+    "description": "Windows 截图暂存与桌面贴图工具。自动收集、单击复制、拖拽取用，支持图片篮子、文字信封和本地图片编辑。",
+    "archived": false,
+    "pushed_at": "2026-11-16T13:32:44Z",
+    "license": "NOASSERTION",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "hunmer/aboutme-pets",
+    "url": "https://github.com/hunmer/aboutme-pets",
+    "stars": 270,
+    "language": "Python",
+    "description": "Q版模型娘动画素材 animation assets",
+    "archived": false,
+    "pushed_at": "2026-11-19T03:08:21Z",
+    "license": null,
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 2,
+    "video_bvids": [
+      "BV18Mk9zREqx",
+      "BV1ELkozmE2S"
+    ]
+  },
+  {
+    "repo": "duyuanfu/evan-ocr",
+    "url": "https://github.com/duyuanfu/evan-ocr",
+    "stars": 174,
+    "language": "C++",
+    "description": "C++ 写了一款比 Snipaste/PixPin 更爽的免费截贴图 OCR 神器",
+    "archived": false,
+    "pushed_at": "2026-11-04T07:47:54Z",
+    "license": "MIT",
+    "first_video_bvid": "BV18Mk9zREqx",
+    "first_video_title": "《大肥鱼开源榜 #01》大造轮子时代，Snipaste 真的能卸吗？14 款开源截图神器双维算分！",
+    "first_video_created": 1796661683,
+    "video_count": 1,
+    "video_bvids": [
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
     "repo": "WangsYi/PureUtils",
     "url": "https://github.com/WangsYi/PureUtils",
     "stars": 4,
@@ -1431,6 +882,160 @@
     "video_count": 1,
     "video_bvids": [
       "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "feitangyuan/onetake",
+    "url": "https://github.com/feitangyuan/onetake",
+    "stars": 5110,
+    "language": "Python",
+    "description": "Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.",
+    "archived": false,
+    "pushed_at": "2026-12-03T13:36:00Z",
+    "license": "NOASSERTION",
+    "first_video_bvid": "BV1fFkUzREPA",
+    "first_video_title": "AI做宣传片天花板来了！4.9k星，onetake一镜到底不翻PPT",
+    "first_video_created": 1796618825,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1fFkUzREPA"
+    ]
+  },
+  {
+    "repo": "yuan278501381/Tools3000",
+    "url": "https://github.com/yuan278501381/Tools3000",
+    "stars": 1162,
+    "language": "C++",
+    "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
+    "archived": false,
+    "pushed_at": "2026-12-10T17:09:20Z",
+    "license": "GPL-3.0",
+    "first_video_bvid": "BV1e5CwzXEzc",
+    "first_video_title": "Snipaste可以卸了！28款神器合体才占7.6MB，Tools3000太狠了",
+    "first_video_created": 1796482835,
+    "video_count": 2,
+    "video_bvids": [
+      "BV1e5CwzXEzc",
+      "BV18Mk9zREqx"
+    ]
+  },
+  {
+    "repo": "Anduin2017/HowToCook",
+    "url": "https://github.com/Anduin2017/HowToCook",
+    "stars": 104667,
+    "language": null,
+    "description": "Programmer's guide about how to cook at home.",
+    "archived": false,
+    "pushed_at": "2026-11-17T15:15:21Z",
+    "license": "Unlicense",
+    "first_video_bvid": "BV1ra1YzbEQo",
+    "first_video_title": "劝你别再信网上「盐适量、油少许」的玄学菜谱了！这个狂揽 10.4 万星的开源神库把 374 道菜写成精确公式，连今晚吃什么都用 JS 算！",
+    "first_video_created": 1796439600,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1ra1YzbEQo"
+    ]
+  },
+  {
+    "repo": "Molunerfinn/PicGo",
+    "url": "https://github.com/Molunerfinn/PicGo",
+    "stars": 27564,
+    "language": "TypeScript",
+    "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
+    "archived": false,
+    "pushed_at": "2026-12-09T07:49:53Z",
+    "license": "MIT",
+    "first_video_bvid": "BV1VmkWz2Etf",
+    "first_video_title": "GitHub图床天花板！2.75万星PicGo一键出外链",
+    "first_video_created": 1796388215,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1VmkWz2Etf"
+    ]
+  },
+  {
+    "repo": "billryan/resume",
+    "url": "https://github.com/billryan/resume",
+    "stars": 11608,
+    "language": "TeX",
+    "description": "An elegant \\LaTeX\\ résumé template. 大陆镜像 https://gods.coding.net/p/resume/git",
+    "archived": false,
+    "pushed_at": "2024-03-15T08:48:48Z",
+    "license": "MIT",
+    "first_video_bvid": "BV1XK1hzBEwB",
+    "first_video_title": "劝你投简历前别再用 Word 硬调格式了！一改两行就崩成两页？这个 3.7k 星开源中文 LaTeX 简历模板自带字体，3 分钟导出出版级一页纸 PDF！",
+    "first_video_created": 1796353200,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1XK1hzBEwB"
+    ]
+  },
+  {
+    "repo": "hijiangtao/resume",
+    "url": "https://github.com/hijiangtao/resume",
+    "stars": 3800,
+    "language": "TeX",
+    "description": "个人中文简历 Latex 源码 https://hijiangtao.github.io/",
+    "archived": false,
+    "pushed_at": "2024-09-04T03:15:27Z",
+    "license": "MIT",
+    "first_video_bvid": "BV1XK1hzBEwB",
+    "first_video_title": "劝你投简历前别再用 Word 硬调格式了！一改两行就崩成两页？这个 3.7k 星开源中文 LaTeX 简历模板自带字体，3 分钟导出出版级一页纸 PDF！",
+    "first_video_created": 1796353200,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1XK1hzBEwB"
+    ]
+  },
+  {
+    "repo": "rohitg00/ai-engineering-from-scratch",
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+    "stars": 82960,
+    "language": "Python",
+    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "archived": false,
+    "pushed_at": "2026-12-09T17:51:04Z",
+    "license": "MIT",
+    "first_video_bvid": "BV1Cs1hzxE2D",
+    "first_video_title": "劝你别再当 AI 调包侠了！一训崩或死循环就抓瞎？这个 8.1 万星开源神库用 542 节课带你手写底层，还白送 414 个 Skills 和 6 卷书！",
+    "first_video_created": 1796266800,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1Cs1hzxE2D"
+    ]
+  },
+  {
+    "repo": "BigKunLun/Agent-Interview-100",
+    "url": "https://github.com/BigKunLun/Agent-Interview-100",
+    "stars": 542,
+    "language": "HTML",
+    "description": "AI Agent 面试知识库 100 题 | 涵盖 Agent 架构、RAG、工具使用、多 Agent、记忆、规划推理、提示工程、评估、安全对齐、生产部署、框架选型",
+    "archived": false,
+    "pushed_at": "2026-11-09T11:00:55Z",
+    "license": "MIT",
+    "first_video_bvid": "BV12k1RzwEkY",
+    "first_video_title": "劝你别再死背 AI Agent 八股文了！面试官一问排障和追问链当场哑火？这套开源 100 题全景知识库直接带交互网页和四周通关路线！",
+    "first_video_created": 1796094000,
+    "video_count": 1,
+    "video_bvids": [
+      "BV12k1RzwEkY"
+    ]
+  },
+  {
+    "repo": "CzzzzzzJ/mdldm-maitian",
+    "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+    "stars": 2917,
+    "language": "JavaScript",
+    "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+    "archived": false,
+    "pushed_at": "2026-12-10T04:26:29Z",
+    "license": "MIT",
+    "first_video_bvid": "BV1XY13zEEcx",
+    "first_video_title": "开源又出狠活！一句话把视频填进 7 个平台，斩获 2.4k Stars——麦田",
+    "first_video_created": 1795921200,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1XY13zEEcx"
     ]
   },
   {
@@ -1468,6 +1073,367 @@
     ]
   },
   {
+    "repo": "liyue-aigc/female-portrait-director",
+    "url": "https://github.com/liyue-aigc/female-portrait-director",
+    "stars": 1831,
+    "language": null,
+    "description": "A modular Codex Skill for directing and expanding detailed AI female portrait prompts.",
+    "archived": false,
+    "pushed_at": "2026-07-15T13:22:05Z",
+    "license": "MIT",
+    "first_video_bvid": "BV1Nb1Wz6EcA",
+    "first_video_title": "GitHub 又出狠活！20 种人像风格导演式扩写，斩获 1.8k Stars——女性人像提示词导演",
+    "first_video_created": 1795768085,
+    "video_count": 2,
+    "video_bvids": [
+      "BV1Nb1Wz6EcA",
+      "BV1AT1uzbE55"
+    ]
+  },
+  {
+    "repo": "darkmatter2048/WindowsCleaner",
+    "url": "https://github.com/darkmatter2048/WindowsCleaner",
+    "stars": 5411,
+    "language": "Rust",
+    "description": "Windows Cleaner——专治C盘爆红及各种不服！",
+    "archived": false,
+    "pushed_at": "2026-12-06T04:40:34Z",
+    "license": "NOASSERTION",
+    "first_video_bvid": "BV15w1JzkE3K",
+    "first_video_title": "GitHub 又出狠活！Rust 重写、单文件仅 16.6 兆，专治 C 盘爆红的神器 WindowsCleaner，怒斩 5.2k Stars！",
+    "first_video_created": 1795748400,
+    "video_count": 1,
+    "video_bvids": [
+      "BV15w1JzkE3K"
+    ]
+  },
+  {
+    "repo": "able8/weread-hot-booklists",
+    "url": "https://github.com/able8/weread-hot-booklists",
+    "stars": 1121,
+    "language": "Go",
+    "description": "微信读书 热门书单榜 热门笔记",
+    "archived": false,
+    "pushed_at": "2021-07-18T15:12:41Z",
+    "license": null,
+    "first_video_bvid": "BV1X21JzrEaz",
+    "first_video_title": "GitHub 又出狠活！98 个微信读书书单、2416 本好书划线全变 Markdown，斩获 1.0k Stars！",
+    "first_video_created": 1795706880,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1X21JzrEaz"
+    ]
+  },
+  {
+    "repo": "1c7/chinese-independent-developer",
+    "url": "https://github.com/1c7/chinese-independent-developer",
+    "stars": 62658,
+    "language": null,
+    "description": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
+    "archived": false,
+    "pushed_at": "2026-12-10T21:41:00Z",
+    "license": null,
+    "first_video_bvid": "BV1SyyrzbE3z",
+    "first_video_title": "GitHub 狠活！3800 多个独立项目收进一张表，斩获 62.3k Stars——中国独立开发者项目列表",
+    "first_video_created": 1795613952,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1SyyrzbE3z"
+    ]
+  },
+  {
+    "repo": "lijigang/ljg-skills",
+    "url": "https://github.com/lijigang/ljg-skills",
+    "stars": 7885,
+    "language": "TypeScript",
+    "description": "",
+    "archived": false,
+    "pushed_at": "2026-11-02T09:23:57Z",
+    "license": "MIT",
+    "first_video_bvid": "BV1ZAy6zBEfv",
+    "first_video_title": "GitHub 又出狠活！26 个 AI 技能，一本 40 万字的书读完再动笔——ljg-skills",
+    "first_video_created": 1795603182,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1ZAy6zBEfv"
+    ]
+  },
+  {
+    "repo": "SXP-Simon/Panache",
+    "url": "https://github.com/SXP-Simon/Panache",
+    "stars": 1044,
+    "language": "Rust",
+    "description": "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout,  through a local MCP server with AI assistants. Panache turn notes, LaTeX math, tables, diagrams and thoughts into pages.",
+    "archived": false,
+    "pushed_at": "2026-12-10T16:36:09Z",
+    "license": "AGPL-3.0",
+    "first_video_bvid": "BV1yxyfzvEG3",
+    "first_video_title": "GitHub 又出狠活！9 款手写字体，AI 的 Markdown 一键排成作业纸——Panache",
+    "first_video_created": 1795517409,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1yxyfzvEG3"
+    ]
+  },
+  {
+    "repo": "atuizz/posewear",
+    "url": "https://github.com/atuizz/posewear",
+    "stars": 2630,
+    "language": "JavaScript",
+    "description": "12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser",
+    "archived": false,
+    "pushed_at": "2026-12-03T08:52:05Z",
+    "license": "MIT",
+    "first_video_bvid": "BV1ExyXzGE9W",
+    "first_video_title": "GitHub 又出狠活！12 个素材库，连中英提示词都配好了——衣姿 PoseWear",
+    "first_video_created": 1795442381,
+    "video_count": 2,
+    "video_bvids": [
+      "BV1ExyXzGE9W",
+      "BV1AT1uzbE55"
+    ]
+  },
+  {
+    "repo": "Cute-Dress/Dress",
+    "url": "https://github.com/Cute-Dress/Dress",
+    "stars": 3504,
+    "language": "Python",
+    "description": "好耶 是女装 | 备份·接受PR",
+    "archived": false,
+    "pushed_at": "2026-12-10T21:30:41Z",
+    "license": "NOASSERTION",
+    "first_video_bvid": "BV1PgyDzyE9Q",
+    "first_video_title": "GitHub 又出狠活！3.4k 星的 Git 练习场，交张女装照——Dress",
+    "first_video_created": 1795436198,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1PgyDzyE9Q"
+    ]
+  },
+  {
+    "repo": "cv-cat/ZhihuApis",
+    "url": "https://github.com/cv-cat/ZhihuApis",
+    "stars": 66,
+    "language": "JavaScript",
+    "description": "知乎算法逆向",
+    "archived": false,
+    "pushed_at": "2026-11-20T14:40:37Z",
+    "license": null,
+    "first_video_bvid": "BV1rXy5zuE4E",
+    "first_video_title": "GitHub 又出狠活！知乎评论连楼中楼抓全，签名自己算——ZhihuApis",
+    "first_video_created": 1795352719,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1rXy5zuE4E"
+    ]
+  },
+  {
+    "repo": "cv-cat/Spider_XHS",
+    "url": "https://github.com/cv-cat/Spider_XHS",
+    "stars": 8736,
+    "language": "Python",
+    "description": "小红书爬虫数据采集，小红书逆向，私信，直播，小红书全域运营解决方案",
+    "archived": false,
+    "pushed_at": "2026-10-22T14:38:11Z",
+    "license": null,
+    "first_video_bvid": "BV1z3yGzbEHo",
+    "first_video_title": "GitHub 又出狠活！小红书爬虫 8.5k 星，笔记评论私信全拿下——Spider_XHS",
+    "first_video_created": 1795316400,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1z3yGzbEHo"
+    ]
+  },
+  {
+    "repo": "Achilng/floral-notepaper",
+    "url": "https://github.com/Achilng/floral-notepaper",
+    "stars": 5733,
+    "language": "Rust",
+    "description": "花笺，轻量优雅的跨平台桌面便签工具，支持 Markdown 编辑与预览",
+    "archived": false,
+    "pushed_at": "2026-11-03T16:18:43Z",
+    "license": "MIT",
+    "first_video_bvid": "BV1BaypzREST",
+    "first_video_title": "GitHub 又出狠活！一个快捷键就冒出一张便签，Markdown 双栏实时预览，斩获 5.6k Stars——花笺",
+    "first_video_created": 1795177500,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1BaypzREST"
+    ]
+  },
+  {
+    "repo": "wechatsync/Wechatsync",
+    "url": "https://github.com/wechatsync/Wechatsync",
+    "stars": 6733,
+    "language": "TypeScript",
+    "description": "一键同步文章到多个内容平台，支持今日头条、WordPress、知乎、简书、掘金、CSDN、typecho各大平台，一次发布，多平台同步发布。解放个人生产力",
+    "archived": false,
+    "pushed_at": "2026-12-01T11:51:58Z",
+    "license": "GPL-3.0",
+    "first_video_bvid": "BV1uLsY6BELg",
+    "first_video_title": "GitHub 又出狠活！一篇文章同步 29 个平台，斩获 6.6k Stars，公众号、知乎、掘金全给草稿——Wechatsync",
+    "first_video_created": 1795098180,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1uLsY6BELg"
+    ]
+  },
+  {
+    "repo": "guohuiyuan/novel-scan",
+    "url": "https://github.com/guohuiyuan/novel-scan",
+    "stars": 13,
+    "language": "Python",
+    "description": "长篇网文扫书 Agent Skill：一本 .txt 进去，出来一套能直接发的扫书稿（标题党大标题 + 封面 + 8 维评分 + 简介 + 男主卡 + 女主逐条含外貌与名场面）+ 人物卡 + 结构化 JSON + 按外貌反推的人物图。子代理直读原文，引文逐字可核验，成品无行号。",
+    "archived": false,
+    "pushed_at": "2026-11-20T14:18:14Z",
+    "license": "AGPL-3.0",
+    "first_video_bvid": "BV17Rs865EaV",
+    "first_video_title": "GitHub 又出狠活！一本 .txt 换 26 个文件：书评、人物卡、人物图全自动——novel-scan",
+    "first_video_created": 1795088987,
+    "video_count": 1,
+    "video_bvids": [
+      "BV17Rs865EaV"
+    ]
+  },
+  {
+    "repo": "Mouseww/anything-analyzer",
+    "url": "https://github.com/Mouseww/anything-analyzer",
+    "stars": 3975,
+    "language": "TypeScript",
+    "description": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",
+    "archived": false,
+    "pushed_at": "2026-12-09T03:27:06Z",
+    "license": "Apache-2.0",
+    "first_video_bvid": "BV1VYsm6pEfm",
+    "first_video_title": "好家伙！Github又出狠活神器！抓包、MITM、指纹伪装塞进一个客户端，斩获 3.9k Stars，AI 还能自己写协议分析报告",
+    "first_video_created": 1794987867,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1VYsm6pEfm"
+    ]
+  },
+  {
+    "repo": "guohuiyuan/go-music-dl",
+    "url": "https://github.com/guohuiyuan/go-music-dl",
+    "stars": 7336,
+    "language": "Go",
+    "description": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
+    "archived": false,
+    "pushed_at": "2026-12-10T04:54:32Z",
+    "license": "AGPL-3.0",
+    "first_video_bvid": "BV1P7s66nE6T",
+    "first_video_title": "狠活！Github又出狠活神器！斩获 6.5k Stars，音乐下载这块最高的山来了！一个搜索框搜遍网易云、QQ、酷狗、酷我、咪咕、汽水等 14 个音源",
+    "first_video_created": 1794929591,
+    "video_count": 2,
+    "video_bvids": [
+      "BV1P7s66nE6T",
+      "BV1ELkozmE2S"
+    ]
+  },
+  {
+    "repo": "webadderallorg/Recordly",
+    "url": "https://github.com/webadderallorg/Recordly",
+    "stars": 38304,
+    "language": "TypeScript",
+    "description": "Create polished demo videos without editing skills. Mac/Windows/Linux",
+    "archived": false,
+    "pushed_at": "2026-12-10T10:15:49Z",
+    "license": "AGPL-3.0",
+    "first_video_bvid": "BV1ZVsu6QEC4",
+    "first_video_title": "夯到爆！Github又出狠活神器！斩获36.9k Stars，录屏剪辑这块最高的山来了！支持自动缩放、光标美化、点击动效、一键套背景、60帧导出等功能",
+    "first_video_created": 1794874355,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1ZVsu6QEC4"
+    ]
+  },
+  {
+    "repo": "maile456/mcp-chat",
+    "url": "https://github.com/maile456/mcp-chat",
+    "stars": 43,
+    "language": "Vue",
+    "description": "把 IDE 里的 AI（Copilot/Cursor/Windsurf）变成 ChatGPT + OpenAI API。一次对话，无限调用",
+    "archived": false,
+    "pushed_at": "2026-08-10T18:02:18Z",
+    "license": "MIT",
+    "first_video_bvid": "BV14WorBTEBU",
+    "first_video_title": "无限白嫖 Copilot？MCP-Chat 开源神技实测！把 IDE AI 变成免费 OpenAI API，Token 随便刷不花钱！",
+    "first_video_created": 1777287163,
+    "video_count": 1,
+    "video_bvids": [
+      "BV14WorBTEBU"
+    ]
+  },
+  {
+    "repo": "guohuiyuan/go-novel-dl",
+    "url": "https://github.com/guohuiyuan/go-novel-dl",
+    "stars": 496,
+    "language": "Go",
+    "description": "go-novel-dl 是 Go 语言开发的多源小说下载器，支持 CLI 与 Web 界面，可跨站点并发搜索、一键下载并导出，已适配 ESJZone、SFACG、刺猬猫、若初文学等多个书源。novel-dl交流群：1094455212",
+    "archived": false,
+    "pushed_at": "2026-11-26T15:45:05Z",
+    "license": "AGPL-3.0",
+    "first_video_bvid": "BV1tdDuBeE3b",
+    "first_video_title": "【开源推荐】用Go语言打造的跨平台小说神器，支持Web与桌面端",
+    "first_video_created": 1775305125,
+    "video_count": 2,
+    "video_bvids": [
+      "BV1tdDuBeE3b",
+      "BV1ZWss6FEGE"
+    ]
+  },
+  {
+    "repo": "shskjw/astrbot_plugin_shoubanhua",
+    "url": "https://github.com/shskjw/astrbot_plugin_shoubanhua",
+    "stars": 75,
+    "language": "Python",
+    "description": "支持第三方所有OpenAI绘图格式和原生Google Gemini 终极缝合怪，文生图/图生图插件",
+    "archived": false,
+    "pushed_at": "2026-10-31T12:18:10Z",
+    "license": "AGPL-3.0",
+    "first_video_bvid": "BV1rzwJzLEfr",
+    "first_video_title": "🥵我的大刀早已饥渴难耐了🥵",
+    "first_video_created": 1773405473,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1rzwJzLEfr"
+    ]
+  },
+  {
+    "repo": "YaoFANGUK/video-subtitle-remover",
+    "url": "https://github.com/YaoFANGUK/video-subtitle-remover",
+    "stars": 14101,
+    "language": "Python",
+    "description": "基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures.",
+    "archived": false,
+    "pushed_at": "2026-12-04T02:40:00Z",
+    "license": "Apache-2.0",
+    "first_video_bvid": "BV1TwNAz7EBC",
+    "first_video_title": "【开源推荐】拒绝水印烦恼！这款免费 AI 神器一键清除视频水印，画质无损还支持动态移除！",
+    "first_video_created": 1772882105,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1TwNAz7EBC"
+    ]
+  },
+  {
+    "repo": "guohuiyuan/bilibili-up-admin",
+    "url": "https://github.com/guohuiyuan/bilibili-up-admin",
+    "stars": 25,
+    "language": "Go",
+    "description": "",
+    "archived": false,
+    "pushed_at": "2026-05-30T12:13:38Z",
+    "license": "AGPL-3.0",
+    "first_video_bvid": "BV1TmPYzNEQe",
+    "first_video_title": "【开源推荐】B站运营黑科技！自动帮粉丝视频三连+查看热度标签，粉丝粘性暴涨！",
+    "first_video_created": 1772870096,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1TmPYzNEQe"
+    ]
+  },
+  {
     "repo": "guohuiyuan/ky-score-system",
     "url": "https://github.com/guohuiyuan/ky-score-system",
     "stars": 0,
@@ -1482,6 +1448,40 @@
     "video_count": 1,
     "video_bvids": [
       "BV1WXAizeEZ9"
+    ]
+  },
+  {
+    "repo": "guohuiyuan/qzonewall-go",
+    "url": "https://github.com/guohuiyuan/qzonewall-go",
+    "stars": 11,
+    "language": "Go",
+    "description": "一个给 QQ 群用的「表白墙/投稿墙」服务。",
+    "archived": false,
+    "pushed_at": "2026-03-14T07:04:21Z",
+    "license": null,
+    "first_video_bvid": "BV16BcpzUErv",
+    "first_video_title": "【开源项目推荐】QQ表白墙：自动化表白墙运营",
+    "first_video_created": 1771044269,
+    "video_count": 1,
+    "video_bvids": [
+      "BV16BcpzUErv"
+    ]
+  },
+  {
+    "repo": "filebrowser/filebrowser",
+    "url": "https://github.com/filebrowser/filebrowser",
+    "stars": 35816,
+    "language": "Go",
+    "description": "File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files.",
+    "archived": true,
+    "pushed_at": "2026-07-31T10:06:58Z",
+    "license": "Apache-2.0",
+    "first_video_bvid": "BV1Wd4y1E7Q2",
+    "first_video_title": "【开源项目推荐】把服务器变成一个云盘------filebrowser",
+    "first_video_created": 1673171861,
+    "video_count": 1,
+    "video_bvids": [
+      "BV1Wd4y1E7Q2"
     ]
   }
 ]

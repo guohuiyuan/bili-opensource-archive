@@ -30,6 +30,11 @@ SPACE = f"https://space.bilibili.com/{MID}"
 # 已知误判：简介里用斜杠并列两个工具名（如 markdownlint/textlint）
 MANUAL_DROP = {"markdownlint/textlint"}
 
+# 判断「这一期是不是在推荐开源项目」：标题里出现这些词但简介没留地址 → 列入待补
+OPEN_SRC_RE = re.compile(
+    r"github|开源|stars|star\b|仓库|项目推荐|docker|搭建|gitee", re.I
+)
+
 
 def gh_headers():
     h = {"Accept": "application/vnd.github+json", "User-Agent": "bili-gh-archive"}
@@ -180,7 +185,9 @@ def main():
                 "video_bvids": [r["video_bvid"] for r in refs],
             }
         )
-    master.sort(key=lambda x: (-(x["stars"] or 0), x["repo"].lower()))
+    # 按「首次推荐时间」倒序，最近推荐的排在最前
+    master.sort(key=lambda x: (-(x["first_video_created"] or 0), -(x["stars"] or 0),
+                               x["repo"].lower()))
 
     with open(os.path.join(DATA, "repos.json"), "w", encoding="utf-8") as f:
         json.dump(master, f, ensure_ascii=False, indent=2)
@@ -199,9 +206,38 @@ def main():
     lines = []
     A = lines.append
     total_stars = sum(x["stars"] or 0 for x in master)
-    n_with_repo = sum(1 for v in videos if v["repo_count"] > 0)
     dated = [v for v in videos if v["created"]]
     span = f"{fmt_ts(min(v['created'] for v in dated))} ~ {fmt_ts(max(v['created'] for v in dated))}"
+
+    # 只有「确实给出仓库地址」的期数才算开源推荐期，其余（旅游/舞蹈/闲聊）一律不入表
+    def valid_repos(bvid):
+        out, seen = [], set()
+        for r in projects:
+            if r["video_bvid"] != bvid:
+                continue
+            k = r["repo"].lower()
+            if k in seen:
+                continue
+            seen.add(k)
+            m = meta.get(k, {})
+            if k in MANUAL_DROP or not m.get("exists"):
+                continue
+            out.append((r["repo"], m))
+        return out
+
+    src_videos = []
+    for v in videos:
+        rows = valid_repos(v["bvid"])
+        if rows:
+            src_videos.append((v, rows))
+    src_videos.sort(key=lambda t: -(t[0]["created"] or 0))
+
+    # 标题明显是开源推荐、但简介里没留地址的期数 → 单独列在末尾待补
+    pending = [
+        v for v in videos
+        if v["repo_count"] == 0 and OPEN_SRC_RE.search(v["title"] or "")
+    ]
+    pending.sort(key=lambda x: -(x["created"] or 0))
 
     A("# 小锅饭 · B站开源推荐档案")
     A("")
@@ -211,7 +247,7 @@ def main():
     A("| 统计项 | 数值 |")
     A("|---|---|")
     A(f"| UP 主空间 | [{MID}]({SPACE}) |")
-    A(f"| 收录视频 | {len(videos)} 个（其中 {n_with_repo} 个简介里带仓库地址） |")
+    A(f"| 开源推荐期数 | **{len(src_videos)} 期**（空间共 {len(videos)} 条投稿，其余为非开源内容，未收录） |")
     A(f"| 去重仓库 | **{len(master)} 个**（累计 ★ {total_stars:,}） |")
     A(f"| 时间跨度 | {span} |")
     A(f"| 最近更新 | {datetime.now().strftime('%Y-%m-%d %H:%M')} |")
@@ -219,8 +255,9 @@ def main():
     A("> 数据自动生成：`scripts/fetch_bili_space.py` → `scripts/extract_repos.py` → `scripts/build_archive.py`。")
     A("> 简介里的链接有 `https://github.com/owner/repo` 和裸写 `owner/repo` 两种形式，脚本都已覆盖；")
     A("> 所有仓库都通过了 GitHub API 校验（不存在的笔误写法会被剔除）。")
+    A("> 两张表均按**推荐时间倒序**，最新一期在最上面。")
     A("")
-    A("## 一、项目总表（按 Stars 排序，{n} 个）".format(n=len(master)))
+    A("## 一、项目总表（按首次推荐时间倒序，{n} 个）".format(n=len(master)))
     A("")
     A("| # | 项目 | ★ | 语言 | 一句话简介 | 首次推荐 |")
     A("|---:|---|---:|---|---|---|")
@@ -230,51 +267,44 @@ def main():
         A(f"| {i} | [{x['repo']}]({x['url']}){star_flag} | {fmt_stars(x['stars'])} | "
           f"{x['language'] or '-'} | {desc or '-'} | [{fmt_ts(x['first_video_created'])}](https://www.bilibili.com/video/{x['first_video_bvid']}) |")
     A("")
-    A("## 二、按视频归档")
+    A(f"## 二、按视频归档（{len(src_videos)} 期，最近在前）")
     A("")
-    by_video = OrderedDict()
-    for v in sorted(videos, key=lambda x: -(x["created"] or 0)):
-        by_video[v["bvid"]] = v
-    for bvid, v in by_video.items():
-        reps = [x for x in projects if x["video_bvid"] == bvid]
-        seen = set()
-        rows = []
-        for r in reps:
-            k = r["repo"].lower()
-            if k in seen:
-                continue
-            seen.add(k)
-            m = meta.get(k, {})
-            if k in MANUAL_DROP or not m.get("exists"):
-                continue
-            rows.append((r["repo"], m))
+    for v, rows in src_videos:
         A(f"### {fmt_ts(v['created'])} · [{esc(v['title'])}]({v['url']})")
         A("")
-        meta_bits = [f"`{bvid}`", f"时长 {v['length']}"]
+        meta_bits = [f"`{v['bvid']}`", f"时长 {v['length']}"]
         if v.get("play") is not None:
             meta_bits.append(f"播放 {v['play']:,}")
         A("　".join(meta_bits))
         A("")
-        if rows:
-            A("| 项目 | ★ | 语言 | 简介 |")
-            A("|---|---:|---|---|")
-            for name, m in rows:
-                A(f"| [{name}](https://github.com/{name}) | {fmt_stars(m.get('stars'))} | "
-                  f"{m.get('language') or '-'} | {cut(m.get('description'), 70) or '-'} |")
-        else:
-            A("_本期简介未留仓库地址（非开源推荐期，或简介正文为空）。_")
+        A("| 项目 | ★ | 语言 | 简介 |")
+        A("|---|---:|---|---|")
+        for name, m in rows:
+            A(f"| [{name}](https://github.com/{name}) | {fmt_stars(m.get('stars'))} | "
+              f"{m.get('language') or '-'} | {cut(m.get('description'), 70) or '-'} |")
         A("")
 
-    A("## 三、数据文件")
+    if pending:
+        A(f"## 三、待补：标题提到开源项目但简介没留地址（{len(pending)} 期）")
+        A("")
+        A("这几期看标题是在推荐开源项目，但简介正文为空或没有写地址，脚本无法自动收录。补完简介后重跑即可。")
+        A("")
+        A("| 日期 | 视频 | 时长 |")
+        A("|---|---|---|")
+        for v in pending:
+            A(f"| {fmt_ts(v['created'])} | [{esc(v['title'])}]({v['url']}) | {v['length']} |")
+        A("")
+
+    A("## 数据文件")
     A("")
     A("| 文件 | 说明 |")
     A("|---|---|")
     A("| `data/repos.json` / `data/repos.csv` | 去重后的仓库主表（含 stars、语言、首次推荐视频） |")
     A("| `data/projects.json` / `data/projects.csv` | 「视频 → 仓库」明细，含简介原文片段 |")
-    A("| `data/videos.json` / `data/videos.csv` | 70 期视频清单（标题、时长、播放、命中仓库数） |")
+    A(f"| `data/videos.json` / `data/videos.csv` | {len(videos)} 条投稿清单（标题、时长、播放、命中仓库数） |")
     A("| `data/raw/videos.json` | 原始抓取结果（含每期简介全文） |")
     A("")
-    A("## 四、复现")
+    A("## 复现")
     A("")
     A("```bash")
     A("# 1) 抓全量视频与简介（需要 B 站 cookie，见脚本内 BILI_COOKIE_FILE）")
@@ -291,7 +321,7 @@ def main():
 
     with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print("README.md 已生成")
+    print(f"README.md 已生成：{len(src_videos)} 期开源推荐 / {len(master)} 个仓库 / 待补 {len(pending)} 期")
 
 
 if __name__ == "__main__":
