@@ -307,13 +307,14 @@ def main():
     A("")
     A("## 一、项目总表（按首次推荐时间倒序，{n} 个）".format(n=len(master)))
     A("")
-    A("| # | 项目 | ★ | 语言 | 一句话简介 | 首次推荐 |")
-    A("|---:|---|---:|---|---|---|")
+    A("| # | 项目 | ★ | 语言 | 一句话简介 | 首次推荐 | BV |")
+    A("|---:|---|---:|---|---|---|---|")
     for i, x in enumerate(master, 1):
         desc = cut(x["description"], 80)
         star_flag = " 🗄️" if x["archived"] else ""
         A(f"| {i} | [{x['repo']}]({x['url']}){star_flag} | {fmt_stars(x['stars'])} | "
-          f"{x['language'] or '-'} | {desc or '-'} | [{fmt_ts(x['first_video_created'])}](https://www.bilibili.com/video/{x['first_video_bvid']}) |")
+          f"{x['language'] or '-'} | {desc or '-'} | {fmt_ts(x['first_video_created'])} | "
+          f"[`{x['first_video_bvid']}`](https://www.bilibili.com/video/{x['first_video_bvid']}) |")
     A("")
     A(f"## 二、按视频归档（{len(src_videos)} 期，最近在前）")
     A("")
